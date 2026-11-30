@@ -1,8 +1,8 @@
 ! Title: Mashtrime / scam / fake shops (HaGeZi fake + Block List Project scam)
-! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (10699)
+! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (10679)
 ! Source: https://blocklistproject.github.io/Lists/adguard/scam-ags.txt (8527)
 ! Licenses: UT1 CC BY-SA 4.0; HaGeZi GPL-3.0; Block List Project see upstream; CasCas2 see repo
-! Domains: 19215
+! Domains: 19195
 ||0-google.com^
 ||007-dvd.com^
 ||01crypto.com^
@@ -169,6 +169,7 @@
 ||52magicdownloads.com^
 ||556store.com^
 ||5673-us.all.biz^
+||5fdb2331d9d15.site123.me^
 ||5stardrones.com^
 ||602a84.myshopify.com^
 ||638f474304a2b.site123.me^
@@ -226,8 +227,6 @@
 ||abkc-pitbulls.com^
 ||abkshoponline.com^
 ||abl-finance.com^
-||abodeare.com^
-||abodeena.com^
 ||abodespot.com^
 ||abofalh.com^
 ||aboundinable.com^
@@ -684,6 +683,7 @@
 ||aloyou.vn^
 ||alpacamining.com^
 ||alpakafreunde.de^
+||alpbeat.com^
 ||alpenapothekebgl.de^
 ||alpenmode.com^
 ||alpenpellets.pro^
@@ -779,7 +779,6 @@
 ||americansingles.net^
 ||americansupplements.eu^
 ||americantradingcouncil.com^
-||americanvintagestore.de^
 ||americascardroom.eu^
 ||americasfreedomfighters.com^
 ||americkedoplnky.cz^
@@ -1355,7 +1354,6 @@
 ||autohauselsdorf.de^
 ||autohausfuerst.de^
 ||autohausvacha.de^
-||autoingenieurbereich.com^
 ||autoinnendesign.com^
 ||autokaelte.com^
 ||autolinie.de^
@@ -1375,7 +1373,6 @@
 ||autorite-des-marches-financiers.com^
 ||autosalon-kl.de^
 ||autosbios.com^
-||autoscentral.eu^
 ||autoseries.de^
 ||autoshopbuilder.com^
 ||autostockdirect.de^
@@ -1575,6 +1572,7 @@
 ||bankofbinary.com^
 ||bankofinvest.com^
 ||bankxp.com^
+||banor.security-fr.com^
 ||banque-investissement.com^
 ||banqueinvest.com^
 ||banqueoption.com^
@@ -2393,7 +2391,6 @@
 ||boxinggearshopus.com^
 ||boxinvesting.com^
 ||boxklimade.com^
-||boxloadpallet.com^
 ||boxsportversand.de^
 ||boxspringpro.com^
 ||boxx-container.de^
@@ -2647,6 +2644,7 @@
 ||butlersonlineshop.com^
 ||butlerssalestore.com^
 ||buy-acyclovir-4sex.com^
+||buy-bitcoin.pagedemo.co^
 ||buyadderallpillsonline.net^
 ||buyalwansolar.shop^
 ||buyammoandglocks.com^
@@ -3000,6 +2998,7 @@
 ||cathedraly.com^
 ||cattylovesline.com^
 ||cattylovesline.net^
+||catwebshop.com^
 ||cavalierkingcharlesusa.com^
 ||cavedor.com^
 ||cavissimo.com^
@@ -3423,7 +3422,6 @@
 ||coin-increase.com^
 ||coin-profit.uk^
 ||coinbase-834859.com^
-||coinentvklp.top^
 ||coinfame.info^
 ||coinhub.com^
 ||coinmoh.com^
@@ -3761,6 +3759,7 @@
 ||crypto-institute.com^
 ||crypto-major.com^
 ||crypto-next.com^
+||crypto2.bnd-group.com^
 ||crypto24option.com^
 ||cryptoassetscontrol.com^
 ||cryptocapitalfx.com^
@@ -4257,6 +4256,7 @@
 ||deriveln.com^
 ||derivescend.com^
 ||derivesuccess.com^
+||derkaminofenhandel.de^
 ||derkatzenshop.de^
 ||derkeramikshop.de^
 ||derkundenclub.com^
@@ -4337,7 +4337,6 @@
 ||devifoodgrains.com^
 ||devotecontribute.com^
 ||devoteonese.com^
-||deweins.com^
 ||dexer-handel.de^
 ||dezpez.com^
 ||dfarmaventures.com^
@@ -4733,6 +4732,7 @@
 ||dwellserene.com^
 ||dwgbeautyshop.com^
 ||dwnewstoday.com^
+||dwsacces.fr7-securite.com^
 ||dwvqqwr.shop^
 ||dynamexcourierservice.com^
 ||dynamicabin.com^
@@ -5020,7 +5020,6 @@
 ||ekdlwhph.shop^
 ||eksofy.com^
 ||eku-handel.de^
-||ekzsale.shop^
 ||elaborate-volume.com^
 ||elaboratein.com^
 ||elaka.lk^
@@ -5353,7 +5352,6 @@
 ||escoptions.com^
 ||escortevenly.com^
 ||esenlerescort.com^
-||esfimeqss.cfd^
 ||eshop.codes^
 ||eshop.elvaritaro.com^
 ||eshop.promomesh.com^
@@ -5874,6 +5872,7 @@
 ||fideles.fr^
 ||fidelitydocuments.com^
 ||fidsonline.org^
+||fiducia.cpl.com^
 ||fiduciacarepartners.com^
 ||fiduciaops.com^
 ||fiftiesconnect.com^
@@ -6166,7 +6165,6 @@
 ||fortagefundsmgmt.com^
 ||fortcentry.com^
 ||forthstarlogs.com^
-||fortis-heizoel.de^
 ||fortis-prime.com^
 ||forto.com^
 ||fortsmithtimes.com^
@@ -6543,7 +6541,6 @@
 ||gartenaccessoiresshop.com^
 ||gartenbarriere.com^
 ||gartenbau-service.de^
-||gartenbaukunster.de^
 ||gartenbaurheinruhr.de^
 ||gartenbedarf-online.com^
 ||gartenbiliger.com^
@@ -7363,7 +7360,6 @@
 ||gym-base.de^
 ||gym-experte.de^
 ||gym-nation.de^
-||gym2goshop.de^
 ||gymiva.com^
 ||gymnasiumk.com^
 ||gymplaza.net^
@@ -7376,7 +7372,6 @@
 ||haarpflegehaut.com^
 ||haarprofis.com^
 ||habitataro.com^
-||habitatero.com^
 ||habitatovae.com^
 ||habittees.com^
 ||hack.get-cracked.com^
@@ -7481,7 +7476,6 @@
 ||harfordnews.com^
 ||harithasolar.com^
 ||harlequinpaws.com^
-||harleydavidsondeutschland.de^
 ||harleydavidsons.at^
 ||harmoniemarkt.de^
 ||harmoniousy.com^
@@ -8206,7 +8200,6 @@
 ||ichkaufegrundstuecke.de^
 ||icloudunlocker.ir^
 ||iclunlock.com^
-||icmswisscs.com^
 ||icmtrading.com^
 ||iconstreet.de^
 ||iconteppiche.com^
@@ -8279,7 +8272,6 @@
 ||ilotamining.com^
 ||ilovesamples.com^
 ||ilpollenza-sorso23.it^
-||ilumina.center^
 ||imaginaryl.com^
 ||imaginationh.com^
 ||imaginatioy.com^
@@ -8297,7 +8289,6 @@
 ||immediate-avage.co^
 ||immediate-bitcoin.com^
 ||immediate-connect.com^
-||immediate-coraldex.com^
 ||immediate-growth.com^
 ||immediate-momentum.com^
 ||immediate-thorenext.com^
@@ -8554,6 +8545,8 @@
 ||investir-dans-l-or.site.sitekick.ai^
 ||investiraupays.com^
 ||investisafe.com^
+||investissement.strategie-business.com^
+||investissement.svbs-ltd.com^
 ||investixcrypto.com^
 ||investly-explained.com^
 ||investmaza.com^
@@ -8858,7 +8851,6 @@
 ||juntacomercialleiloeiros.com^
 ||just-watch-it.com^
 ||justbasicshop.com^
-||justdance-events.nl^
 ||justformaltipoo.com^
 ||justiexclusive.com^
 ||justmarryme.com^
@@ -8993,7 +8985,6 @@
 ||kamagraman.cz^
 ||kamagraobchod.com^
 ||kamagraobchod.cz^
-||kamagraonline.sk^
 ||kamagrapreis.de^
 ||kamagraprodej.com^
 ||kamagrashop.online^
@@ -9016,7 +9007,6 @@
 ||kamilswargawoods.net^
 ||kaminexpertstore.com^
 ||kamingmbh.de^
-||kaminholz-deppes.com^
 ||kaminholz-premium.de^
 ||kaminholz-wohnort.com^
 ||kaminholzbeumer.de^
@@ -9350,7 +9340,6 @@
 ||korkorttillsalu.com^
 ||korumde.com^
 ||korvenox.com^
-||kosecikva.com^
 ||kotsas.shop^
 ||koupit-kamagra-viagra.online^
 ||koupit-pilulky.com^
@@ -9508,6 +9497,7 @@
 ||lan-gensallz.com^
 ||lan-gensalz.com^
 ||lan-gensalz.de^
+||land.premium-diamond.com^
 ||landacquisitions.online^
 ||landkaffee.com^
 ||landmarkfirearms.com^
@@ -10357,7 +10347,6 @@
 ||market.livaxxen.org^
 ||market2trade.com^
 ||marketbarogmbh.de^
-||marketct.com^
 ||marketfy.de^
 ||marketing-research.net^
 ||marketingdirect.lu^
@@ -10647,7 +10636,6 @@
 ||meldezettel-digital.at^
 ||melis-onlinewelt.de^
 ||melis-solar.de^
-||melittaosterreich.at^
 ||mellowactivy.com^
 ||mellowivor.com^
 ||melodigear.com^
@@ -11444,6 +11432,7 @@
 ||nanuundnana.com^
 ||nanyangdaily.com^
 ||naplesstandard.com^
+||napoleon-am.mywalletaccess.com^
 ||napturalculture.com^
 ||napturalstore.com^
 ||narcyveloshop.com^
@@ -12081,14 +12070,12 @@
 ||off-campus.co^
 ||offer.buyinductivv.com^
 ||offerpaint.com^
-||offerstylehome.com^
 ||offersuperhub.com^
 ||offerx.co.uk^
 ||officecommsetup.com^
 ||officeway.net^
 ||official-coupons.com^
 ||officialdtspharmacy.shop^
-||officialdubaichocolate.shop^
 ||officialfixdessertchocolatier.com^
 ||officialliker.co^
 ||officialppmeme.com^
@@ -12966,6 +12953,7 @@
 ||plantshopp.de^
 ||plasticsdaily.com^
 ||plasticshor.com^
+||platform.mlpe-invest.com^
 ||platform.softwarecrownex.com^
 ||platinumspaper.com^
 ||platinwerk.de^
@@ -13511,6 +13499,7 @@
 ||quantiumax.one^
 ||quantomarketing.com^
 ||quantum-ai-be.com^
+||quantum.groupe.com^
 ||quantwise.ai^
 ||quantx-group.com^
 ||quartdheureamericain.com^
@@ -13666,7 +13655,6 @@
 ||rannyasbeauty.com^
 ||rapidfireshippings.com^
 ||rapidloan.ca^
-||rapp-brennholz.com^
 ||rapportisegreti.it^
 ||raptorengines.com^
 ||rarebreed-trigger.com^
@@ -13697,7 +13685,6 @@
 ||raum-lust.de^
 ||raumbauteile.com^
 ||raumduftpflegebedarf.com^
-||raumgartenwerk.de^
 ||raven.farm^
 ||ravenciax.shop^
 ||ravetrust.com^
@@ -14312,6 +14299,7 @@
 ||ruvello.de^
 ||ruxavild.at^
 ||rvcajapan.net^
+||rvl.fra-common.com^
 ||rwxksejs.shop^
 ||rx-discount.com^
 ||rx-pharmacies.com^
@@ -14603,7 +14591,6 @@
 ||schwimmschuh.com^
 ||scidetrezenvy.com^
 ||scieriesaugues.de^
-||scimonge.com^
 ||sckansasnews.com^
 ||scmidlandnews.com^
 ||scminnesotanews.com^
@@ -14780,7 +14767,6 @@
 ||setupoffice.co.uk^
 ||setwincities.com^
 ||sevalleytimes.com^
-||sevatrix.com^
 ||sevegasnews.com^
 ||sevenfiguresolar.com^
 ||seveninter.com^
@@ -15292,6 +15278,7 @@
 ||solarfehlercodes.de^
 ||solarflowcrm.com^
 ||solargier-poland.click^
+||solarheim.com^
 ||solaricstore.com^
 ||solarien-berlin.de^
 ||solarinstallerscapetown.com^
@@ -15545,6 +15532,7 @@
 ||spinbara-online.de^
 ||spinline-casino-online.de^
 ||spiralhappy.com^
+||spitzhunde.de^
 ||spl-energie.com^
 ||spl-energie.de^
 ||splendorsolar.shop^
@@ -16118,7 +16106,6 @@
 ||swarkansastimes.com^
 ||swarovskiclub.myshoplaza.com^
 ||swatchs-outlet.de^
-||swatpants.com^
 ||swaynaturale.com^
 ||swbluegrassnews.com^
 ||swcoloradonews.com^
@@ -16182,6 +16169,7 @@
 ||synthalora-ai.fr^
 ||synthesisk.com^
 ||syntheticincenseonline.com^
+||syselforst.cz^
 ||system-capital.org^
 ||systematicy.com^
 ||systemgram.com^
@@ -16409,6 +16397,7 @@
 ||teilradln.de^
 ||teilwerkstatt.com^
 ||teknohaus.de^
+||tekstnet.com^
 ||tektronix-gmbh.com^
 ||tele-mag.de^
 ||telecarsten-shop.de^
@@ -16833,6 +16822,7 @@
 ||tophealthpharmacy.com^
 ||topheizlosungen.com^
 ||tophoven-teilekfz.de^
+||topillstore.com^
 ||topixs.com^
 ||topjobs.wiki^
 ||topkushdelivery.com^
@@ -16850,7 +16840,6 @@
 ||toponlinepharmacies.com^
 ||topowhey.top^
 ||toppdf.co^
-||topproizvodi.eu^
 ||topranks.co^
 ||topreinigungsmittel.com^
 ||topshopdeal.com^
@@ -16909,6 +16898,7 @@
 ||trade-x.net^
 ||trade.amlin-limited.info^
 ||trade.republicgestion.cc^
+||trade.republicgestion.com^
 ||trade2gainfx.com^
 ||trade2winoptions.com^
 ||trade360option.com^
@@ -17520,7 +17510,6 @@
 ||vejazapatoscolombia.net^
 ||velamostore.com^
 ||velenza.de^
-||velionpartner.net^
 ||velocitybe.com^
 ||velorawellnessshop.com^
 ||velorgain.com^
@@ -17529,6 +17518,7 @@
 ||veloxstoreofficial.com^
 ||velozenit.com^
 ||velqirastore.com^
+||veltriscapital.com^
 ||veluflex.com^
 ||vema-elektro.de^
 ||vendit24.de^
@@ -17668,7 +17658,6 @@
 ||vintedreselling.eu^
 ||vinvestissement.com^
 ||vinvieux.com^
-||vionicmexico.com^
 ||vip-vision.za.com^
 ||vipbinary.com^
 ||vippets.net^
@@ -17707,12 +17696,10 @@
 ||vitafeetdeu.com^
 ||vitailttude.com^
 ||vital-shield.com^
-||vitaldelikatesse.com^
 ||vitalfinancemedia.com^
 ||vitalhalm.com^
 ||vitalirtuee.com^
 ||vitalvigoury.com^
-||vitaminedirekt.com^
 ||vitowhisper.com^
 ||vitrinaox.de^
 ||vitusia.com^
@@ -17783,7 +17770,6 @@
 ||vonngallery.com^
 ||vor-texcore365.sbs^
 ||vorase.de^
-||vorisol.com.de^
 ||vormix.vorwerk-tm7.at^
 ||vorratswerk.shop^
 ||vorsorge-karte.com^
@@ -18396,7 +18382,6 @@
 ||www.1sttheworld.co^
 ||www.1sttheworld.com^
 ||www.1sttheworld.online^
-||www.5fdb2331d9d15.site123.me^
 ||www.68blessed.com^
 ||www.9to5outlet.com^
 ||www.acquatee.com^
@@ -18446,7 +18431,6 @@
 ||www.breepa.com^
 ||www.buddhakind.com^
 ||www.burgershirt.com^
-||www.buy-bitcoin.pagedemo.co^
 ||www.buydubuy.com^
 ||www.buzzazone.com^
 ||www.candlesbymadison.com^
@@ -18475,7 +18459,6 @@
 ||www.creizeystore.com^
 ||www.crossfiterada.com^
 ||www.crownedwithlaurels.com^
-||www.crypto2.bnd-group.com^
 ||www.cryptot.net^
 ||www.csgoproleague.com^
 ||www.customurink.com^
@@ -18570,7 +18553,6 @@
 ||www.igmholdings.com^
 ||www.ikiha.com^
 ||www.ilpollenza-sorso23.it^
-||www.investissement.strategie-business.com^
 ||www.jaimerico.net^
 ||www.jakkesalgs.com^
 ||www.jakkesnorge.com^
@@ -18699,7 +18681,6 @@
 ||www.promotionsonlineusa.com^
 ||www.proudofyournation.com^
 ||www.qualityhealth.com^
-||www.quantum.groupe.com^
 ||www.quatangidol.com^
 ||www.quiltstudiolaren.com^
 ||www.quintrendy.com^
@@ -19214,7 +19195,6 @@
 ||zycrian.com^
 ||zymrgccx.shop^
 ||zyoepnol.shop^
-||zyphorbit-at.com^
 ||zyronpaneele.com^
 ||zzpnuwtg.shop^
 ||zzsvqgva.shop^

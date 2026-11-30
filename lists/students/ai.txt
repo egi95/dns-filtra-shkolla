@@ -550,6 +550,7 @@
 ||talkie-ai.app^$client=10.10.0.0/16,important
 ||talkie-ai.com^$client=10.10.0.0/16,important
 ||talkpal.ai^$client=10.10.0.0/16,important
+||taskade.com^$client=10.10.0.0/16,important
 ||teachablemachine.withgoogle.com^$client=10.10.0.0/16,important
 ||teddyai.com^$client=10.10.0.0/16,important
 ||telechat.ai^$client=10.10.0.0/16,important
@@ -571,6 +572,7 @@
 ||tongyi.com^$client=10.10.0.0/16,important
 ||tools.picsart.com^$client=10.10.0.0/16,important
 ||topazlabs.com^$client=10.10.0.0/16,important
+||tryleap.ai^$client=10.10.0.0/16,important
 ||tugan.ai^$client=10.10.0.0/16,important
 ||tutorai.me^$client=10.10.0.0/16,important
 ||twinning.me^$client=10.10.0.0/16,important

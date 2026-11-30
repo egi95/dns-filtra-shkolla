@@ -1,10 +1,10 @@
 ! Title: AI services (UT1, Nullgen, Firewalla and F5 DevCentral)
 ! Source: UT1 ai (77)
 ! Source: https://raw.githubusercontent.com/nullgen-inc/ai-blocklist/main/lists/ai.domains.txt (211)
-! Source: https://raw.githubusercontent.com/firewalla/fw-public-lists/main/ai-provider.txt, https://raw.githubusercontent.com/f5devcentral/sslo-script-tools/main/sslo-generative-ai-categories/ai-tools-urls, https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/AI (at least two sources: 322)
+! Source: https://raw.githubusercontent.com/firewalla/fw-public-lists/main/ai-provider.txt, https://raw.githubusercontent.com/f5devcentral/sslo-script-tools/main/sslo-generative-ai-categories/ai-tools-urls, https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/AI (at least two sources: 324)
 ! Source: https://raw.githubusercontent.com/f5devcentral/sslo-script-tools/main/sslo-generative-ai-categories/ai-category-chat (182)
 ! Licenses: UT1 CC BY-SA 4.0; Nullgen CC0-1.0; additional domains from Firewalla and F5 DevCentral, see source URLs; ShadowWhisperer Unlicense
-! Domains: 673
+! Domains: 675
 ||10web.io^
 ||ab.bot^
 ||ab.chatgpt.com^
@@ -555,6 +555,7 @@
 ||talkie-ai.app^
 ||talkie-ai.com^
 ||talkpal.ai^
+||taskade.com^
 ||teachablemachine.withgoogle.com^
 ||teddyai.com^
 ||telechat.ai^
@@ -576,6 +577,7 @@
 ||tongyi.com^
 ||tools.picsart.com^
 ||topazlabs.com^
+||tryleap.ai^
 ||tugan.ai^
 ||tutorai.me^
 ||twinning.me^
