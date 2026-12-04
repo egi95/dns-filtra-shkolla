@@ -10,6 +10,8 @@
 - AI chatbots: Domain List "BGT AI UT1" and one BLOCK policy per lesson block, "BGT AI UT1 - Ora n",
   created switched off. The script never changes whether an existing policy is on or off, nor its schedule
   (the admin's modes blloko / lejo / orar are set by bgt-modi on the BGT 1 server).
+- Social networks: the small, student-scoped core list is mirrored to "BGT Sociale Domenet" and follows
+  the same five lesson windows as UniFi App Blocking. This provides a DNS-name fallback when DPI misses an app.
 
 Creates what is missing and updates list members; objects with other names are never touched.
 Needs UNIFI_API_KEY and UNIFI_CONSOLE (the console id used in the api.ui.com connector URL).
@@ -206,6 +208,42 @@ def read_merged(name):
     return doms
 
 
+def read_student(category):
+    """Read the small generated Students list without its AdGuard client modifier.
+
+    UniFi cannot consume AdGuard syntax. Keep this fallback deliberately small: the full social list has
+    tens of thousands of domains and is not suitable for five scheduled UDM policies.
+    """
+    path = os.path.join(LISTS, "students", f"{category}.txt")
+    if not os.path.exists(path):
+        raise ValueError(f"Missing Students list: {category}")
+    domains = set()
+    for raw in open(path, encoding="utf-8"):
+        line = raw.strip()
+        if not line.startswith("||") or "^" not in line:
+            continue
+        domain = line[2:].split("^", 1)[0].lower()
+        if domain:
+            domains.add(domain)
+    if not 20 <= len(domains) <= 500:
+        raise ValueError(f"Unsafe Students {category} list size: {len(domains)}")
+    return domains
+
+
+def current_social_mode(policies):
+    """Infer the admin's current social mode from the existing Snapchat fallback family."""
+    rows = [p for p in policies.values() if p.get("name", "").startswith("BGT Sociale Snapchat Web - Ora ")]
+    if len(rows) != len(BLOCKS):
+        raise ValueError("Incomplete social reference policy family")
+    if all(not p.get("enabled") for p in rows):
+        return "lejo"
+    if any(p.get("enabled") and (p.get("schedule") or {}).get("mode") == "ALWAYS" for p in rows):
+        return "blloko"
+    if all(p.get("enabled") and (p.get("schedule") or {}).get("mode") == "EVERY_WEEK" for p in rows):
+        return "orar"
+    raise ValueError("Contradictory social reference policy state")
+
+
 def resolve_ids():
     """UniFi Network 11 changed every id to a UUID: look the student network and the zones up by name
     instead of trusting the constants (which stay only as a fallback)."""
@@ -278,6 +316,16 @@ def main():
         if f"BGT Lojera UT1 #{k}" in s.groups:
             s.group(f"BGT Lojera UT1 #{k}", [EMPTY_LIST])
     chunks = [games]
+
+    # DPI/App Blocking remains the primary social control. These curated core domains are the fallback for
+    # applications that UniFi does not classify. WhatsApp and Viber are excluded when the list is generated.
+    social = sorted(read_student("sociale"))
+    social_mode = current_social_mode(s.policies)
+    social_gid = s.group("BGT Sociale Domenet", social)
+    for index, (ora, start, end) in enumerate(BLOCKS, 1):
+        timing = ALWAYS if social_mode == "blloko" and index == 1 else lesson(start, end)
+        s.policy(f"BGT Sociale Domenet - {ora}", social_gid, timing,
+                 enabled_when_new=social_mode != "lejo")
 
     exchange = read_exchange(Path(LISTS))
     security = sorted(set().union(*(read_list(c) for c in SECURITY_CATS), exchange["siguria"]))
@@ -352,7 +400,8 @@ def main():
                 location = ", ".join(sorted(groups)) or "Pa grup të konfirmuar"
                 report.write("| " + " | ".join((*identity, location)) + " |\n")
             report.write("\nGrupet dhe politikat u rilexuan nga UniFi. Prova nga pajisja e nxÃ«nÃ«sit raportohet veÃ§mas.\n")
-    print(f"lojera: {len(games)} domene ne {len(chunks)} lista; siguria: {len(security)}; AI: {len(ai)}; "
+    print(f"lojera: {len(games)} domene ne {len(chunks)} lista; sociale: {len(social)}; "
+          f"siguria: {len(security)}; AI: {len(ai)}; "
           f"rregulla te reja: {s.created}")
 
 
