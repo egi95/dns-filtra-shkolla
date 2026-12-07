@@ -1110,6 +1110,7 @@
 ||arkalogistic.top^
 ||arkamgym.com^
 ||arketrabatt.de^
+||arlequinfinance.com^
 ||arlequininvest.io^
 ||armifydefense.com^
 ||arminoared.com^
@@ -1712,7 +1713,6 @@
 ||beautyunnie.com^
 ||beaverstatenews.com^
 ||bebeautiful.club^
-||bechic.club^
 ||becker-boutique.com^
 ||becksondergaardstore.shop^
 ||beddingsetsshop.com^
@@ -2274,7 +2274,6 @@
 ||bmgebaeudereinigung.de^
 ||bmjmarineroute.com^
 ||bmn-online.de^
-||bms-promaschinen.com^
 ||bmwadvent.com^
 ||bmwmt2026online.com^
 ||bmwwindowsticker.com^
@@ -3776,6 +3775,7 @@
 ||csgoproleague.com^
 ||csschwindt.de^
 ||cstrikingide.com^
+||ct-broker.com^
 ||ctalousubtle.com^
 ||ctbike.pl^
 ||cterfilk.monster^
@@ -4586,7 +4586,6 @@
 ||dreamteeg.com^
 ||dreamwardrobe.online^
 ||drechselbanke.com^
-||drechselwebshop.com^
 ||drehmoment-shop.com^
 ||dreihundertpunkt.de^
 ||drelkuvizen-at.net^
@@ -5122,6 +5121,7 @@
 ||elysiumbikes.com^
 ||email-report.org^
 ||email-support-desk.com^
+||email.bechic.club^
 ||emailboutique.de^
 ||emailsupport.us^
 ||emailsupportcontactnumber.com^
@@ -5452,6 +5452,7 @@
 ||eurotech-diamant.de^
 ||eurotrustchemical.org^
 ||eurous.net^
+||eurowerte.de^
 ||euthagroup.org^
 ||euthanasiagroup.com^
 ||euvendorshub.online^
@@ -5513,6 +5514,7 @@
 ||exemplaiory.com^
 ||exemplifyt.com^
 ||exercisek.com^
+||exfinances.com^
 ||existenice.com^
 ||exklusiv-online.de^
 ||exklusivendesign.com^
@@ -5654,7 +5656,6 @@
 ||fahrtechnikteile.com^
 ||fahrzeugcamp.com^
 ||fahrzeugkomfort.de^
-||fahrzeugteile-shop.com^
 ||fainki.com^
 ||fair-praesente.de^
 ||fairfaction.com^
@@ -6128,7 +6129,6 @@
 ||formlurgous.com^
 ||formulalm.com^
 ||fornialegnaaccessori.com^
-||foronhausgeraete.de^
 ||forsaleinthebahamas.com^
 ||forstbetriebstarkholz.de^
 ||forstbrennholz.de^
@@ -6533,6 +6533,7 @@
 ||gartenfuhrer.de^
 ||gartenfurdu.de^
 ||gartengenussde.com^
+||gartengeraete-shop.de^
 ||gartengluecklich.de^
 ||gartenguenter.de^
 ||gartenhandel-poltermann.de^
@@ -7595,7 +7596,6 @@
 ||heizhandel.de^
 ||heizholz-express.com^
 ||heizholzbrikett.de^
-||heizholzkonig.de^
 ||heizio.de^
 ||heiziva.de^
 ||heizix.de^
@@ -7940,6 +7940,7 @@
 ||homeproducttesting.org^
 ||homepros.zone^
 ||homeprosnearby.net^
+||homersport.de^
 ||homesizy.com^
 ||homestorex.com^
 ||homesupplybest.com^
@@ -9209,6 +9210,7 @@
 ||klonl.shop^
 ||km-baumarkt.de^
 ||kmgr-shop.com^
+||kmgr.store^
 ||kmotorrad.de^
 ||kna-99.buzz^
 ||knast-papier.com^
@@ -10045,7 +10047,6 @@
 ||lupinebike.com^
 ||lusthookup.com^
 ||lusto.de^
-||lutona.de^
 ||lutus-containers-gmbh.de^
 ||luuhitjc.shop^
 ||luvdragon.com^
@@ -10073,6 +10074,7 @@
 ||luxushangematten.com^
 ||luxusleuchten.com^
 ||luxydiamonds.com^
+||luzuna.com^
 ||lvm-capital.com^
 ||lwrcfirearms.com^
 ||lwrcfirearmsusa.com^
@@ -10261,7 +10263,6 @@
 ||marijuana-us.com^
 ||marinbikesshop.com^
 ||marinepartde.com^
-||marinepartdepots.com^
 ||marinerproworks.com^
 ||marinesafetygear.com^
 ||marinleader.com^
@@ -10393,6 +10394,7 @@
 ||mbike-jena.de^
 ||mbssecurities.co.uk^
 ||mbtnorge.com^
+||mc-brennholz.com^
 ||mcafeehelpnumber.com^
 ||mcafeetollfreenumber.com^
 ||mcafinances.com^
@@ -10814,7 +10816,6 @@
 ||misterhaushalt.de^
 ||mitarbeiiterangebote.de^
 ||mitchellandness-de.com^
-||mitsubishiautopartsshop.com^
 ||miuprints.com^
 ||mivrex.com^
 ||mixenruhren.de^
@@ -11088,6 +11089,7 @@
 ||mountainebikeprices.com^
 ||mountainstatetimes.com^
 ||moutransition.com^
+||moveislar.com^
 ||movementkoeln.de^
 ||mowaconcept.com^
 ||moxonline.de^
@@ -11326,7 +11328,6 @@
 ||myusbdrivers.com^
 ||mywifiextsupportusa.com^
 ||mywinterhome.com^
-||mywonderfy.com^
 ||myzenistitch.com^
 ||n1wireless.com^
 ||nabenprada.com^
@@ -12465,6 +12466,7 @@
 ||pandora-deutschland.de^
 ||pandora-outlet.de^
 ||pandora-petshome.co.za^
+||pandorade.de^
 ||pandorajewelryofficialsites.us^
 ||pandoras-outlet.com^
 ||pandzee.com^
@@ -13107,7 +13109,6 @@
 ||primarilyn.com^
 ||primatehaven.com^
 ||primatesoftheworld.com^
-||primavo24.de^
 ||prime-analytics.de^
 ||prime-beautyfillers.com^
 ||prime-deutschland.com^
@@ -13520,7 +13521,6 @@
 ||radselect.de^
 ||radsport-viernheim.de^
 ||radteiledeal.com^
-||radtrikotoutlet.de^
 ||radtrikottourdefrance.de^
 ||radverkauf.com^
 ||radzeit.com^
@@ -14490,6 +14490,7 @@
 ||scpieurope.com^
 ||scrap-recycling-group.com^
 ||screenacy.co^
+||screenfreedays.com^
 ||screenwithenvy.de^
 ||scrhug.com^
 ||scrubmax.co^
@@ -14580,6 +14581,7 @@
 ||selection.ru^
 ||selenlictio.com^
 ||sellano.de^
+||sellhqvs.best^
 ||selorentiva.com^
 ||selvorinai.net^
 ||selwynmelis.com^
@@ -15524,7 +15526,6 @@
 ||standesamturkunde.de^
 ||standpellet.de^
 ||standprofi.com^
-||stanley1913.com^
 ||stanleycup.com.de^
 ||stanleycupthailand.com^
 ||stanleydeutschlandshop.de^
@@ -16350,7 +16351,6 @@
 ||tgcourier.com^
 ||tgrdgljt.shop^
 ||tgw.com.pk^
-||th0manns0und.shop^
 ||thaibizdaily.com^
 ||thailaendischekuecheberlin.de^
 ||thailandsteroids.biz^
