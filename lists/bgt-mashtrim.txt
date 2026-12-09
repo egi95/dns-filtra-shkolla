@@ -1,8 +1,8 @@
 ! Title: Mashtrime / scam / fake shops (HaGeZi fake + Block List Project scam)
-! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (10103)
+! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (10108)
 ! Source: https://blocklistproject.github.io/Lists/adguard/scam-ags.txt (8527)
 ! Licenses: UT1 CC BY-SA 4.0; HaGeZi GPL-3.0; Block List Project see upstream; CasCas2 see repo
-! Domains: 18619
+! Domains: 18624
 ||0-google.com^
 ||007-dvd.com^
 ||01crypto.com^
@@ -606,6 +606,7 @@
 ||allesfurzuhause.de^
 ||allesheizung.de^
 ||allesschneider.shop^
+||allforyourlife.org^
 ||allfree.me^
 ||allfurryhome.com^
 ||allgamesinone.com^
@@ -808,6 +809,7 @@
 ||amp-finance.com^
 ||ampharmac.com^
 ||amprisiaenergies.com^
+||amsanda.com^
 ||amsglobalhub.com^
 ||amsterdam-nl.com^
 ||amsterdamout.store^
@@ -1682,7 +1684,6 @@
 ||beautyunnie.com^
 ||beaverstatenews.com^
 ||bebeautiful.club^
-||bechic.club^
 ||becker-boutique.com^
 ||becksondergaardstore.shop^
 ||beddingsetsshop.com^
@@ -2230,7 +2231,6 @@
 ||bmgebaeudereinigung.de^
 ||bmjmarineroute.com^
 ||bmn-online.de^
-||bms-promaschinen.com^
 ||bmwadvent.com^
 ||bmwmt2026online.com^
 ||bmwwindowsticker.com^
@@ -2244,7 +2244,6 @@
 ||boatswassersport.com^
 ||boatworkssupply.com^
 ||bobostore.de^
-||bocancilowa.com^
 ||bocapital.com^
 ||bodenverlegung-wien.at^
 ||boekerrabatt.com^
@@ -3969,6 +3968,7 @@
 ||de-fahrradshop.com^
 ||de-flex-job.pro^
 ||de-lumelia.com^
+||de-sachwerk.com^
 ||de-tonies.com^
 ||de-toy.com^
 ||de-vivobarefoots.com^
@@ -4136,6 +4136,7 @@
 ||dependenti.com^
 ||depictlimn.com^
 ||depictoanw.com^
+||depot-official-store.com^
 ||depot-sale.top^
 ||depoz.company^
 ||der-einblick.de^
@@ -4224,7 +4225,6 @@
 ||deutschesholzwerk.de^
 ||deutschezeltwelt.com^
 ||deutschfollowup.cc^
-||deutschjobs.xyz^
 ||deutschland-heizoelpreis.de^
 ||deutschland.com^
 ||deutschlandticket.website^
@@ -4565,6 +4565,7 @@
 ||dronehouse.gr^
 ||dropcoins.xyz^
 ||drosselberg-apotheke.de^
+||druckerbedar.com^
 ||druckerpratonen.de^
 ||druckerzubbehoer.de^
 ||drugs-1.com^
@@ -4588,6 +4589,7 @@
 ||duedurable.com^
 ||duefe.com^
 ||duft-blumen.de^
+||duftmond.com^
 ||duftspraysale.com^
 ||dugshop.de^
 ||duhm-motorgerate.de^
@@ -5019,6 +5021,7 @@
 ||elysiumbikes.com^
 ||email-report.org^
 ||email-support-desk.com^
+||email.bechic.club^
 ||emailboutique.de^
 ||emailsupport.us^
 ||emailsupportcontactnumber.com^
@@ -6009,7 +6012,6 @@
 ||formlurgous.com^
 ||formulalm.com^
 ||fornialegnaaccessori.com^
-||foronhausgeraete.de^
 ||forsaleinthebahamas.com^
 ||forstbetriebstarkholz.de^
 ||forstbrennholz.de^
@@ -6589,7 +6591,6 @@
 ||german-machinery-and-equipment-gmbh.business.site^
 ||german-pet-shop.com^
 ||german-soundbox.com^
-||german.zeelool.com^
 ||germandepartmentstore.com^
 ||germangusto.com^
 ||germaniatool.com^
@@ -7077,6 +7078,7 @@
 ||group-rwe.de^
 ||groupagtradinggroupltd.com^
 ||groupebinary.com^
+||groupetivoli.com^
 ||grow-dutch.com^
 ||growano.com^
 ||growhabity.com^
@@ -7288,6 +7290,7 @@
 ||happytripsolutions.net^
 ||harderex.com^
 ||hardwagalery.com^
+||hardwaretoolzone.de^
 ||hardwarewelt.com^
 ||hardwarewerkzeugshop.com^
 ||harfordnews.com^
@@ -7472,6 +7475,7 @@
 ||heizoel-tankstelle.de^
 ||heizoel24-preise.com^
 ||heizoel24.shop^
+||heizoel24h.de^
 ||heizoelbp.de^
 ||heizoeldeal.de^
 ||heizoelhanse.com^
@@ -7742,10 +7746,12 @@
 ||holzliefernexpress.de^
 ||holzmoebelkaufen.de^
 ||holznotenpulte.de^
+||holzofensauna.com^
 ||holzpelletshop.com^
 ||holzpro24.com^
 ||holzqualitat.de^
 ||holzregional.de^
+||holzspielzeugbillig.com^
 ||holzundheizungkontor.de^
 ||holzundkunststueble.de^
 ||holzundpellets.com^
@@ -7978,7 +7984,6 @@
 ||iamkamu.de^
 ||ibcfx.com^
 ||iberserver.es^
-||ibler-elektronik.de^
 ||ibogaineprovidersonline.com^
 ||ibointernational.com^
 ||iboyotech.com^
@@ -8685,6 +8690,7 @@
 ||kahmannskaffee.de^
 ||kahr-arms.com^
 ||kahrmannsown.de^
+||kaisermarkt.com^
 ||kaiserstuhl-exotengarten.de^
 ||kaislogistics.com^
 ||kal-shop.com^
@@ -8697,7 +8703,6 @@
 ||kalkhofffahrrader.de^
 ||kallisteremeurl.com^
 ||kama-kral.cz^
-||kamagra-4you.online^
 ||kamagra-akce.eu^
 ||kamagra-cz.cz^
 ||kamagra-eshop-cesko.cz^
@@ -9774,7 +9779,6 @@
 ||lowa-de.com^
 ||lowa-schuhe.net^
 ||lowaapavi.com^
-||lowabootsaustralia.net^
 ||lowabootsmexico.com^
 ||lowaschuhefabrikverkauf.de^
 ||lowawandelschoenen.com^
@@ -9835,7 +9839,6 @@
 ||lunvia.de^
 ||lupinebike.com^
 ||lusthookup.com^
-||lutona.de^
 ||lutus-containers-gmbh.de^
 ||luuhitjc.shop^
 ||luvdragon.com^
@@ -9895,10 +9898,8 @@
 ||maconreporter.com^
 ||macontimes.com^
 ||macosdriver.com^
-||macro1wo-rks.digital^
 ||macrolaneforsale.com^
 ||madegslly.com^
-||madegsly.com^
 ||madeleine-issing.com^
 ||madelor.com^
 ||madgamings.de^
@@ -10426,6 +10427,7 @@
 ||mexicobusinessdaily.com^
 ||mexicotabs.com^
 ||meyer-handel.de^
+||meyerenergie.com^
 ||meyerpoolwelt.com^
 ||mf-versandhandel-gmbh.myshopify.com^
 ||mfdbqzwn.shop^
@@ -12073,6 +12075,7 @@
 ||ot-living.de^
 ||otcwatches.com^
 ||otfknife.at^
+||otiumvr.com^
 ||otkph.com^
 ||otomotif-online.com^
 ||otto-kauf.de^
@@ -12159,6 +12162,7 @@
 ||oylerhof.de^
 ||oyo-store.com^
 ||ozaukeetimes.com^
+||ozempic-koupit247.com^
 ||ozempicbezreceptu.com^
 ||ozioneiget.com^
 ||ozzyfuckslut.com^
@@ -12323,6 +12327,7 @@
 ||pedale-onshop.com^
 ||pedalfreunde.de^
 ||pedalmossda.com^
+||pedalpalast.de^
 ||pedestriany.com^
 ||peedeenews.com^
 ||peekcloppenburg-berlin.de^
@@ -12480,6 +12485,7 @@
 ||pharmacy-europe.com^
 ||pharmacy-true.com^
 ||pharmacy-xl.org^
+||pharmacyeurope24.com^
 ||pharmacyinventory.org^
 ||pharmacymarketonline.com^
 ||pharmagiant.com^
@@ -13215,6 +13221,7 @@
 ||rabattswix.de^
 ||rabattwerkzeuge.com^
 ||rabattzelte.com^
+||rabbce.com^
 ||rabbeatsvapes.com^
 ||rabbit-fitness.de^
 ||raccoonheaven.com^
@@ -13240,7 +13247,7 @@
 ||radselect.de^
 ||radsport-viernheim.de^
 ||radteiledeal.com^
-||radtrikotoutlet.de^
+||radteilewahl.com^
 ||radtrikottourdefrance.de^
 ||radverkauf.com^
 ||radzeit.com^
@@ -14168,7 +14175,6 @@
 ||schutzhand.com^
 ||schwabenholz-brenholzhandeldienstleistungen.de^
 ||schwanhaus.de^
-||schwarzmarktwaffenhandler.de^
 ||schwedler-apotheken.de^
 ||schweibenprofi.com^
 ||schwesterherz-maedchenflohmarkt.de^
@@ -14715,7 +14721,6 @@
 ||slotmafia-online.de^
 ||sloto-gamesonline.com^
 ||slotoroaktionscode.de^
-||slotshoppercasino.de^
 ||slovenska-lekaren.com^
 ||slovenskolekaren.com^
 ||slovenskolekaren.sk^
@@ -14778,6 +14783,7 @@
 ||snapsexo.com^
 ||snapshot-x.com^
 ||snazymall.com^
+||snazzyfabric.online^
 ||sneak-r.de^
 ||sneakerfee.com^
 ||sneakermart.us^
@@ -15094,7 +15100,6 @@
 ||spielzeugeneu.de^
 ||spigendeutschlandshop.com^
 ||spinanga-no-online.com^
-||spinbara-online.de^
 ||spinline-casino-online.de^
 ||spiralhappy.com^
 ||spitzhunde.de^
@@ -15724,7 +15729,6 @@
 ||synthalora-ai.fr^
 ||synthesisk.com^
 ||syntheticincenseonline.com^
-||synthplatformtrust.click^
 ||syselforst.cz^
 ||system-capital.org^
 ||systematicy.com^
@@ -16020,6 +16024,7 @@
 ||tgcourier.com^
 ||tgrdgljt.shop^
 ||tgw.com.pk^
+||th0manns0und.shop^
 ||thaibizdaily.com^
 ||thailaendischekuecheberlin.de^
 ||thailandsteroids.biz^
