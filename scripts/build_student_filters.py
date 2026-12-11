@@ -23,7 +23,7 @@ def domains(stem):
 
 
 def write(category, rules, important=False):
-    suffix = "$client=10.10.0.0/16" + (",important" if important else "")
+    suffix = "$client=10.10.0.0/16|10.12.50.0/24" + (",important" if important else "")
     if any("$" in rule or not rule.startswith("|") for rule in rules):
         raise ValueError("Unexpected upstream rule syntax")
     folder = LISTS / "students"
