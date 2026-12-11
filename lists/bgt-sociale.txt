@@ -1,12 +1,12 @@
 ! Title: Rrjete sociale (UT1 social_networks + HaGeZi social + Block List Project facebook, tiktok, twitter)
 ! Source: UT1 social_networks (715)
 ! Source: bgt-mesuar-sociale.txt (3)
-! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/social.txt (8129)
+! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/social.txt (8124)
 ! Source: https://blocklistproject.github.io/Lists/adguard/facebook-ags.txt (22361)
 ! Source: https://blocklistproject.github.io/Lists/adguard/tiktok-ags.txt (3722)
 ! Source: https://blocklistproject.github.io/Lists/adguard/twitter-ags.txt (1193)
 ! Licenses: UT1 CC BY-SA 4.0; HaGeZi GPL-3.0; Block List Project see upstream; CasCas2 see repo
-! Domains: 35191
+! Domains: 35187
 ||0-1.fb.me^
 ||0-144-243f1.fbjs.facebook.com^
 ||0-157-99-m.lite.facebook.com^
@@ -5114,7 +5114,6 @@
 ||discord.tools^
 ||discordactivities.com^
 ||discordapp.com^
-||discordapp.io^
 ||discordapp.net^
 ||discordcdn.com^
 ||discordian.social^
@@ -17178,7 +17177,6 @@
 ||linuxhotel.social^
 ||linuxlab.sh^
 ||linuxrocks.online^
-||linuxserver.io^
 ||linz.city^
 ||lipn.info^
 ||lipstick.com^
@@ -18283,6 +18281,7 @@
 ||mastodon.libresilicon.com^
 ||mastodon.liersch.it^
 ||mastodon.linuxmuster.net^
+||mastodon.linuxserver.io^
 ||mastodon.lithium03.info^
 ||mastodon.lli.be^
 ||mastodon.lmddc.lu^
@@ -20209,7 +20208,6 @@
 ||nitter.iysbdt.xyz^
 ||nitter.jaydenha.uk^
 ||nitter.jinvic.top^
-||nitter.kareem.one^
 ||nitter.klinger.codes^
 ||nitter.kovalev.works^
 ||nitter.kro.kr^
@@ -21478,7 +21476,6 @@
 ||peertube.0011.lt^
 ||peertube.10mn.space^
 ||peertube.1312.media^
-||peertube.ai6yr.org^
 ||peertube.anduin.net^
 ||peertube.anon-kenkai.com^
 ||peertube.arch-linux.cz^
@@ -25972,7 +25969,6 @@
 ||snap-dev.net^
 ||snapads.com^
 ||snapchat.com^
-||snapkit.co^
 ||snapkit.com^
 ||snapmap.com^
 ||snapmap.org^
