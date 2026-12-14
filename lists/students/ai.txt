@@ -322,6 +322,7 @@
 ||ideasai.com^$client=10.10.0.0/16|10.12.50.0/24,important
 ||ideogram.ai^$client=10.10.0.0/16|10.12.50.0/24,important
 ||illustroke.com^$client=10.10.0.0/16|10.12.50.0/24,important
+||image-upscaling.net^$client=10.10.0.0/16|10.12.50.0/24,important
 ||imagine.art^$client=10.10.0.0/16|10.12.50.0/24,important
 ||ingestai.io^$client=10.10.0.0/16|10.12.50.0/24,important
 ||inputai.com^$client=10.10.0.0/16|10.12.50.0/24,important
