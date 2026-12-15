@@ -22099,6 +22099,7 @@
 ||organizedplayfoundation.org^$client=10.10.0.0/16|10.12.50.0/24
 ||orhec.com^$client=10.10.0.0/16|10.12.50.0/24
 ||orientdisplay.com^$client=10.10.0.0/16|10.12.50.0/24
+||origin-a.akamaihd.net^$client=10.10.0.0/16|10.12.50.0/24
 ||origin-games.ru^$client=10.10.0.0/16|10.12.50.0/24
 ||origin.com^$client=10.10.0.0/16|10.12.50.0/24
 ||origin.tv^$client=10.10.0.0/16|10.12.50.0/24
