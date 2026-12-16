@@ -354,6 +354,7 @@
 ||knowbo.ai^$client=10.10.0.0/16|10.12.50.0/24,important
 ||koala.sh^$client=10.10.0.0/16|10.12.50.0/24,important
 ||komo.ai^$client=10.10.0.0/16|10.12.50.0/24,important
+||kore.ai^$client=10.10.0.0/16|10.12.50.0/24,important
 ||korewa.ai^$client=10.10.0.0/16|10.12.50.0/24,important
 ||krea.ai^$client=10.10.0.0/16|10.12.50.0/24,important
 ||lalal.ai^$client=10.10.0.0/16|10.12.50.0/24,important
