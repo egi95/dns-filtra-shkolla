@@ -1,8 +1,8 @@
 ! Title: Mashtrime / scam / fake shops (HaGeZi fake + Block List Project scam)
-! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9657)
+! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9638)
 ! Source: https://blocklistproject.github.io/Lists/adguard/scam-ags.txt (8527)
 ! Licenses: UT1 CC BY-SA 4.0; HaGeZi GPL-3.0; Block List Project see upstream; CasCas2 see repo
-! Domains: 18173
+! Domains: 18154
 ||0-google.com^
 ||007-dvd.com^
 ||01crypto.com^
@@ -224,7 +224,6 @@
 ||abipartyxxl.de^
 ||abkc-pitbulls.com^
 ||abkshoponline.com^
-||abl-finance.com^
 ||abodespot.com^
 ||abofalh.com^
 ||aboundinable.com^
@@ -1195,7 +1194,6 @@
 ||atfinanciialad.com^
 ||atgcpharma.com^
 ||athenafinance.fr^
-||athene-shop.com^
 ||athensreporter.com^
 ||athletadeutschland.com^
 ||athletpharma.com^
@@ -1553,7 +1551,6 @@
 ||bauen-shop-de.com^
 ||bauer-brennstoffe.com^
 ||bauerngarten-fuehrungen.de^
-||bauernhofspiele.com^
 ||baugerateprofi.com^
 ||baukomps.com^
 ||baumantransporte.com^
@@ -1714,6 +1711,7 @@
 ||berger-seidle-shop.de^
 ||bergersjewellery.co.uk^
 ||bergexperten.de^
+||bergfreunde-de.com^
 ||bergkaminholz.at^
 ||bergmannhamburg.de^
 ||bergschatz.de^
@@ -1757,7 +1755,6 @@
 ||best-elekt.com^
 ||best-good-winery.com^
 ||best-lightingfixtures.com^
-||best-musical-discount.com^
 ||best-pdf.com^
 ||best-pharmacy.to^
 ||best-sauna.org^
@@ -2777,6 +2774,7 @@
 ||cargovanddispatchsvc.com^
 ||cargoze.com^
 ||carhartthungary.com^
+||carharttsrbija.com^
 ||carharttsuomi.com^
 ||carhistoryservice.com^
 ||carinfos.net^
@@ -3214,7 +3212,6 @@
 ||clotherdiscount.top^
 ||clothingpickleball.com^
 ||clothingtube.com^
-||cloudapotheke.com^
 ||cloudraylaser.com^
 ||cloudschuhesale.de^
 ||cloudteesdesign.com^
@@ -3723,7 +3720,6 @@
 ||dachshundhomes.com^
 ||dachshunduniverse.com^
 ||dachsonne.com^
-||dackeltraum.com^
 ||dackelwelpen.at^
 ||daddeln.net^
 ||daddiesboysquare.com^
@@ -4136,7 +4132,6 @@
 ||deutschland.com^
 ||deutschlandticket.website^
 ||deutschlandtv-4k.de^
-||deutschtool.com^
 ||deutwaren.de^
 ||devalife.eu^
 ||devifoodgrains.com^
@@ -4396,7 +4391,6 @@
 ||dreamteeg.com^
 ||dreamwardrobe.online^
 ||drechselwebshop.com^
-||drehmoment-shop.com^
 ||dreihundertpunkt.de^
 ||drelkuvizen-at.net^
 ||drelkuvizen-austria.at^
@@ -5068,7 +5062,6 @@
 ||equivalentz.com^
 ||equivalenu.com^
 ||erad-sport.de^
-||eradkultur.de^
 ||eradobox.com^
 ||eradotools.com^
 ||eradsport.de^
@@ -5245,7 +5238,6 @@
 ||evergreenpuppies.net^
 ||evergreenreporter.com^
 ||everlastinge.com^
-||everlastosterreich.at^
 ||eversocute.com^
 ||eversonehandel.at^
 ||everts-handel.shop^
@@ -5441,7 +5433,6 @@
 ||famigo24.de^
 ||familieenhaustiere.de^
 ||familienbegleiterin.de^
-||familiewelpenhaus.com^
 ||family-drugs.net^
 ||family24rx.com^
 ||familybestgifts.com^
@@ -5834,6 +5825,7 @@
 ||footfetishdating.com^
 ||foothillsreview.com^
 ||footjoy-suomi.com^
+||footjoyosterreich.at^
 ||footjoysuomi.com^
 ||footwearpickleball.com^
 ||foracing.com^
@@ -6227,7 +6219,6 @@
 ||gartenbiliger.com^
 ||gartenbillig.com^
 ||gartenbotde.com^
-||gartendekoprada.de^
 ||gartenderelemente.de^
 ||gartendo.de^
 ||gartenecke24.de^
@@ -6292,7 +6283,6 @@
 ||gastigarenergie.com^
 ||gastoniatimes.com^
 ||gastro-max-profi.com^
-||gastrobedarfmarkt.com^
 ||gastromore.de^
 ||gastroteile-shop.com^
 ||gatehoplc.com^
@@ -6449,7 +6439,6 @@
 ||gesundheits-apo.com^
 ||gesundheitskontrolle.com^
 ||gesundmedizinische.com^
-||gesundundklar.com^
 ||get-coolizicoolzy.store^
 ||get-cracked.com^
 ||get-epicooler.com^
@@ -7222,7 +7211,6 @@
 ||heimharmonie.de^
 ||heimhof24.de^
 ||heimjobfinder.de^
-||heimkauf.com^
 ||heimkauf.myshopify.com^
 ||heimliebe24.de^
 ||heimvoll.de^
@@ -7571,7 +7559,6 @@
 ||home-geare.de^
 ||home-saledeals.shop^
 ||home.contractors^
-||homedecordshop.com^
 ||homefavo.com^
 ||homeglownest.com^
 ||homegymsupply.co.uk^
@@ -8267,7 +8254,6 @@
 ||jdbanli.com^
 ||jdflmportexport.de^
 ||jdrmoveis.online^
-||jdsports-eu.com^
 ||jdsportsoutlet.de^
 ||je-decouvre.fr^
 ||jeansrabatt.de^
@@ -8874,7 +8860,6 @@
 ||kraviso.com^
 ||krawattenstore.de^
 ||kreativebodenbelage.com^
-||kreativperlen.com^
 ||kredit-finanzen.com^
 ||kreditberatungs.de^
 ||kreditfuralle.com^
@@ -9396,7 +9381,6 @@
 ||loewe-vom-sauerland.de^
 ||loewe.co.at^
 ||loewedeutschland.de^
-||loftmyhub.com^
 ||lofza.com^
 ||loganpaulrace.com^
 ||loggiawelt.com^
@@ -10653,7 +10637,6 @@
 ||museopradotickets.com^
 ||museuw.com^
 ||musgex.com^
-||musik-laden.com^
 ||musik-planet.com^
 ||musik-zubehoerwerk.com^
 ||musikbuch-noten.com^
@@ -12106,6 +12089,7 @@
 ||pertaminagroups.com^
 ||peryshop.com^
 ||pet-bigfamily.com^
+||petempireonline.com^
 ||peter-schneider.shop^
 ||peterjeskouhren.de^
 ||peterlindenberg.de^
@@ -13411,7 +13395,6 @@
 ||robottagliaerbascontato.com^
 ||robotxmarkt.de^
 ||robozen-fx.com^
-||robustwerkzeug.com^
 ||robuxcodestips.com^
 ||rockchief.com^
 ||rocketdrivers.com^
@@ -13881,6 +13864,7 @@
 ||seatlantanews.com^
 ||seattlecitywire.com^
 ||seawaysexpress.com^
+||sebagodeckshoesireland.com^
 ||sebastian-stenzel.de^
 ||sebluegrassnews.com^
 ||secoloradonews.com^
@@ -14726,7 +14710,6 @@
 ||spiegellhaus.de^
 ||spielbank-badenwurttemberg.de^
 ||spielburgen.com^
-||spieldistreet.shop^
 ||spiele-grotte.de^
 ||spieluniversum.com^
 ||spielwaren-tonies.com^
@@ -16183,7 +16166,6 @@
 ||trinitypoultryfarm.co.za^
 ||trinkbegleiter.shop^
 ||trinkflasche-shop.de^
-||trinkmeistershop.com^
 ||tripadelicashop.com^
 ||tripconten.com^
 ||triple3.net^
@@ -16932,7 +16914,6 @@
 ||warmeholzhaus.com^
 ||warmeluxe.com^
 ||warmrainbow.com^
-||warmthvo.com^
 ||warmwolle.com^
 ||warnerrobinstoday.com^
 ||warrenclintonnews.com^
@@ -17928,6 +17909,7 @@
 ||xxxdirect.com^
 ||xxxlutz-eu.shop^
 ||xxxsales.com^
+||xxxxlutz.shop^
 ||xyblsful.com^
 ||xycmdlau.shop^
 ||xyz.fr^
@@ -18003,7 +17985,6 @@
 ||youmylovep.com^
 ||youngbetee.com^
 ||youngfight.com^
-||younglasuomi.com^
 ||youngstowntimes.com^
 ||your-beau.com^
 ||your-dates.com^
