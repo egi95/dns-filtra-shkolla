@@ -1,8 +1,8 @@
 ! Title: Mashtrime / scam / fake shops (HaGeZi fake + Block List Project scam)
-! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9638)
+! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9626)
 ! Source: https://blocklistproject.github.io/Lists/adguard/scam-ags.txt (8527)
 ! Licenses: UT1 CC BY-SA 4.0; HaGeZi GPL-3.0; Block List Project see upstream; CasCas2 see repo
-! Domains: 18154
+! Domains: 18142
 ||0-google.com^
 ||007-dvd.com^
 ||01crypto.com^
@@ -1338,7 +1338,6 @@
 ||autoteileonlineshop.com^
 ||autoteilepilotpluss.de^
 ||autoteilepreisvergleich.org^
-||autoteilewerkzeug.com^
 ||autotoolmaster24.com^
 ||autoxpedia.com^
 ||autry-deutschland.de^
@@ -1673,7 +1672,6 @@
 ||belagus.com^
 ||beleuchtung-online.com^
 ||beleuchtungprada.com^
-||beleuchtungrabatt.com^
 ||belezapreventiva.com^
 ||beliebteapotheken.com^
 ||belizal.com^
@@ -1863,6 +1861,7 @@
 ||betrugs-check.de^
 ||betrugsrecht.de^
 ||betsonlove.com^
+||bettbezugrabatt.com^
 ||better-affairs.com^
 ||betterme-walking-diet.com^
 ||bettermedshop.com^
@@ -1984,7 +1983,6 @@
 ||billigesanitaerwerkzeuge.com^
 ||billigesfahrrad.com^
 ||billigeuhren.com^
-||billiggarten.com^
 ||billighandyhullen.de^
 ||billigmoebel.de^
 ||billigmountainbike.com^
@@ -2218,7 +2216,6 @@
 ||booksi.com^
 ||bookspot.shop^
 ||boomaya.com^
-||boostedbuys.com^
 ||bootycall-nextdoor.com^
 ||boptions360.com^
 ||borde-brennholzpaulusgmbh.com^
@@ -2384,7 +2381,6 @@
 ||brightfinance.co^
 ||brighthave.com^
 ||brightmeteors.com^
-||brightsidesavings.com^
 ||brightwayv.com^
 ||briibio.com^
 ||brillianci.co^
@@ -2654,7 +2650,6 @@
 ||campinglagern.com^
 ||campingpas.de^
 ||campingspezialisten.com^
-||camptool-shop.com^
 ||canada-hookups.com^
 ||canada-pharmacy-24h.com^
 ||canadacarhistory.com^
@@ -2805,7 +2800,6 @@
 ||casadasinfieis.com^
 ||casadasinfieis.net^
 ||casagetyard.com^
-||casagomart.com^
 ||casaivora.com^
 ||casamarkt.de^
 ||casamo.shop^
@@ -2833,7 +2827,6 @@
 ||casualstreet.de^
 ||casualtry.de^
 ||casualxmail.com^
-||casupermk.best^
 ||cat2fip.co^
 ||catastic.pet^
 ||catbreedersensei.com^
@@ -4507,8 +4500,6 @@
 ||dwellcollect.com^
 ||dwellglory.com^
 ||dwellhavenly.com^
-||dwellingix.com^
-||dwellinguse.com^
 ||dwellivory.com^
 ||dwellserene.com^
 ||dwgbeautyshop.com^
@@ -4771,7 +4762,6 @@
 ||ein-kaffee.de^
 ||einfach-ficken.com^
 ||einfach-oel.com^
-||einfacherkredit.com^
 ||einfachknorke.de^
 ||einfachlagerverwaltung.de^
 ||einfachmobel.com^
@@ -5053,7 +5043,6 @@
 ||equidogkine.com^
 ||equinecetpharma.com^
 ||equipamentoscasarejos.com.br^
-||equipdiscount24.com^
 ||equity-cap.com^
 ||equitycapitals.com^
 ||equitytrade24.com^
@@ -5404,7 +5393,6 @@
 ||fahrradzentrum.com^
 ||fahrradzubehor-prada.com^
 ||fahrradzubehorschritte.com^
-||fahrspab.com^
 ||fahrzeugcamp.com^
 ||fahrzeugkomfort.de^
 ||fahrzeugteile-shop.com^
@@ -5425,6 +5413,7 @@
 ||fakematricandcertificate.com^
 ||faketasche.de^
 ||falinas.at^
+||falinas.de^
 ||falkeco.de^
 ||falken-stein.de^
 ||falkenstahl.de^
@@ -5433,6 +5422,7 @@
 ||famigo24.de^
 ||familieenhaustiere.de^
 ||familienbegleiterin.de^
+||familienzeltneu.com^
 ||family-drugs.net^
 ||family24rx.com^
 ||familybestgifts.com^
@@ -5593,6 +5583,7 @@
 ||fickmeister.com^
 ||fideles.fr^
 ||fidelitydocuments.com^
+||fideltylife.com^
 ||fidsonline.org^
 ||fiduciacarepartners.com^
 ||fiduciaops.com^
@@ -6982,6 +6973,7 @@
 ||guterkauf.com^
 ||guterkauf.com.de^
 ||gutes-angebot.net^
+||gutes-holz.com^
 ||gutgarten.com^
 ||gutgolf.com^
 ||gutkauf.shop^
@@ -7272,7 +7264,6 @@
 ||heizoel24-preise.com^
 ||heizoel24.shop^
 ||heizoel24h.de^
-||heizoelblitz.de^
 ||heizoelbp.de^
 ||heizoeldeal.de^
 ||heizoelhanse.com^
@@ -8340,6 +8331,7 @@
 ||jokery-casino-online.de^
 ||jokerycasino-online.de^
 ||jokesuppremiumcannabis.com^
+||joketland.com^
 ||jokettlannd.com^
 ||joko-musik.com^
 ||jolamsneaker.com^
@@ -8421,7 +8413,6 @@
 ||ka-pharma.com^
 ||kaarifireflye.com^
 ||kabahinfo.net^
-||kabelschuhekaufen.com^
 ||kabilon.com^
 ||kacom.ch^
 ||kadiwo.de^
@@ -8474,6 +8465,7 @@
 ||kamagra-akce.eu^
 ||kamagra-cz.cz^
 ||kamagra-eshop-cesko.cz^
+||kamagra-eshop.cz^
 ||kamagra-eshop.eu^
 ||kamagra-eshop.sk^
 ||kamagra-goedkoop.nl^
@@ -8501,7 +8493,6 @@
 ||kamagra.net^
 ||kamagra.sk^
 ||kamagra.trade^
-||kamagra1.cz^
 ||kamagra365.cz^
 ||kamagra4australia.com^
 ||kamagrabestellen.eu^
@@ -8630,6 +8621,9 @@
 ||keen--shoes.com^
 ||keen.com^
 ||keeninquire.com^
+||keepass.com.au^
+||keepassdb.com^
+||keepasssync.com^
 ||keepsignificance.com^
 ||keeptendency.com^
 ||keilwerth-shop.com^
@@ -8984,6 +8978,7 @@
 ||lampenbillig.com^
 ||lampendream.com^
 ||lampeplus.de^
+||lampeverkauf.com^
 ||lan-gensallz.com^
 ||lan-gensalz.com^
 ||lan-gensalz.de^
@@ -8994,6 +8989,7 @@
 ||landscapet.com^
 ||landscapk.com^
 ||landtechnikdirekt.com^
+||landwirtschaftlicheegbr.com^
 ||landwirtschaftshop.com^
 ||laneconews.com^
 ||lanetjanst.com^
@@ -9426,7 +9422,6 @@
 ||loomzo.com^
 ||loop-earplugsschweiz.com^
 ||loopaura.shop^
-||loopearplugs.at^
 ||looselyrear.com^
 ||looseskirt.com^
 ||loporty.shop^
@@ -9650,6 +9645,7 @@
 ||magiluxe-store.com^
 ||magischepfoten.de^
 ||magischesparfum.de^
+||magiskapk.net^
 ||magiskzip.com^
 ||magneticmissus.com^
 ||magnetismi.com^
@@ -9911,7 +9907,6 @@
 ||mcmillanfirearmsusa.com^
 ||mcmoutlet.de^
 ||mcprograms.com^
-||mdcequipamentos.com^
 ||mdmetalsdiamonds.shop^
 ||mdmexclusives.com^
 ||mdstatewire.com^
@@ -10433,9 +10428,7 @@
 ||moissture.com^
 ||mojakamagra.sk^
 ||moje-lekarna.com^
-||mojekamagra.com^
 ||mojekamagra.cz^
-||mojekamagra.eu^
 ||mojekamagra.pro^
 ||mojekamagra.store^
 ||mojekamagra.top^
@@ -10595,6 +10588,7 @@
 ||mtkusballdriver.com^
 ||mtkusbdriver.com^
 ||mtmfreight.com^
+||mto-service.com^
 ||mtpkitmeds.com^
 ||mualuondi.com^
 ||muckbootdanmark.com^
@@ -11682,6 +11676,7 @@
 ||orbi-mount.com^
 ||orbisolyx.com^
 ||orbitdealsflowtoday.online^
+||orca-slicerr.com^
 ||orca.in.net^
 ||orcaslicer.in.net^
 ||orchesctric.com^
@@ -11932,7 +11927,6 @@
 ||parrotshoponline.com^
 ||parsme.com^
 ||partbelong.com^
-||partfuchs.com^
 ||participanti.com^
 ||participate-into.com^
 ||participatey.com^
@@ -12174,7 +12168,6 @@
 ||philippsthomas.com^
 ||philosophym.com^
 ||philosophyw.com^
-||phippstrailer.com^
 ||phobicchew.com^
 ||phoenix-elektro.com^
 ||phoenixcorp.fr^
@@ -12957,7 +12950,6 @@
 ||rattzekatz.com^
 ||rauchen-jetzt.de^
 ||raum-lust.de^
-||raumbauteile.com^
 ||raumduftpflegebedarf.com^
 ||raven.farm^
 ||ravenciax.shop^
@@ -13515,6 +13507,7 @@
 ||rudolphfly.com^
 ||rudolphmaschine.de^
 ||rufus.tools^
+||rufuse.com^
 ||rugerarmory.com^
 ||rugerarmshopusa.com^
 ||rugerguns-usa.com^
@@ -13727,7 +13720,6 @@
 ||saveeeee.myshopify.com^
 ||savetheduckde.com^
 ||savingsoption.com^
-||savingstsunami.com^
 ||saynebeauty.com^
 ||saynthesis.com^
 ||sbcargo.ru^
@@ -13763,7 +13755,6 @@
 ||schildbaum-gartencenter.de^
 ||schirmlieb.store^
 ||schlafglanz.com^
-||schlaftabletten-rezeptfrei.org^
 ||schleichsite.com^
 ||schleifenpolieren.com^
 ||schloss-pichler.at^
@@ -13966,6 +13957,7 @@
 ||seoklahomanews.com^
 ||separaten.com^
 ||sepgoal.com^
+||sepkicks.com^
 ||sequserial.com^
 ||serenashirt.com^
 ||serenewestern.com^
@@ -14375,7 +14367,6 @@
 ||smartelampen.com^
 ||smartelektroshop.com^
 ||smartesteckdosen.de^
-||smarthauswerk.com^
 ||smarthavanesepuppiesshop.com^
 ||smartheizer.de^
 ||smartinvestorvision.com^
@@ -14485,7 +14476,6 @@
 ||solarpanelshartfordct.com^
 ||solarpanelspalmbayfl.com^
 ||solarplatten24.de^
-||solarpowerde.com^
 ||solarprofi-shop.com^
 ||solarpvwerkzeug.com^
 ||solarsinc.com^
@@ -14707,7 +14697,6 @@
 ||spicydistrict.com^
 ||spidem-kaffee.de^
 ||spiderbaby.xyz^
-||spiegellhaus.de^
 ||spielbank-badenwurttemberg.de^
 ||spielburgen.com^
 ||spiele-grotte.de^
@@ -14795,6 +14784,7 @@
 ||srmsaleskpi.com^
 ||srprisk.com^
 ||srsmotorsports.shop^
+||srylab.bio^
 ||ssdchemicalsupply.com^
 ||ssduniquesolution.com^
 ||sslzertifikatkaufen.de^
@@ -15181,6 +15171,7 @@
 ||sunnyluckday.com^
 ||sunpaym1.world^
 ||sunpowerprofi.de^
+||sunrisefundlimited.com^
 ||sunshinedecorllc.com^
 ||sunshinefinancecorp.us^
 ||sunshinesentinel.com^
@@ -15298,6 +15289,7 @@
 ||swipe-messenger.com^
 ||swiss123.com^
 ||swissalpha.io^
+||swissborg.com-prime.app^
 ||swisscorummanagement.com^
 ||swisslosonline.com^
 ||swissmain.com^
@@ -15515,7 +15507,6 @@
 ||technopers.com^
 ||technpay.net^
 ||techserviceus.com^
-||techsupportchat.de^
 ||techswap.de^
 ||techteesusa.com^
 ||techtraum.com^
@@ -15665,7 +15656,6 @@
 ||thedroppickleballshop.com^
 ||thedutchcartel.com^
 ||theexoticweed.com^
-||theexplorerco.com^
 ||theexpressnewstoday.com^
 ||thefamilycorgis.com^
 ||thefirearmexperts.com^
@@ -15723,7 +15713,6 @@
 ||thequintnewstoday.com^
 ||theralogixonline.com^
 ||therapieschaukel.com^
-||theratouch.shop^
 ||therealmarijuanashop.com^
 ||therecordinc.com^
 ||theredfirst.com^
@@ -16019,7 +16008,6 @@
 ||trade-option.org^
 ||trade-pro.io^
 ||trade-republic.acces-online.com^
-||trade-shop.online^
 ||trade-skins.net^
 ||trade-x.net^
 ||trade.republicgestion.cc^
