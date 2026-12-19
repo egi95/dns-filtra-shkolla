@@ -1,8 +1,8 @@
 ! Title: Mashtrime / scam / fake shops (HaGeZi fake + Block List Project scam)
-! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9626)
+! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9630)
 ! Source: https://blocklistproject.github.io/Lists/adguard/scam-ags.txt (8527)
 ! Licenses: UT1 CC BY-SA 4.0; HaGeZi GPL-3.0; Block List Project see upstream; CasCas2 see repo
-! Domains: 18142
+! Domains: 18146
 ||0-google.com^
 ||007-dvd.com^
 ||01crypto.com^
@@ -1052,7 +1052,6 @@
 ||aradia.com.br^
 ||arbeit-zuhause.com^
 ||arbeitjetzt.com^
-||arbeitsanzuge24.com^
 ||arbeitskleidung-shop.net^
 ||arbet.top^
 ||arbitics.com^
@@ -1594,7 +1593,6 @@
 ||bcryp.net^
 ||bcvc.com^
 ||bd222-online.com^
-||bdgetsju.shop^
 ||bdlcic.com^
 ||bdshop.com^
 ||bdsmattitude.com^
@@ -1753,6 +1751,7 @@
 ||best-elekt.com^
 ||best-good-winery.com^
 ||best-lightingfixtures.com^
+||best-onlinedeal.club^
 ||best-pdf.com^
 ||best-pharmacy.to^
 ||best-sauna.org^
@@ -2183,6 +2182,7 @@
 ||bobostore.de^
 ||bocapital.com^
 ||bodenverlegung-wien.at^
+||boekerrabatt.com^
 ||boerenwebshop.com^
 ||bofxsmartoption.com^
 ||bog-apotheke.com^
@@ -2432,7 +2432,6 @@
 ||bse-capital.com^
 ||bsgate.eu^
 ||bskmarkt.de^
-||bsonlineshophk.com^
 ||btcbinarymate.com^
 ||btcbinaryworld.com^
 ||btcexcelinvest.com^
@@ -6123,7 +6122,6 @@
 ||gain-deals.de^
 ||gain24option.com^
 ||gainexo.com^
-||gainful-markets.com^
 ||gaingeneratorpro.de^
 ||gainicely.com^
 ||galabau-brennholz.com^
@@ -7350,7 +7348,6 @@
 ||henricotimes.com^
 ||henryfirearmsstore.com^
 ||hensel-markt.com^
-||hepldhvp82znjgv.shop^
 ||herbalanabolics.net^
 ||heregobuy.com^
 ||heritagefirearmsusa.com^
@@ -8129,6 +8126,7 @@
 ||iptv-kaufen-germany.shop^
 ||iptvanbieter.at^
 ||iptvkaufen24.shop^
+||ipuroangebote.com^
 ||iq-measure.com^
 ||iq-tradeoption.com^
 ||iqcheckup.com^
@@ -8276,7 +8274,6 @@
 ||jgfood-drinkgmbh.com^
 ||jgfoodgmbh.de^
 ||jhagriconseil.com^
-||jiajo.com^
 ||jimboo.de^
 ||jinbeideutschland.shop^
 ||jinglejogvn.com^
@@ -8516,6 +8513,7 @@
 ||kamagraprodej.com^
 ||kamagrashop.online^
 ||kamagrashop.sk^
+||kamagrastore.cz^
 ||kamagratablets.com^
 ||kamagratrade.cc^
 ||kamagratrade.com^
@@ -8624,6 +8622,7 @@
 ||keepass.com.au^
 ||keepassdb.com^
 ||keepasssync.com^
+||keepassxc.cn^
 ||keepsignificance.com^
 ||keeptendency.com^
 ||keilwerth-shop.com^
@@ -8660,6 +8659,7 @@
 ||kfz-ersatzteile-schuster.de^
 ||kfzonlineabmelden.de^
 ||kfzteileverkaufen.com^
+||kg-finances.com^
 ||kgfghij.com^
 ||khandokerrestaurantonline.com^
 ||khirafashions.com^
@@ -8746,6 +8746,7 @@
 ||klauenpflegeschmid.de^
 ||klaurboutik.shop^
 ||klaus-meat-grill.ch^
+||kleidungangebote.com^
 ||kleidungfrilufts.com^
 ||klein-shop.de^
 ||kleinanzeiqen-verkauf.de^
@@ -10041,7 +10042,6 @@
 ||meingartenwelt.com^
 ||meinindustriebedarf24.com^
 ||meinkofferde.com^
-||meinperfekterlebenslauf.de^
 ||meinradladen.com^
 ||meinrechneronline.de^
 ||meintechnik.de^
@@ -11025,6 +11025,7 @@
 ||newyomingnews.com^
 ||newyorkfinancial.us^
 ||newyorknewsnet.com^
+||nex-um.com^
 ||nexaoutlethub24.shop^
 ||nexavor.shop^
 ||nexeccourierservices.com^
@@ -11679,6 +11680,7 @@
 ||orca-slicerr.com^
 ||orca.in.net^
 ||orcaslicer.in.net^
+||orcaslicers.co^
 ||orchesctric.com^
 ||orchidblazebeauty.com^
 ||orchidnailpooler.com^
@@ -12715,7 +12717,6 @@
 ||pusheen.de-imex.de^
 ||putoufaect.com^
 ||pvenergie24.de^
-||pw-express.com^
 ||pwsupportnumber.com^
 ||pyro-effects.com^
 ||pyro-expression.com^
@@ -12773,6 +12774,7 @@
 ||quatangidol.com^
 ||quatclub.com^
 ||quatinuetio.com^
+||quatrepellets.com^
 ||quatrongroupcargo.com^
 ||quayocchiali.it^
 ||quaysideliverpool.com^
@@ -13957,7 +13959,6 @@
 ||seoklahomanews.com^
 ||separaten.com^
 ||sepgoal.com^
-||sepkicks.com^
 ||sequserial.com^
 ||serenashirt.com^
 ||serenewestern.com^
@@ -16180,6 +16181,7 @@
 ||true-ph.com^
 ||true-pp.com^
 ||true-weightlose.com^
+||truecrypt71a.com^
 ||truenorthoptions.com^
 ||trueph24.com^
 ||truevaluepharmacy.com^
@@ -17880,6 +17882,7 @@
 ||xn--unfi-6pa.ch^
 ||xn--vejazrich-u9a.com^
 ||xnjxhhys.shop^
+||xnvest.com^
 ||xo-trier.de^
 ||xoom.com^
 ||xperiausbdriver.com^
@@ -17995,6 +17998,7 @@
 ||youseenitclothing.com^
 ||yousweeps.com^
 ||youtradefx.com^
+||youyeshop.com^
 ||youzuu.de^
 ||ypa2.sweepstakesalerts.com^
 ||ypeaiyad.shop^

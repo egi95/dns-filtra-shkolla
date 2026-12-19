@@ -1,7 +1,7 @@
 ! Title: Motore kerkimi pa SafeSearch (HaGeZi nosafesearch)
-! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/nosafesearch.txt (101)
+! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/nosafesearch.txt (100)
 ! Licenses: UT1 CC BY-SA 4.0; HaGeZi GPL-3.0; Block List Project see upstream; CasCas2 see repo
-! Domains: 101
+! Domains: 100
 ||100searchengines.com^
 ||alltheinternet.com^
 ||andisearch.com^
@@ -13,7 +13,6 @@
 ||grep.vim.wtf^
 ||h4g3z1-nosafesearch.web.app^
 ||librex.devol.it^
-||librex.me^
 ||librex.nohost.network^
 ||librex.pufe.org^
 ||lx.vern.cc^
