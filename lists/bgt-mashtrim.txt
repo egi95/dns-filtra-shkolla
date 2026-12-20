@@ -1,8 +1,8 @@
 ! Title: Mashtrime / scam / fake shops (HaGeZi fake + Block List Project scam)
-! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9630)
+! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9649)
 ! Source: https://blocklistproject.github.io/Lists/adguard/scam-ags.txt (8527)
 ! Licenses: UT1 CC BY-SA 4.0; HaGeZi GPL-3.0; Block List Project see upstream; CasCas2 see repo
-! Domains: 18146
+! Domains: 18165
 ||0-google.com^
 ||007-dvd.com^
 ||01crypto.com^
@@ -1435,7 +1435,10 @@
 ||bacigalupo-autoteile.de^
 ||back-dani.shop^
 ||backcopond.com^
+||backen-shop.com^
 ||backenundsuben.com^
+||backformen-onsale.com^
+||backformen-shop.com^
 ||backgroundchecks.com^
 ||backlinkdir.com^
 ||backroundn.com^
@@ -1461,6 +1464,7 @@
 ||baise-vite.fr^
 ||baiseunebeurette.com^
 ||bakapaperskft.com^
+||bake-store.com^
 ||bakerrabatt.de^
 ||bakta8.myshopify.com^
 ||bakuronel-ai.net^
@@ -1580,6 +1584,7 @@
 ||bbbtc.cloud^
 ||bbdcontainers.co.za^
 ||bbgadget.de^
+||bbqaccessoriessale.com^
 ||bbqingshop.com^
 ||bbwgirl-nextdoor.co.uk^
 ||bbwgirl-nextdoor.com^
@@ -1869,6 +1874,7 @@
 ||bewarthat.com^
 ||bewerberzentrale.com^
 ||bewerte-den-shop.de^
+||beze.co^
 ||beziehungspersoenlichkeit.de^
 ||bfmmarkets.com^
 ||bfmvip.com^
@@ -2024,6 +2030,7 @@
 ||bioenergielogistik.de^
 ||biographyk.com^
 ||biohealthpharma.net.au^
+||bioherby.de^
 ||bioholzpellets.de^
 ||biologischeshop.com^
 ||biologischestation.de^
@@ -3132,6 +3139,7 @@
 ||ckbeautylife.de^
 ||cklacrho.shop^
 ||claddingsteel.com^
+||claimshub.xyz^
 ||clair-montfils.com^
 ||clapclash.com^
 ||clapreptile.com^
@@ -3992,6 +4000,7 @@
 ||dekoartikelrabatt.de^
 ||dekogoods.de^
 ||dekorabatt.com^
+||dekoration-store.com^
 ||dekorations-o-grod.de^
 ||dekorationsmeister.com^
 ||delcoreview.com^
@@ -5575,6 +5584,7 @@
 ||feuerholzliebe.de^
 ||feuerundgrill.myshopify.com^
 ||fewo-fiedler.de^
+||fewolio.de^
 ||ffcchh.com^
 ||ffinasshop.com^
 ||fiammshop.eu^
@@ -5687,6 +5697,7 @@
 ||firstgoldshop.com^
 ||firstorange.net^
 ||firststatetimes.com^
+||fischenladen.com^
 ||fischenmarken.com^
 ||fischerfashion.com^
 ||fishingdaily.shop^
@@ -5797,6 +5808,7 @@
 ||fodemos.com^
 ||foerdertechniks.com^
 ||fokusfinanz.com^
+||foldingboxesstore.com^
 ||followintg.com^
 ||followslow.com^
 ||fomozo.de^
@@ -5998,6 +6010,7 @@
 ||friendswithdesires.com^
 ||friluftsbillig.com^
 ||friluftsshopde.com^
+||friluftsverkauf.com^
 ||friluftswear.com^
 ||frisch-versand.de^
 ||fritz-container-gmbh.de^
@@ -6201,6 +6214,7 @@
 ||garten-unser.de^
 ||garten-werkzeugshop.com^
 ||garten66.ch^
+||gartenaccessoiresshop.com^
 ||gartenbarriere.com^
 ||gartenbau-service.de^
 ||gartenbaurheinruhr.de^
@@ -6405,6 +6419,7 @@
 ||german-pet-shop.com^
 ||german-soundbox.com^
 ||germandepartmentstore.com^
+||germaniatool.com^
 ||germanlightartistry.com^
 ||germanmanufaktur.de^
 ||germanproduktshop.de^
@@ -7044,6 +7059,7 @@
 ||handnoean.com^
 ||handpanora.com^
 ||handschellen.deveri.de^
+||handsoapstore.com^
 ||handstee.com^
 ||handtholzhandelgmbh.de^
 ||handwerker-katalog.net^
@@ -7871,7 +7887,6 @@
 ||immediatesafety.org^
 ||immerseideal.com^
 ||immersiveaudiotheaters.com^
-||immobilien-verwaltung-walter.de^
 ||immortaltop.de^
 ||immotecta.de^
 ||immureinn.com^
@@ -9022,6 +9037,7 @@
 ||lasolstore.com^
 ||lasportivaoutdoor.com^
 ||lasportivaoutlet.de^
+||lasportivas.at^
 ||lasportivaschuhe.at^
 ||lasportivaworld.com^
 ||lassola.it^
@@ -10717,7 +10733,6 @@
 ||mygreensolaris.ch^
 ||mygunrights.me^
 ||myhandshops.myshopify.com^
-||myhanna.de^
 ||myitaliancharms.com^
 ||myjeepus.com^
 ||mykinkyclub.com^
@@ -11679,6 +11694,7 @@
 ||orbitdealsflowtoday.online^
 ||orca-slicerr.com^
 ||orca.in.net^
+||orcaslicer.ai^
 ||orcaslicer.in.net^
 ||orcaslicers.co^
 ||orchesctric.com^
@@ -12324,6 +12340,7 @@
 ||pokestores.com^
 ||polarloco.com^
 ||polenboeller-deutschland.com^
+||polencapital-aml.mzgw.cc^
 ||polenegermany.de^
 ||poleneoutlet.de^
 ||poleneparis.at^
@@ -12354,7 +12371,6 @@
 ||poolcleaningfortmyersfl.com^
 ||pooldayshop.shop^
 ||pooldealsus.com^
-||poolgearclearance.com^
 ||poolheaterpump.com^
 ||poollogin.com^
 ||poolsaunasupply.com^
@@ -14292,6 +14308,7 @@
 ||skafrica.com^
 ||skechersaustria.at^
 ||skechersdeutschland.de^
+||skechersschuhe.at^
 ||skecherstoresbest.de^
 ||skelvurizont.at^
 ||skgartenbau.de^
@@ -14437,7 +14454,6 @@
 ||sogoinvest.com^
 ||sohigmbh.com^
 ||sohlenlos.com^
-||soideverteilung.com^
 ||sojakerzen.com^
 ||solacebeauty.shop^
 ||solagoshop.de^
@@ -15089,6 +15105,7 @@
 ||studiosflora.de^
 ||studivia.de^
 ||stuffiestoy.com^
+||stuhleangebote.com^
 ||stuhleshop.com^
 ||stuhlgaeng.de^
 ||stunningstuffs.com^
@@ -16166,6 +16183,7 @@
 ||tritonmarkets.com^
 ||triumphanty.com^
 ||triumphty.com^
+||trivio-handel.de^
 ||trktrk.club^
 ||trockenes-brennholz.com^
 ||trockenesholz.de^
@@ -17092,6 +17110,7 @@
 ||werkzeugebillig.com^
 ||werkzeugefurprofis.com^
 ||werkzeugeholz.de^
+||werkzeugerasenmaher.de^
 ||werkzeugheld24.de^
 ||werkzeugkammer.com^
 ||werkzeugland.com^

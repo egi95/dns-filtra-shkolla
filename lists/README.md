@@ -1,6 +1,6 @@
 # Listat (formati AdGuard)
 
-Perditesuar: 2026-12-19 01:18 UTC. Burimi: UT1, Universite Toulouse Capitole, CC BY-SA 4.0.
+Perditesuar: 2026-12-20 00:59 UTC. Burimi: UT1, Universite Toulouse Capitole, CC BY-SA 4.0.
 
 | Lista | Domene | URL per AdGuard Home |
 |---|---|---|
@@ -8,10 +8,10 @@ Perditesuar: 2026-12-19 01:18 UTC. Burimi: UT1, Universite Toulouse Capitole, CC
 | bgt-anashkalimi | 117323 | https://raw.githubusercontent.com/egi95/dns-filtra-shkolla/main/lists/bgt-anashkalimi.txt |
 | bgt-blp-redirect | 108682 | https://raw.githubusercontent.com/egi95/dns-filtra-shkolla/main/lists/bgt-blp-redirect.txt |
 | bgt-droga | 26337 | https://raw.githubusercontent.com/egi95/dns-filtra-shkolla/main/lists/bgt-droga.txt |
-| bgt-hagezi-vpn-proxy | 15431 | https://raw.githubusercontent.com/egi95/dns-filtra-shkolla/main/lists/bgt-hagezi-vpn-proxy.txt |
-| bgt-kercenime | 140277 | https://raw.githubusercontent.com/egi95/dns-filtra-shkolla/main/lists/bgt-kercenime.txt |
+| bgt-hagezi-vpn-proxy | 15421 | https://raw.githubusercontent.com/egi95/dns-filtra-shkolla/main/lists/bgt-hagezi-vpn-proxy.txt |
+| bgt-kercenime | 139397 | https://raw.githubusercontent.com/egi95/dns-filtra-shkolla/main/lists/bgt-kercenime.txt |
 | bgt-lojera | 33769 | https://raw.githubusercontent.com/egi95/dns-filtra-shkolla/main/lists/bgt-lojera.txt |
-| bgt-mashtrim | 18146 | https://raw.githubusercontent.com/egi95/dns-filtra-shkolla/main/lists/bgt-mashtrim.txt |
+| bgt-mashtrim | 18165 | https://raw.githubusercontent.com/egi95/dns-filtra-shkolla/main/lists/bgt-mashtrim.txt |
 | bgt-mesuar-gjithmone | 46 | https://raw.githubusercontent.com/egi95/dns-filtra-shkolla/main/lists/bgt-mesuar-gjithmone.txt |
 | bgt-mesuar-kandidat | 0 | https://raw.githubusercontent.com/egi95/dns-filtra-shkolla/main/lists/bgt-mesuar-kandidat.txt |
 | bgt-mesuar-lojera | 0 | https://raw.githubusercontent.com/egi95/dns-filtra-shkolla/main/lists/bgt-mesuar-lojera.txt |
@@ -20,10 +20,10 @@ Perditesuar: 2026-12-19 01:18 UTC. Burimi: UT1, Universite Toulouse Capitole, CC
 | bgt-proxy-confirmed | 344 | https://raw.githubusercontent.com/egi95/dns-filtra-shkolla/main/lists/bgt-proxy-confirmed.txt |
 | bgt-safesearch | 100 | https://raw.githubusercontent.com/egi95/dns-filtra-shkolla/main/lists/bgt-safesearch.txt |
 | bgt-siguria | 25479 | https://raw.githubusercontent.com/egi95/dns-filtra-shkolla/main/lists/bgt-siguria.txt |
-| bgt-sociale | 35231 | https://raw.githubusercontent.com/egi95/dns-filtra-shkolla/main/lists/bgt-sociale.txt |
+| bgt-sociale | 35373 | https://raw.githubusercontent.com/egi95/dns-filtra-shkolla/main/lists/bgt-sociale.txt |
 | bgt-spamhaus-drop | 0 | https://raw.githubusercontent.com/egi95/dns-filtra-shkolla/main/lists/bgt-spamhaus-drop.txt |
 | bgt-tor-ip | 0 | https://raw.githubusercontent.com/egi95/dns-filtra-shkolla/main/lists/bgt-tor-ip.txt |
-| bgt-torrent | 67167 | https://raw.githubusercontent.com/egi95/dns-filtra-shkolla/main/lists/bgt-torrent.txt |
+| bgt-torrent | 67424 | https://raw.githubusercontent.com/egi95/dns-filtra-shkolla/main/lists/bgt-torrent.txt |
 | bgt-video | 27900 | https://raw.githubusercontent.com/egi95/dns-filtra-shkolla/main/lists/bgt-video.txt |
 | ut1-agressif | 266 | https://raw.githubusercontent.com/egi95/dns-filtra-shkolla/main/lists/ut1-agressif.txt |
 | ut1-ai | 77 | https://raw.githubusercontent.com/egi95/dns-filtra-shkolla/main/lists/ut1-ai.txt |

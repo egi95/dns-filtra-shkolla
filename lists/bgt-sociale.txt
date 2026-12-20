@@ -1,12 +1,12 @@
 ! Title: Rrjete sociale (UT1 social_networks + HaGeZi social + Block List Project facebook, tiktok, twitter)
 ! Source: UT1 social_networks (715)
 ! Source: bgt-mesuar-sociale.txt (3)
-! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/social.txt (8169)
+! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/social.txt (8312)
 ! Source: https://blocklistproject.github.io/Lists/adguard/facebook-ags.txt (22361)
 ! Source: https://blocklistproject.github.io/Lists/adguard/tiktok-ags.txt (3722)
 ! Source: https://blocklistproject.github.io/Lists/adguard/twitter-ags.txt (1193)
 ! Licenses: UT1 CC BY-SA 4.0; HaGeZi GPL-3.0; Block List Project see upstream; CasCas2 see repo
-! Domains: 35231
+! Domains: 35373
 ||0-1.fb.me^
 ||0-144-243f1.fbjs.facebook.com^
 ||0-157-99-m.lite.facebook.com^
@@ -12743,6 +12743,7 @@
 ||i.isnssdk.com.edgekey.net^
 ||i.l.bytedns.net^
 ||i.messenger.com^
+||i.opnxng.com^
 ||i.org^
 ||i.pstatp.com^
 ||i.qwp.moe^
@@ -17104,6 +17105,28 @@
 ||library.musical.ly^
 ||librarysocialism.social^
 ||librarything.com^
+||libreddit.bus-hit.me^
+||libreddit.cachyos.org^
+||libreddit.diffraction.dev^
+||libreddit.domain.glass^
+||libreddit.eu.org^
+||libreddit.freedit.eu^
+||libreddit.hu^
+||libreddit.kavin.rocks^
+||libreddit.kutay.dev^
+||libreddit.kylrth.com^
+||libreddit.lunar.icu^
+||libreddit.mha.fi^
+||libreddit.northboot.xyz^
+||libreddit.oxymagnesium.com^
+||libreddit.privacy.com.de^
+||libreddit.privacydev.net^
+||libreddit.projectsegfau.lt^
+||libreddit.pussthecat.org^
+||libreddit.spike.codes^
+||libreddit.strongthany.cc^
+||libreddit.tiekoetter.com^
+||libreddit.tux.pizza^
 ||librepoop.de^
 ||librepunk.club^
 ||libretic.fr^
@@ -17120,6 +17143,7 @@
 ||lifergeek.social^
 ||light-novels-fr.com^
 ||light.contact^
+||lightbrd.com^
 ||lightcrystal.fedicity.net^
 ||lighthouse.co.im^
 ||lightparty.me^
@@ -17400,6 +17424,15 @@
 ||lovento.com^
 ||lowtech.li^
 ||lp1.pstatp.com^
+||lr.4201337.xyz^
+||lr.aeong.one^
+||lr.artemislena.eu^
+||lr.ggtyler.dev^
+||lr.n8pjl.ca^
+||lr.ptr.moe^
+||lr.quitaxd.online^
+||lr.slipfox.xyz^
+||lr.vern.cc^
 ||ls-freunde.d-empires.de^
 ||lsbt.me^
 ||lsngl.us^
@@ -20234,6 +20267,7 @@
 ||nitter.iysbdt.xyz^
 ||nitter.jaydenha.uk^
 ||nitter.jinvic.top^
+||nitter.kareem.one^
 ||nitter.klinger.codes^
 ||nitter.kovalev.works^
 ||nitter.kro.kr^
@@ -20242,6 +20276,7 @@
 ||nitter.meowing.monster^
 ||nitter.mie.foundation^
 ||nitter.miningtcup.me^
+||nitter.net^
 ||nitter.netbub.com^
 ||nitter.nohost.network^
 ||nitter.noodlemaps.net^
@@ -23285,9 +23320,16 @@
 ||qz-mm.messenger.com^
 ||qzone.qq.com^
 ||r-pk.cinyour.facebook.com^
+||r.darklab.sh^
+||r.darrennathanael.com^
+||r.genit.al^
+||r.ggtyler.dev^
+||r.iii.st^
+||r.naa.gg^
 ||r.nf^
 ||r.snssdk.com^
 ||r.town^
+||r.walkx.fyi^
 ||r01.m.beta.facebook.com^
 ||r1b.it^
 ||r3dnvmbr.xyz^
@@ -23344,6 +23386,7 @@
 ||rdg.facebook.com^
 ||rdma.twitter.com^
 ||rdrama.co^
+||rdt.trom.tf^
 ||reachtheworldonfacebook.com^
 ||react.com^
 ||reactjs.com^
@@ -23374,11 +23417,28 @@
 ||rect.al^
 ||recvoid.new.facebook.com^
 ||red-note.co^
+||red.arancia.click^
+||red.artemislena.eu^
+||red.ngn.tf^
+||red.randindustries.tech^
 ||redbull.twitter.com^
 ||redcarpet.twitter.com^
 ||redd.it^
+||reddit.adminforge.de^
+||reddit.baby^
 ||reddit.com^
+||reddit.idevicehacked.com^
+||reddit.invak.id^
+||reddit.jeremyh.xyz^
 ||reddit.kokomo.cloud^
+||reddit.leptons.xyz^
+||reddit.lol^
+||reddit.nerdvpn.de^
+||reddit.owo.si^
+||reddit.rtrace.io^
+||reddit.simo.sh^
+||reddit.smnz.de^
+||reddit.utsav2.dev^
 ||redditmail.com^
 ||redditmedia.com^
 ||redditstatic.com^
@@ -23387,6 +23447,58 @@
 ||redirector-pay.fbjs.facebook.com^
 ||redirectvirusgoogle.cinyour.facebook.com^
 ||redkix.com^
+||redlib.4o1x5.dev^
+||redlib.baczek.me^
+||redlib.bdamokos.org^
+||redlib.blueberry.reallyaweso.me^
+||redlib.bunk.lol^
+||redlib.cakez.net^
+||redlib.catsarch.com^
+||redlib.com^
+||redlib.cow.rip^
+||redlib.discard.no^
+||redlib.dnfetheus.xyz^
+||redlib.ducks.party^
+||redlib.einfachzocken.eu^
+||redlib.freedit.eu^
+||redlib.frontendfriendly.xyz^
+||redlib.hbubli.cc^
+||redlib.incogniweb.net^
+||redlib.jaydenha.uk^
+||redlib.kareem.one^
+||redlib.kittywi.re^
+||redlib.kuuro.net^
+||redlib.libregalaxy.org^
+||redlib.linuxenby.is^
+||redlib.mask.sh^
+||redlib.matthew.science^
+||redlib.mie.foundation^
+||redlib.minihoot.site^
+||redlib.miningtcup.me^
+||redlib.mint.lgbt^
+||redlib.nadeko.net^
+||redlib.nezumi.party^
+||redlib.nirn.quest^
+||redlib.nohost.network^
+||redlib.nornic.de^
+||redlib.orangenet.cc^
+||redlib.perennialte.ch^
+||redlib.privacy.com.de^
+||redlib.privacy.deals^
+||redlib.privacyredirect.com^
+||redlib.privadency.com^
+||redlib.private.coffee^
+||redlib.r4fo.com^
+||redlib.reallyaweso.me^
+||redlib.scanash.xyz^
+||redlib.seasi.dev^
+||redlib.thebunny.zone^
+||redlib.tiekoetter.com^
+||redlib.tux.pizza^
+||redlib.utilibre.org^
+||redlib.vimmer.dev^
+||redlib.xn--hackerhhle-kcb.org^
+||redlib.zanity.net^
 ||rednote.bio^
 ||rednote.club^
 ||rednote.ltd^
@@ -23505,6 +23617,11 @@
 ||rivals.space^
 ||riverwood.town^
 ||rknyman.net^
+||rl.blitzw.in^
+||rl.bloat.cat^
+||rl.citw.lgbt^
+||rl.rootdo.com^
+||rl.zorby.top^
 ||rls.social^
 ||ro-mastodon.puyo.jp^
 ||ro-ro.ad-dk.lite.facebook.com^
@@ -23985,6 +24102,7 @@
 ||sacred.harpy.faith^
 ||sad.earth^
 ||safejust.space^
+||safereddit.com^
 ||safety.instagram.com^
 ||safety.twitter.com^
 ||sagawardsredcarpet.twitter.com^
@@ -25374,7 +25492,6 @@
 ||seattle.pink^
 ||sechtor.social^
 ||secrets.brussels^
-||sect.sunbutt.faith^
 ||secure-edge-latest-shv-01-iev1.facebook.com^
 ||secure-edge-latest-shv-01-jnb1.facebook.com^
 ||secure-edge-latest-shv-01-vie1.facebook.com^
@@ -26031,6 +26148,8 @@
 ||sniper-boe.byted.org^
 ||snipesearch.video^
 ||snipit.org^
+||snoo.habedieeh.re^
+||snoo.ioens.is^
 ||snooker.uk.to^
 ||snowdon.jp^
 ||snowfan.it^
@@ -27832,6 +27951,7 @@
 ||t.dlyang.me^
 ||t.facebook.com^
 ||t.gfscs.com^
+||t.sneed.network^
 ||t.tiktok.com^
 ||t.tiktok.com.edgesuite.net^
 ||t.update.fbsbx.com^
@@ -27927,6 +28047,7 @@
 ||tcp.fm^
 ||tcs-maliva-lb-useast2a.byteoversea.net^
 ||td.twitter.com^
+||td.vern.cc^
 ||tdapi.twitter.com^
 ||tdocs.fb.com^
 ||tdweb.twitter.com^
@@ -27969,7 +28090,28 @@
 ||techprep.fb.com^
 ||techstart.fb.com^
 ||techtoots.com^
+||teddit.adminforge.de^
+||teddit.bus-hit.me^
+||teddit.domain.glass^
+||teddit.garudalinux.org^
+||teddit.ggc-project.de^
+||teddit.hostux.net^
+||teddit.httpjames.space^
+||teddit.kavin.rocks^
+||teddit.laserdisc.tokyo^
+||teddit.namazso.eu^
+||teddit.nautolan.racing^
 ||teddit.net^
+||teddit.no-logs.com^
+||teddit.privacytools.io^
+||teddit.projectsegfau.lt^
+||teddit.pussthecat.org^
+||teddit.rawbit.ninja^
+||teddit.sethforprivacy.com^
+||teddit.tinfoil-hat.net^
+||teddit.tokhmi.xyz^
+||teddit.xbdm.fun^
+||teddit.zaggy.nl^
 ||teekaewpreecha2555.6461796c6967687477696e64796a616e6540686f746d616message.fb.me^
 ||teekay.alpha.facebook.com^
 ||teem.m.facebook.com^
