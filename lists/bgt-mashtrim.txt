@@ -1,8 +1,8 @@
 ! Title: Mashtrime / scam / fake shops (HaGeZi fake + Block List Project scam)
-! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9649)
+! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9660)
 ! Source: https://blocklistproject.github.io/Lists/adguard/scam-ags.txt (8527)
 ! Licenses: UT1 CC BY-SA 4.0; HaGeZi GPL-3.0; Block List Project see upstream; CasCas2 see repo
-! Domains: 18165
+! Domains: 18176
 ||0-google.com^
 ||007-dvd.com^
 ||01crypto.com^
@@ -11,7 +11,6 @@
 ||0hyzxx-rc.myshopify.com^
 ||0xf.org^
 ||1-123hp.com^
-||1-rx-shop.com^
 ||1001-amulette.de^
 ||1001tafelkleden.com^
 ||100dayloans.com^
@@ -630,7 +629,6 @@
 ||allskigear.com^
 ||allstarfamilypets.com^
 ||allstarshirt.com^
-||allstickers.org^
 ||alltagsbeauty.de^
 ||alltestbanksolutions.com^
 ||allthingspersonalised.com^
@@ -1614,6 +1612,7 @@
 ||beaglepuppies.simdif.com^
 ||beaglepupps.homesteadcloud.com^
 ||beambright.de^
+||beamg.de^
 ||beamingwise.com^
 ||beamingwise.net^
 ||beansolutions.co.za^
@@ -2877,7 +2876,6 @@
 ||cecebuy.com^
 ||cedarfinance.com^
 ||cedarrapidstoday.com^
-||cefybzep.shop^
 ||celebtoysshop.com^
 ||celerypets.com^
 ||celibo.net^
@@ -3527,6 +3525,7 @@
 ||crankangebote.com^
 ||craptraffic.com^
 ||craveless.at^
+||crazygames.shop^
 ||crazyunbelieavablefunnel.com^
 ||creamywear.com^
 ||creatableshop.com^
@@ -4512,6 +4511,7 @@
 ||dwellserene.com^
 ||dwgbeautyshop.com^
 ||dwnewstoday.com^
+||dws-international.com^
 ||dwvqqwr.shop^
 ||dynamexcourierservice.com^
 ||dynamicabin.com^
@@ -5738,6 +5738,7 @@
 ||flavourg.com^
 ||fleetpostexpress.com^
 ||fleischfresser-holzbau.de^
+||fleurops.com^
 ||flexbikes.de^
 ||flexihubstore.com^
 ||flexioptions.com^
@@ -5902,7 +5903,6 @@
 ||fraavy.com^
 ||fragonard.co.at^
 ||fragrantk.com^
-||framezegame.com^
 ||france-finances.com^
 ||francemusicstore.com^
 ||francesca-offers.com^
@@ -5936,7 +5936,6 @@
 ||freegiftcodegenerator.com^
 ||freegiftcodes.eu^
 ||freegiftcodes.get-cracked.com^
-||freegurumk.best^
 ||freeitunes.cc^
 ||freeitunes.org^
 ||freeliker.net^
@@ -6199,6 +6198,7 @@
 ||gardenpoint.info^
 ||gardensvergen30.myshopify.com^
 ||gardensvergen36.myshopify.com^
+||gardentoolssale.com^
 ||gardenweeddispensary.com^
 ||gardeprowildkamera.de^
 ||garlandfarmranch.com^
@@ -6834,7 +6834,6 @@
 ||greenbird-shop.com^
 ||greencarecannabisdispensary.com^
 ||greencrosspharmacy.online^
-||greendax.com^
 ||greenecotimes.com^
 ||greeneggstore.de^
 ||greenerforex.com^
@@ -7311,7 +7310,6 @@
 ||heizungonlineshop.com^
 ||heizungs-solar-webshop.de^
 ||heizungselement.com^
-||heizungsinsel.de^
 ||heizungsolar.com^
 ||heizungstechnik-online.de^
 ||heizungstechworld.com^
@@ -8004,6 +8002,7 @@
 ||info-shop-online.com^
 ||info-transzone.com^
 ||infodir.net^
+||infoscrypto.com^
 ||infox24.de^
 ||infraredsaunaspot.com^
 ||ingbroker.com^
@@ -8578,6 +8577,7 @@
 ||kapulet.com^
 ||karawane-handel24.de^
 ||karedeutschland.com^
+||karger-agentur.de^
 ||karhuskor.com^
 ||karismalabel.de^
 ||karlgarten.com^
@@ -8995,6 +8995,7 @@
 ||lampendream.com^
 ||lampeplus.de^
 ||lampeverkauf.com^
+||lampslightsshop.com^
 ||lan-gensallz.com^
 ||lan-gensalz.com^
 ||lan-gensalz.de^
@@ -9261,6 +9262,7 @@
 ||liebesenioren.com^
 ||liebesfreud.de^
 ||liebly.de^
+||liewoodd.shop^
 ||lifeaccessoriessupply.com^
 ||lifeandluck.com^
 ||lifebeautyme.com^
@@ -9367,7 +9369,6 @@
 ||lkwpetru-shop.com^
 ||ll-sheins.com^
 ||ller.net^
-||lloyd.co.at^
 ||lloydschuhesale.de^
 ||lmfmotoculture.com^
 ||loadbike.com^
@@ -10708,7 +10709,6 @@
 ||mycosmeticshop.de^
 ||mycraftypad.com^
 ||mycrisisgear.com^
-||mycrypto24.com^
 ||mycutegirlfriends.com^
 ||mydarling.ru^
 ||mydealz.live^
@@ -11438,6 +11438,7 @@
 ||officeway.net^
 ||official-coupons.com^
 ||officialdtspharmacy.shop^
+||officialfixdessertchocolatier.com^
 ||officialliker.co^
 ||officialppmeme.com^
 ||officialrenewritualsupplement.shop^
@@ -12541,7 +12542,6 @@
 ||primuselektro.de^
 ||princeandchrislogistics.com^
 ||princewilliamreporter.com^
-||prinsale.com^
 ||print-driver-fr.com^
 ||print-driver.com^
 ||print-driver.jp^
@@ -12914,6 +12914,7 @@
 ||radsport-viernheim.de^
 ||radteiledeal.com^
 ||radteilewahl.com^
+||radtrikotoutlet.de^
 ||radtrikottourdefrance.de^
 ||radverkauf.com^
 ||radzeit.com^
@@ -13610,6 +13611,7 @@
 ||sale-live.com^
 ||sale-meds.com^
 ||sale-onlines.shop^
+||sale-perfume.com^
 ||sale-scape.de^
 ||saleelectrical.com^
 ||saleemrizwan.com^
@@ -13632,6 +13634,7 @@
 ||salestore-vip.shop^
 ||salestores.shop^
 ||salewa-cz-2026.myshoplaza.com^
+||salewawanderschuhe.de^
 ||saleworkshopequip.com^
 ||sallyteacuppugs.com^
 ||salmanaviary.com^
@@ -13975,6 +13978,7 @@
 ||seoklahomanews.com^
 ||separaten.com^
 ||sepgoal.com^
+||sepkicks.com^
 ||sequserial.com^
 ||serenashirt.com^
 ||serenewestern.com^
@@ -14344,6 +14348,7 @@
 ||skysupp.com^
 ||skytee3d.com^
 ||skyvault.ltd^
+||sl-handel.de^
 ||sl-leasinggesmbh.at^
 ||slavianstore.com^
 ||slc.net.sa^
@@ -15564,6 +15569,7 @@
 ||telegraphk.com^
 ||telekom-dresden.de^
 ||telesys-market.com^
+||teller-store.com^
 ||tellidex.io^
 ||tellofamilyyorkiepuppies.company.site^
 ||temp-dxvrqxhirzbigzysagqp.webadorsite.com^
@@ -15740,6 +15746,7 @@
 ||thermentausch-gwhs.at^
 ||thermohands.de^
 ||thermomix.world^
+||thermoscup-shop.com^
 ||thermotrix.de^
 ||therunamukranch.com^
 ||therushlightstore.com^
@@ -15832,6 +15839,7 @@
 ||tippsfurkaufhauser.com^
 ||tirzepatyd.eu^
 ||tisasgunstore.com^
+||tischlampenstore.com^
 ||tischlerei-brouns.de^
 ||tischlerei-eckart.de^
 ||tischlereijache-shop.de^
@@ -15952,6 +15960,7 @@
 ||topfastorder.com^
 ||topgartenservice.de^
 ||topgastronomie.com^
+||topglas.shop^
 ||topgradessdchemical.com^
 ||topgunsonlines.com^
 ||tophealthpharmacy.com^
@@ -16716,6 +16725,7 @@
 ||villawuffgmbh.com^
 ||villena.shop^
 ||villentoonlinecasino.org^
+||villeroy.shop^
 ||vimacsigns.com^
 ||vinabalo.com^
 ||vincentpitbulls.com^
@@ -17076,7 +17086,6 @@
 ||wellensteynshopde.com^
 ||wellindal.de^
 ||wellinluck.com^
-||wellnessreviews.de^
 ||wellnesssiteshop.com^
 ||wellott.com^
 ||welovedoodles.com^
@@ -17853,6 +17862,7 @@
 ||xboxcode.mediafiire.com^
 ||xboxlivegenerator.com^
 ||xboxlivegoldcodes.com^
+||xcoinbroker.com^
 ||xcolander.com^
 ||xcover.com^
 ||xdating.com^
@@ -17962,6 +17972,7 @@
 ||yesweli.com^
 ||yeswevibe.com^
 ||yeti-southafrica.co.za^
+||yeti.com.de^
 ||yeyvibe.com^
 ||yeyvibes.com^
 ||yguxodod.shop^
