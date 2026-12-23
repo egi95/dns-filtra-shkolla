@@ -1,8 +1,8 @@
 ! Title: Mashtrime / scam / fake shops (HaGeZi fake + Block List Project scam)
-! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9685)
+! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9690)
 ! Source: https://blocklistproject.github.io/Lists/adguard/scam-ags.txt (8527)
 ! Licenses: UT1 CC BY-SA 4.0; HaGeZi GPL-3.0; Block List Project see upstream; CasCas2 see repo
-! Domains: 18201
+! Domains: 18206
 ||0-google.com^
 ||007-dvd.com^
 ||01crypto.com^
@@ -1107,6 +1107,7 @@
 ||art-portrait.de^
 ||artcrochetshop.com^
 ||artdecorhome.store^
+||artek.com.de^
 ||artelia-boutique.com^
 ||artemondo.eu^
 ||arteo-host.store^
@@ -1570,7 +1571,6 @@
 ||bauwerkhaus.com^
 ||bauzeug.de^
 ||bavierth.shop^
-||bawz.store^
 ||baxterstorey-catering.com^
 ||baybaysshop.com^
 ||bayer-heizen.at^
@@ -1946,6 +1946,7 @@
 ||bikefactoryplus.shop^
 ||bikegadgetde.com^
 ||bikegearsupply.com^
+||bikeheld24.de^
 ||bikehelfer.com^
 ||bikehelmlab.com^
 ||bikehighway.com^
@@ -2061,7 +2062,6 @@
 ||bitcoinera.com^
 ||bitcoingoldexpert.com^
 ||bitcoinminingplan.com^
-||bitebuns.com^
 ||bitfinancial.info^
 ||bitfinexup.org^
 ||bitgetzx.com^
@@ -2208,6 +2208,7 @@
 ||bonficegermany.myshopify.com^
 ||bongochat.de^
 ||bongochat.me^
+||bonnavenegoce.com^
 ||bonnieandbloom.com^
 ||bonsaiexperte.com^
 ||bonvya.com^
@@ -2625,6 +2626,7 @@
 ||cafiros.com^
 ||cafworldwide.com^
 ||cairnsport.de^
+||cake-wallet-web.at^
 ||calcusawfuri.com^
 ||calendarm.com^
 ||cali-ammoandgunshop.com^
@@ -3561,6 +3563,7 @@
 ||criteriont.com^
 ||crivasa.com^
 ||crochetroses.com^
+||crocsoutlet.co.at^
 ||crokdalien.com^
 ||cromelollakennel.co.za^
 ||cronetrium-system-fr.com^
@@ -4142,6 +4145,7 @@
 ||devifoodgrains.com^
 ||devotecontribute.com^
 ||devoteonese.com^
+||deweinwelthub.com^
 ||dexer-handel.de^
 ||dezpez.com^
 ||dfarmaventures.com^
@@ -4279,7 +4283,6 @@
 ||dmg-support.com^
 ||dmrbremsbelag.com^
 ||dmsmax.com^
-||dnsloiwm.shop^
 ||do-it-tonight.com^
 ||doberman-puppies.business.site^
 ||dobermanbreeder.shop^
@@ -4668,6 +4671,7 @@
 ||ebikescooterfix.com^
 ||ebiketeilekauf.com^
 ||ebiketeileverkaufe.com^
+||ebikezubehoer.com^
 ||ebm-heimwerk.com^
 ||ebuycialis.com^
 ||ebuyg.mom^
@@ -4777,7 +4781,6 @@
 ||einfach-ficken.com^
 ||einfach-oel.com^
 ||einfachknorke.de^
-||einfachlagerverwaltung.de^
 ||einfachmobel.com^
 ||einfahbacken.de^
 ||einkaufsplattform-driver.de^
@@ -5172,7 +5175,6 @@
 ||eu.zooplusclub.com^
 ||eufm.eu^
 ||euglobalservices.com^
-||eumldnvk.shop^
 ||eunits.de^
 ||eurlexodus.com^
 ||eurltddiffusion.com^
@@ -6391,7 +6393,6 @@
 ||genussfein.com^
 ||genussfrei.com^
 ||genusskeller.com^
-||genusstropf.com^
 ||geoflirt.com^
 ||geographyt.com^
 ||geoitymetri.com^
@@ -7152,6 +7153,7 @@
 ||haushaltsreich.de^
 ||haushaltswarendiscount.shop^
 ||hausmarkt24.com^
+||hausmobel-de.com^
 ||hausofvedashop.com^
 ||hausonline24.com^
 ||hauspellets.de^
@@ -7181,7 +7183,6 @@
 ||hcwco.com^
 ||hdfcbk.io^
 ||hdfccard.ubona.com^
-||hdnmjlpy.shop^
 ||headboards.co^
 ||headsupbaby.com^
 ||healingjewelrystore.com^
@@ -7561,6 +7562,7 @@
 ||holzundkunststueble.de^
 ||holzundpellets.com^
 ||holzundwerkzeug-bestequalitat.de^
+||holzverkauf-lfl.shop^
 ||holzwaermedirekt.de^
 ||holzwerke-unikat.de^
 ||holzwerks.de^
@@ -8511,6 +8513,7 @@
 ||kamagra.at^
 ||kamagra.guru^
 ||kamagra.hr^
+||kamagra.io^
 ||kamagra.love^
 ||kamagra.net^
 ||kamagra.sk^
@@ -9106,6 +9109,7 @@
 ||leckerdirekt.com^
 ||leckerwurzede.com^
 ||lecoindesinfideles.com^
+||lecoinfraicheur.com^
 ||lecreusets.de^
 ||leder-hermann.com^
 ||ledger.com.ag^
@@ -9987,6 +9991,7 @@
 ||medievaldiffusion.com^
 ||medikamente-rezeptfrei.com^
 ||medikamenteonlinebestellen.com^
+||medimaxstore.de^
 ||medinatoday.com^
 ||mediplus-berlin.de^
 ||medirao.com^
@@ -10114,6 +10119,7 @@
 ||mendyskennel.co.za^
 ||menido.de^
 ||menily.com^
+||menilyshop.com^
 ||mens-health-ph.com^
 ||mentech.shop^
 ||meowpinky.com^
@@ -10437,6 +10443,7 @@
 ||modvigil.sk^
 ||moebel-haushalt.de^
 ||moebel-onlineshop.com^
+||moebel-rieder-abverkauf.de^
 ||moebel-thiems.com^
 ||moebelkick.de^
 ||moebellagerhaus.com^
@@ -11765,7 +11772,6 @@
 ||oschuetz.de^
 ||oscycling.com^
 ||osgear.ws^
-||osiris.com.de^
 ||osiriscards.store^
 ||osirisfi.com^
 ||osirisshoes.de^
@@ -13367,7 +13373,6 @@
 ||riflestoreusa.com^
 ||rigando.de^
 ||rigebnqe.shop^
-||rigox.de^
 ||rileyblossom.com^
 ||rileyheftman.shop^
 ||rimocontainersgmbh.de^
@@ -13958,7 +13963,6 @@
 ||selection.ru^
 ||selenlictio.com^
 ||sellano.de^
-||sellhqvs.best^
 ||selorentiva.com^
 ||selvorinai.net^
 ||selwynmelis.com^
@@ -13997,6 +14001,7 @@
 ||seoklahomanews.com^
 ||separaten.com^
 ||sepgoal.com^
+||sepkicks.com^
 ||sequserial.com^
 ||serenashirt.com^
 ||serenewestern.com^
