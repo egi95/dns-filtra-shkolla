@@ -1,8 +1,8 @@
 ! Title: Mashtrime / scam / fake shops (HaGeZi fake + Block List Project scam)
-! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9672)
+! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9665)
 ! Source: https://blocklistproject.github.io/Lists/adguard/scam-ags.txt (8527)
 ! Licenses: UT1 CC BY-SA 4.0; HaGeZi GPL-3.0; Block List Project see upstream; CasCas2 see repo
-! Domains: 18188
+! Domains: 18181
 ||0-google.com^
 ||007-dvd.com^
 ||01crypto.com^
@@ -75,7 +75,6 @@
 ||21shoesshop.com^
 ||24-fahrradladen.com^
 ||24-modellstore.com^
-||24-pharm.com^
 ||247blue.de^
 ||247chatsupport.net^
 ||247optionstrade.com^
@@ -1150,7 +1149,6 @@
 ||asianfucking-nextdoor.com^
 ||asianmatchmate.com^
 ||asiathaitrading.com^
-||asics-sale.de^
 ||asicsde.de^
 ||asicsdeutschland.de^
 ||asicskuwaitsale.com^
@@ -1261,6 +1259,7 @@
 ||aurorastocks.com^
 ||aurorastore.pro^
 ||aurudium.com^
+||aurum-foundation.com^
 ||aurum.foundation^
 ||aus-gelassen.de^
 ||ausdispensary.net^
@@ -1424,7 +1423,6 @@
 ||babyglueck.shop^
 ||babynippon.com^
 ||babyschlafsack-abc.de^
-||babywarepromo.com^
 ||bacessmces.com^
 ||bacharmohamed.com^
 ||bachmann-handel.de^
@@ -2326,7 +2324,6 @@
 ||brenner-berlin.com^
 ||brennholz-anhaenger.de^
 ||brennholz-brennstoff.com^
-||brennholz-emsland.de^
 ||brennholz-forstservice-gilbert.de^
 ||brennholz-friedrich.com^
 ||brennholz-hans.de^
@@ -2423,7 +2420,6 @@
 ||brownellsigsauerguns.com^
 ||brownellskimberguns.com^
 ||browningforsale.com^
-||brunateschuhewerksverkauf.de^
 ||brunnercampen.com^
 ||brunoberg.com^
 ||brunsohnbrennholz.de^
@@ -3913,7 +3909,6 @@
 ||debgratin.com^
 ||deboplay.com^
 ||debot-maschinen.de^
-||decantersale.com^
 ||decaturtimes.com^
 ||decentsake.com^
 ||decideonlove.com^
@@ -5077,7 +5072,6 @@
 ||erik-online.company.site^
 ||erinnersegel.com^
 ||erix9.myshopify.com^
-||erjteroerp.xyz^
 ||erleseneweine24.com^
 ||ermatransport.com^
 ||erminology.com^
@@ -5250,6 +5244,7 @@
 ||evolveyourdog.com^
 ||evoqueebikeshop.shop^
 ||evoragaming.com^
+||ewigerbund.org^
 ||ewjt.podologie-kubiak.de^
 ||ewzmvasz.shop^
 ||exactous.com^
@@ -5477,7 +5472,6 @@
 ||fashionan.com^
 ||fashionbees.in^
 ||fashiongirl24.de^
-||fashionlink.store^
 ||fashionwork.shop^
 ||fasoo.de^
 ||fassungakku.com^
@@ -9378,7 +9372,6 @@
 ||ll-sheins.com^
 ||ller.net^
 ||lloydschuhesale.de^
-||lmfmotoculture.com^
 ||loadbike.com^
 ||loaloeloaeeo.com^
 ||loanverifiers.com^
@@ -9565,6 +9558,7 @@
 ||lukegear.com^
 ||lukeshoe.com^
 ||luksfamily.com^
+||luladiffusion.com^
 ||lululemonrabatt.de^
 ||lumerabeautyclub.com^
 ||lumetrix-ai.com^
@@ -9800,7 +9794,6 @@
 ||markenboss.de^
 ||market.cedarbourne.com^
 ||market.darrowmere.com^
-||market.fieldcrofton.com^
 ||market.galeririva.com^
 ||market.glenleigha.com^
 ||market.livaxxen.org^
@@ -9856,7 +9849,6 @@
 ||maskcurve.com^
 ||masogrodo.com^
 ||masonlinda.com^
-||massen.shop^
 ||massiveh.com^
 ||massiveopt.com^
 ||masterbaushop.de^
@@ -11145,6 +11137,7 @@
 ||nordsee-agrar.com^
 ||nordstolz.com^
 ||nordza.de^
+||norevia-client.io^
 ||norevia.io^
 ||norfotball.com^
 ||norge.parkaoutdoor.com^
@@ -14092,7 +14085,6 @@
 ||shevode.com^
 ||shiawasseetimes.com^
 ||shiba-inu.ro^
-||shinehomedecor.com^
 ||shinelampenshop.com^
 ||shinemars.com^
 ||shineshore.com^
@@ -15643,7 +15635,6 @@
 ||tgcourier.com^
 ||tgrdgljt.shop^
 ||tgw.com.pk^
-||th0manns0und.shop^
 ||thaibizdaily.com^
 ||thailaendischekuecheberlin.de^
 ||thailandsteroids.biz^
@@ -16247,6 +16238,7 @@
 ||trustmedz.com^
 ||trustonlinepharmacy.com^
 ||trustpharm.to^
+||trustpharmsonline.com^
 ||trustss.com^
 ||trustydealmarket.com^
 ||truuly.de^
@@ -16564,6 +16556,7 @@
 ||vanguarddetailco.com^
 ||vanofashion.de^
 ||vanriebeecklivestockfarm.business.site^
+||vanss.de^
 ||vantagetrades.com^
 ||vap-international.com^
 ||vapecartzone.com^
