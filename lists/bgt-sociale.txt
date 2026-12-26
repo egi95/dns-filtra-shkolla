@@ -1,12 +1,12 @@
 ! Title: Rrjete sociale (UT1 social_networks + HaGeZi social + Block List Project facebook, tiktok, twitter)
 ! Source: UT1 social_networks (715)
 ! Source: bgt-mesuar-sociale.txt (3)
-! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/social.txt (8312)
+! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/social.txt (8273)
 ! Source: https://blocklistproject.github.io/Lists/adguard/facebook-ags.txt (22361)
 ! Source: https://blocklistproject.github.io/Lists/adguard/tiktok-ags.txt (3722)
 ! Source: https://blocklistproject.github.io/Lists/adguard/twitter-ags.txt (1193)
 ! Licenses: UT1 CC BY-SA 4.0; HaGeZi GPL-3.0; Block List Project see upstream; CasCas2 see repo
-! Domains: 35373
+! Domains: 35334
 ||0-1.fb.me^
 ||0-144-243f1.fbjs.facebook.com^
 ||0-157-99-m.lite.facebook.com^
@@ -120,7 +120,6 @@
 ||2.201513w27uc.dns.facebook.com^
 ||2.20157.240.18.152055qnll.dns.facebook.com^
 ||2.2018.1513w27uc.dns.facebook.com^
-||200hub.top^
 ||2010.twitter.com^
 ||2011.twitter.com^
 ||2012.twitter.com^
@@ -166,6 +165,7 @@
 ||2a.new.facebook.com^
 ||2ch.org^
 ||2chainz.twitter.com^
+||2done.club^
 ||2fcdn.fbsbx.com^
 ||2fforums.oculusvr.com^
 ||2fh9l6gj.dns.facebook.com^
@@ -843,7 +843,6 @@
 ||akkoma.ascyltos.social^
 ||akkoma.moemoekyun.top^
 ||akkoma.noellabo.jp^
-||akkoma.tomkrizan.com^
 ||akolades.com^
 ||akuariummaskoki.web.messenger.com^
 ||alabama.m.beta.facebook.com^
@@ -858,7 +857,6 @@
 ||alfredadler.social^
 ||algar.m.facebook.com^
 ||algufr.com^
-||alicia.dpdns.org^
 ||alico.nexus^
 ||alicorn.space^
 ||alien.top^
@@ -959,7 +957,6 @@
 ||amsn.messenger.com^
 ||amt.social^
 ||amtodm.twitter.com^
-||an.exchange^
 ||an.facebook.com^
 ||analog.am^
 ||analytics-m.fbjs.facebook.com^
@@ -2353,6 +2350,7 @@
 ||assets4.twitter.com^
 ||asso.lgbt^
 ||assortedflotsam.com^
+||asstodon.social^
 ||astral.camp^
 ||astrian.social^
 ||astro.clinic^
@@ -2742,6 +2740,7 @@
 ||belastodon.social^
 ||belfry.rip^
 ||belgae.social^
+||bemrose.social^
 ||benaristavern.com^
 ||beppo.online^
 ||bequeme-couch.de^
@@ -2892,7 +2891,6 @@
 ||bideoteka.eus^
 ||bidule.menf.in^
 ||bidv.m.facebook.com^
-||bien-etre.social^
 ||big8686-com.autodiscover.oculusvr.com^
 ||bigbeans.solutions^
 ||bigrat.social^
@@ -3042,6 +3040,7 @@
 ||blog.meghadeep.com^
 ||blog.michaeldileo.org^
 ||blog.morschel.org^
+||blog.nachitima.com^
 ||blog.nanoshinono.me^
 ||blog.niklas-meinzer.de^
 ||blog.ocellaroid.net^
@@ -3059,13 +3058,11 @@
 ||blog.ronnylam.nl^
 ||blog.ru.twitter.com^
 ||blog.samsterby.com^
-||blog.sanifair.xyz^
 ||blog.simonszu.de^
 ||blog.stegemann.de^
 ||blog.tattiebogle.net^
 ||blog.theadamcooper.com^
 ||blog.tr.twitter.com^
-||blog.troch.org^
 ||blog.twitter.com^
 ||blog.uk.twitter.com^
 ||blog.ut0pia.org^
@@ -3187,6 +3184,7 @@
 ||books.superawesomecorp.space^
 ||bookstagram.com^
 ||bookstodon.com^
+||bookstodon.es^
 ||bookswim.com^
 ||booktoot.club^
 ||bookwor.ms^
@@ -3197,6 +3195,7 @@
 ||bookwyrm.it^
 ||bookwyrm.nimbus-moreti.de^
 ||bookwyrm.rollenspiel.monster^
+||bookwyrm.tr^
 ||boompa.com^
 ||boopsnoot.de^
 ||boostcom.m.facebook.com^
@@ -3365,7 +3364,6 @@
 ||bunt.social^
 ||burberry.twitter.com^
 ||burma.social^
-||burn.capital^
 ||burningboard.net^
 ||burningnebula.net^
 ||burnout.cafe^
@@ -3452,13 +3450,13 @@
 ||c.pstatp.com^
 ||c.pstatp.com.w.cdngslb.com^
 ||c.worldfcdn.com^
-||c.wtf^
 ||c01.i07.arnic.lv3.cloudglb.com^
 ||c1.l.bytedns.net^
 ||c10r.facebook.com^
 ||c3d2.social^
 ||c64.page^
 ||c64.social^
+||c65.yumeka.xyz^
 ||c7.io^
 ||c9s87p.dns.facebook.com^
 ||ca-es.af-za.ro-ro.fbjs.facebook.com^
@@ -3520,7 +3518,6 @@
 ||ca-es.zh-tw.upps.lite.facebook.com^
 ||ca.messenger.com^
 ||ca.newsroom.fb.com^
-||cab.kemomi.me^
 ||cabanyal.social^
 ||cafe.otter.homes^
 ||cafemaple.cc^
@@ -3602,7 +3599,6 @@
 ||catcatnya.com^
 ||catgirls.technology^
 ||cathode.church^
-||catlogic.me^
 ||catsocial.fyi^
 ||catster.com^
 ||catswords.social^
@@ -3697,6 +3693,7 @@
 ||channel.muscdn.com^
 ||channel.org^
 ||chaos-boe.byted.org^
+||chaos-gp.social^
 ||chaos.social^
 ||chaosfem.tw^
 ||chaosfurs.social^
@@ -3792,6 +3789,7 @@
 ||climatejustice.global^
 ||climatejustice.social^
 ||climax.is^
+||clip.place^
 ||clipclip.org^
 ||clipmarks.com^
 ||clips.regenpfeifer.net^
@@ -3857,7 +3855,6 @@
 ||col.social^
 ||colearn.social^
 ||collamask.messenger.com^
-||collapse.cat^
 ||collapsible.systems^
 ||collect-elb-1844102569.us-east-1.elb.amazonaws.com^
 ||collector-ops.twitter.com^
@@ -3885,12 +3882,12 @@
 ||comjia.oculusvr.com^
 ||comm.cx^
 ||commobile.fb.me^
-||comms.gsd.foundation^
 ||communick.news^
 ||communities.fb.com^
 ||communities.win^
 ||community.ahavaproductions.org^
 ||community.asin-hhc.org^
+||community.curiosityunlimited.de^
 ||community.growregen.org^
 ||community.instagram.com^
 ||community.offgridcom.net^
@@ -3908,6 +3905,8 @@
 ||computermuseum.social^
 ||comsazan.oculusvr.com^
 ||comunidad.bizarro.cc^
+||comunidad.blasterradio.net^
+||comunidad.furor.tv^
 ||comunidad.nvda.es^
 ||concacaf.twitter.com^
 ||concon-staging.twitter.com^
@@ -4012,6 +4011,7 @@
 ||cousteaudivers.social^
 ||covd.internmc.facebook.com^
 ||covelline.social^
+||coven.hopium.club^
 ||covid-19-fma.fb.me^
 ||covid-19.extern.facebook.com^
 ||covid-19.internmcr.facebook.com^
@@ -4044,7 +4044,6 @@
 ||crank.recoil.org^
 ||crash.snssdk.com^
 ||crashlytics.twitter.com^
-||crazylab.online^
 ||crazypeople.online^
 ||creatingwebsite-maskolis.messenger.com^
 ||creatingwebsite-maskolis.scgraph.facebook.com^
@@ -4191,7 +4190,6 @@
 ||csgautodiscover.oculusvr.com^
 ||csi.fbsbx.com^
 ||csi.messenger.com^
-||csictv.csic.es^
 ||csidnet.world^
 ||csn.fbsbx.com^
 ||csod.facebook.com^
@@ -4210,7 +4208,6 @@
 ||cuddly.space^
 ||cuddly.tube^
 ||cultur.social^
-||cummunists.net^
 ||cunnin.me^
 ||cupidslab.com^
 ||cupoftea.social^
@@ -4923,7 +4920,6 @@
 ||de.newsroom.fb.com^
 ||de.sustainability.fb.com^
 ||de.yearinreview.fb.com^
-||dea42.social^
 ||deadinsi.de^
 ||deadlineday.twitter.com^
 ||deadlymilehigh.club^
@@ -4935,7 +4931,7 @@
 ||debates.twitter.com^
 ||dec.fix.wien^
 ||decentralis.social^
-||dedinit.ru^
+||declin.eu^
 ||deds.social^
 ||deelneming.pic.twitter.com^
 ||deepskilling.social^
@@ -5039,6 +5035,7 @@
 ||developers.tiktok.com.edgesuite.net^
 ||developers.twitter.com^
 ||developersniche.com^
+||development.write.as^
 ||devhub.social^
 ||deviantart.com^
 ||devianze.city^
@@ -5140,6 +5137,7 @@
 ||discuss.tchncs.de^
 ||discuss.voidcentury.net^
 ||discuss.voxpop.observer^
+||disobey.net^
 ||dispatch.byteoversea.com^
 ||displayeurope.social^
 ||disqus.com^
@@ -5422,6 +5420,7 @@
 ||dyninno.facebook.com^
 ||dysfunction.social^
 ||dzen.ru^
+||dzeninfra.ru^
 ||dzsu313agxr9l.cloudfront.net^
 ||e.fbsbx.com^
 ||e.fo^
@@ -5445,11 +5444,13 @@
 ||east17.org^
 ||eattherich.club^
 ||eattra.sh^
+||eatzeri.ch^
 ||eay.social^
 ||ebiverse.social^
 ||ebooks.social^
 ||ebuddy.com.web.messenger.com^
 ||ebuddy.msn.messenger.com^
+||ebuds.world^
 ||ec.snssdk.com^
 ||ec.social-network.europa.eu^
 ||ecademy.com^
@@ -5460,7 +5461,6 @@
 ||echoingdusk.social^
 ||eclipse2017.twitter.com^
 ||ecoevo.social^
-||ecologie.social^
 ||ecomuser.snssdk.com^
 ||econgood.social^
 ||econtwitter.net^
@@ -6384,7 +6384,6 @@
 ||elefant.social^
 ||elefanti.co^
 ||elekk.xyz^
-||elephantelephantelephant.com^
 ||eletusk.club^
 ||elevenjpnxi.hostdon.ne.jp^
 ||elion.club^
@@ -6720,6 +6719,7 @@
 ||en.osm.town^
 ||end0.ru^
 ||endurance.pics^
+||endurance.racing^
 ||energiewende.social^
 ||energydon.fi^
 ||energypeopleconnect.com^
@@ -7505,12 +7505,12 @@
 ||essencefest.twitter.com^
 ||essencefestival.twitter.com^
 ||essencenow.twitter.com^
+||esslingen.social^
 ||est.social^
 ||estacaohack.fb.com^
 ||estimulos-y-respuestas.fb.messenger.com^
 ||estimuloseconomicos.msn.messenger.com^
 ||estradiol.city^
-||estrella.misskey.masato.jp^
 ||estrogen.cat^
 ||estrogen.plus^
 ||et-ee.aap.lite.facebook.com^
@@ -7618,7 +7618,6 @@
 ||evry.facebook.com^
 ||evy.pet^
 ||ew53680r99pz76.oculusvr.com^
-||exatas.tv^
 ||exec.m.beta.facebook.com^
 ||exercise.cafe^
 ||existiert.ch^
@@ -8020,6 +8019,7 @@
 ||f.ish.instagram.com^
 ||f.l.bytedns.net^
 ||f.messenger.com^
+||f.reun.de^
 ||f.starshard.space^
 ||f0055da6680-saszcseq1598645580-sonar.xz.fbcdn.net^
 ||f00bd35c580-ujchqzru1608599591-sonar.xz.fbcdn.net^
@@ -9236,7 +9236,6 @@
 ||faeboook.com^
 ||faecebok.com^
 ||faesebook.com^
-||faf.watch^
 ||faf.wtf^
 ||faf4c7a7380-yfvjiciq1581854701-sonar.xz.fbcdn.net^
 ||fafacebook.com^
@@ -9845,13 +9844,14 @@
 ||fedi.mousey.world^
 ||fedi.munir.tokyo^
 ||fedi.notesbylex.com^
+||fedi.omada.cafe^
 ||fedi.opendronemap.org^
 ||fedi.pathsecho.quest^
 ||fedi.pavluk.org^
+||fedi.pregnant.horse^
 ||fedi.raccoonden.moe^
 ||fedi.reimu.info^
 ||fedi.rrr.sh^
-||fedi.rubikoid.ru^
 ||fedi.seriousbusiness.international^
 ||fedi.social^
 ||fedi.swedish.fish^
@@ -9895,7 +9895,6 @@
 ||fediver.de^
 ||fediverse.au^
 ||fediverse.distantfuture.org^
-||fediverse.elbehnon.de^
 ||fediverse.observer^
 ||fediverse.science^
 ||fediverse.tv^
@@ -9908,7 +9907,6 @@
 ||feec7730180-zrdobyoc1611695043-sonar.xz.fbcdn.net^
 ||feecle.jp^
 ||feed.collectivemedia.space^
-||feed.thegamerselite.com^
 ||feed1c4fa80-zxmcmjjg1587385565-sonar.xz.fbcdn.net^
 ||feedback-va.byteoversea.com^
 ||feedback.facebook.com^
@@ -10208,7 +10206,6 @@
 ||flirtomatic.com^
 ||flixster.com^
 ||flokinet.social^
-||flooftube.net^
 ||floofy.tech^
 ||flookaside.fbsbx.com^
 ||florp.social^
@@ -10229,6 +10226,7 @@
 ||flv-l11.tiktokcdn.liveplay.myqcloud.com^
 ||fly.staropensource.de^
 ||fly.twitter.com^
+||flyingmou.se^
 ||flynorra.m.facebook.com^
 ||flyovercountry.social^
 ||fmaestudiomaskin.fb.me^
@@ -10342,7 +10340,6 @@
 ||foggyminds.com^
 ||fohboh.com^
 ||folium-learning.social^
-||follow.schmaller.de^
 ||fomx.social^
 ||fonts.twitter.com^
 ||foodvaccine.alpha.facebook.com^
@@ -10371,6 +10368,7 @@
 ||forum.castellvirtual.com^
 ||forum.dabar.chat^
 ||forum.guncadindex.com^
+||forum.jameszeng.work^
 ||forum.jmklab.dev^
 ||forum.storstad.net^
 ||forume.social^
@@ -10964,7 +10962,6 @@
 ||freefacebookads.net^
 ||freefblikes.com^
 ||freelink.org^
-||freely.modspil.dk^
 ||freeofvirus.beta.facebook.com^
 ||freeradical.zone^
 ||freesewing.social^
@@ -10990,6 +10987,7 @@
 ||friendfeed-media.com^
 ||friendfeed.com^
 ||friendfeedmedia.com^
+||friendhyve.social^
 ||friendica-deutschland.de^
 ||friendica.a-zwenkau.de^
 ||friendica.com^
@@ -11091,6 +11089,7 @@
 ||fusioncdn-lf.snssdk.com^
 ||futbol.twitter.com^
 ||futen.work^
+||futuregadgetlab.cc^
 ||futureofbusinesssurvey.org^
 ||futurestate.facebook.com^
 ||futurology.today^
@@ -11201,6 +11200,7 @@
 ||gateway.facebook.com^
 ||gather.com^
 ||gatorcountry.club^
+||gay.amsterdam^
 ||gaydadon.jp^
 ||gayfr.social^
 ||gaygeek.social^
@@ -11547,11 +11547,13 @@
 ||gospelshout.com^
 ||gothedistance.facebookbrand-preprod.fb.com^
 ||gothedistance.ro-ro.fbjs.facebook.com^
+||goto.hardwarepunk.de^
 ||gov.twitter.com^
 ||govtech.m.facebook.com^
 ||govtrequests.facebook.com^
 ||goyimx.com^
 ||gp.miku2go.com^
+||gp.tsukimi.club^
 ||gplog-sg.byteoversea.com^
 ||gplog-va.byteoversea.com^
 ||gplog.snssdk.com^
@@ -11634,7 +11636,6 @@
 ||greennuclear.online^
 ||greenpeace.social^
 ||gregism.com^
-||gregtech.eu^
 ||greifswald.lgbt^
 ||grelationship-sg.snssdk.com^
 ||grenzland.club^
@@ -11696,6 +11697,7 @@
 ||gton.twitter.com^
 ||gtraph.fb.me^
 ||gts-ns.byteoversea.com^
+||gts.mxhdr.net^
 ||gts.skobk.in^
 ||gttr-staging.twitter.com^
 ||gttr.twitter.com^
@@ -11985,6 +11987,7 @@
 ||helpstopthevirus.fb.me^
 ||helpstopthevirus.messenger.com^
 ||helvede.net^
+||henryland.hexplr.pro^
 ||herbalife.facebook.com^
 ||heretic.social^
 ||herningrideklub.netscontent-a-ams.xx.fbcdn.net^
@@ -12290,12 +12293,12 @@
 ||hilariouschaos.com^
 ||himagine.club^
 ||hippotterystudio.com^
-||hiryu-yakiniku.hostdon.ne.jp^
 ||hispagatos.space^
 ||hitchtube.fr^
 ||hiusj.facebook.com^
 ||hive.institute^
 ||hive.qratedspace.me^
+||hivemind.plus^
 ||hivesocial.app^
 ||hiya.moe^
 ||hiyashi.net^
@@ -12317,6 +12320,7 @@
 ||hollow.raccoon.quest^
 ||holmes.snssdk.com^
 ||hom.ph^
+||home.irumina.net^
 ||home.services.spaces.live.com^
 ||homed-hl.snssdk.com^
 ||homed-lq.snssdk.com^
@@ -12649,6 +12653,7 @@
 ||huawei.facebook.com^
 ||hub.alangraham.de^
 ||hub.captraw.com^
+||hub.cloudlet.at^
 ||hub.fm32.com.br^
 ||hub.homelabindia.party^
 ||hub.hoteldaan.nl^
@@ -12662,7 +12667,6 @@
 ||hub.moon.moe^
 ||hub.mtf.party^
 ||hub.netzgemeinde.eu^
-||hub.princeps-poesis.xyz^
 ||hub.sakuragawa.moe^
 ||hub.skoddie.de^
 ||hub.thechangebook.org^
@@ -15547,7 +15551,6 @@
 ||iu-lq.snssdk.com^
 ||iu.snssdk.com^
 ||iu.snssdk.com.w.kunluncan.com^
-||iu.social^
 ||iwatedon.net^
 ||iwiw.hu^
 ||iwshkey.com^
@@ -15873,6 +15876,7 @@
 ||jar.informatik.uni-oldenburg.de^
 ||jasette.facil.services^
 ||jasezone.com^
+||jasonames.com^
 ||jawbreaker.facebookbrand-2018-preprod.fb.com^
 ||jawns.club^
 ||jawsome.nevy.xyz^
@@ -15947,12 +15951,12 @@
 ||judysbook.com^
 ||juegosparavestirbebes.dev.twitter.com^
 ||jugendtrier.de^
-||jugopiksel.top^
 ||juicer.io^
 ||juju.house^
 ||juliangyinqing.com^
 ||just-test-1.byteoversea.com^
 ||just-test.byteoversea.com^
+||justabit.social^
 ||justfollow.me.uk^
 ||justsome.photos^
 ||jv-id.ad-dk.lite.facebook.com^
@@ -16063,7 +16067,6 @@
 ||kamloops.social^
 ||kampftoast.de^
 ||kampong.social^
-||kamtube.ru^
 ||kamu.social^
 ||kancolle.social^
 ||kanikamadaisukiclub.xsns.jp^
@@ -16443,6 +16446,7 @@
 ||kobore.xsns.jp^
 ||kocour.club^
 ||kodcast.com^
+||kodow.net^
 ||kofax.autodiscover.oculusvr.com^
 ||kokagenotes.net^
 ||kolektiva.media^
@@ -16485,6 +16489,7 @@
 ||kpop.social^
 ||kr.messenger.com^
 ||kr.yearinreview.fb.com^
+||krabb.org^
 ||kraut.pics^
 ||krb5auth.byted.org^
 ||krb5auth1.byted.org^
@@ -16538,7 +16543,6 @@
 ||kwons134521.live.oculusvr.com^
 ||ky-kg.facebook.com^
 ||kyivstar.m.facebook.com^
-||kyspace.net^
 ||kyuusai-club.xsns.jp^
 ||kzhimfine.xsns.jp^
 ||kzoo.to^
@@ -16738,10 +16742,12 @@
 ||lemmy.ahall.se^
 ||lemmy.amxl.com^
 ||lemmy.ananace.dev^
-||lemmy.anhanga.com.br^
 ||lemmy.ansico.dk^
+||lemmy.arch.fyi^
 ||lemmy.asc6.org^
 ||lemmy.asudox.dev^
+||lemmy.atkion.dev^
+||lemmy.b0tt0m.xyz^
 ||lemmy.beagle.quest^
 ||lemmy.belegost.net^
 ||lemmy.bennett.management^
@@ -16752,12 +16758,12 @@
 ||lemmy.birner.cloud^
 ||lemmy.bitsofsimplicity.com^
 ||lemmy.blackeco.com^
-||lemmy.bleh.au^
 ||lemmy.blehiscool.com^
 ||lemmy.blueberryicetea.com^
 ||lemmy.bmck.au^
 ||lemmy.bosio.info^
 ||lemmy.brief.guru^
+||lemmy.browntown.dev^
 ||lemmy.ca^
 ||lemmy.cafe^
 ||lemmy.caliban.io^
@@ -16787,15 +16793,12 @@
 ||lemmy.decronym.xyz^
 ||lemmy.deedium.nl^
 ||lemmy.digitalcharon.in^
-||lemmy.dodges.it^
-||lemmy.dougiepeart.co.uk^
 ||lemmy.draktis.com^
-||lemmy.drath.ru^
 ||lemmy.dryja.dev^
 ||lemmy.duckpond.social^
 ||lemmy.durstig.online^
-||lemmy.eco.br^
 ||lemmy.eknz.org^
+||lemmy.electricmonk.io^
 ||lemmy.encryptionin.space^
 ||lemmy.enticedwanderer.com^
 ||lemmy.entroversal.com^
@@ -16803,13 +16806,11 @@
 ||lemmy.evangineer.net^
 ||lemmy.federate.cc^
 ||lemmy.federate.lol^
-||lemmy.fedi.ovh^
 ||lemmy.fedi.zutto.fi^
 ||lemmy.fediverse.jp^
 ||lemmy.flicke.red^
 ||lemmy.fmmd.me^
 ||lemmy.freakaria.com^
-||lemmy.freewilltiger.page^
 ||lemmy.fromshado.ws^
 ||lemmy.funami.tech^
 ||lemmy.glue.io^
@@ -16821,7 +16822,6 @@
 ||lemmy.hameteman.com^
 ||lemmy.hangdaan.com^
 ||lemmy.helvetet.eu^
-||lemmy.hogru.ch^
 ||lemmy.homenook.xyz^
 ||lemmy.horwood.cloud^
 ||lemmy.hostux.net^
@@ -16836,9 +16836,9 @@
 ||lemmy.k2pk.com^
 ||lemmy.keimai.space^
 ||lemmy.kfed.org^
-||lemmy.killtime.online^
 ||lemmy.kixago.com^
 ||lemmy.kmoneyserver.com^
+||lemmy.kya.moe^
 ||lemmy.kzkr.xyz^
 ||lemmy.labfox.fr^
 ||lemmy.lakes.house^
@@ -16860,6 +16860,7 @@
 ||lemmy.mayer.rocks^
 ||lemmy.mbl.social^
 ||lemmy.meissners.me^
+||lemmy.michaelsasser.org^
 ||lemmy.minecloud.ro^
 ||lemmy.ml^
 ||lemmy.mlaga97.space^
@@ -16879,6 +16880,7 @@
 ||lemmy.neko-in.space^
 ||lemmy.net.au^
 ||lemmy.nexus^
+||lemmy.nikore.net^
 ||lemmy.nocturnal.garden^
 ||lemmy.nope.ly^
 ||lemmy.norbipeti.eu^
@@ -16918,6 +16920,7 @@
 ||lemmy.sador.me^
 ||lemmy.salutok.ru^
 ||lemmy.scam-mail.me^
+||lemmy.science.social^
 ||lemmy.scotchandsawdust.duckdns.org^
 ||lemmy.sdf.org^
 ||lemmy.secnd.me^
@@ -16939,7 +16942,6 @@
 ||lemmy.stinky.rip^
 ||lemmy.t-rg.ws^
 ||lemmy.tauata.com^
-||lemmy.teqqy.de^
 ||lemmy.tevtra.com^
 ||lemmy.tgxn.net^
 ||lemmy.thewooskeys.com^
@@ -16988,7 +16990,6 @@
 ||leselog.de^
 ||lethallava.land^
 ||letools.facebook.com^
-||letschatnow.me^
 ||letsdobusiness.twitter.com^
 ||letsencrypt.bytecdn.cn^
 ||level-up.zone^
@@ -17105,7 +17106,6 @@
 ||library.musical.ly^
 ||librarysocialism.social^
 ||librarything.com^
-||libreddit.bus-hit.me^
 ||libreddit.cachyos.org^
 ||libreddit.diffraction.dev^
 ||libreddit.domain.glass^
@@ -17113,20 +17113,15 @@
 ||libreddit.freedit.eu^
 ||libreddit.hu^
 ||libreddit.kavin.rocks^
-||libreddit.kutay.dev^
 ||libreddit.kylrth.com^
 ||libreddit.lunar.icu^
-||libreddit.mha.fi^
-||libreddit.northboot.xyz^
-||libreddit.oxymagnesium.com^
-||libreddit.privacy.com.de^
 ||libreddit.privacydev.net^
 ||libreddit.projectsegfau.lt^
 ||libreddit.pussthecat.org^
 ||libreddit.spike.codes^
-||libreddit.strongthany.cc^
 ||libreddit.tiekoetter.com^
 ||libreddit.tux.pizza^
+||librefeed.top^
 ||librepoop.de^
 ||librepunk.club^
 ||libretic.fr^
@@ -17148,6 +17143,7 @@
 ||lighthouse.co.im^
 ||lightparty.me^
 ||lighttheunicorn.horse^
+||ligma.pro^
 ||like-video.com^
 ||like.video^
 ||likee.video^
@@ -17208,6 +17204,7 @@
 ||links.potsda.mn^
 ||linux.community^
 ||linux.fb.com^
+||linuxexpert.org^
 ||linuxhotel.social^
 ||linuxlab.sh^
 ||linuxrocks.online^
@@ -17304,6 +17301,7 @@
 ||lm.prod.facebook.com^
 ||lm.tros.org^
 ||lmm.azrak.io^
+||lmorchard.com^
 ||lms-ns.byteoversea.com^
 ||lms.live.oculusvr.com^
 ||lmy.cruzgott.com^
@@ -17407,11 +17405,13 @@
 ||lookside.fbsbx.com^
 ||lookup.citizenskies.com^
 ||looky.com^
+||loop.neok.me^
 ||loopt.com^
 ||loquendotv.net^
 ||loquendotv.zsh.jp^
 ||lor.sh^
 ||lorebound.club^
+||lostpod.space^
 ||losvirus.messenger.com^
 ||lotuseffect.social^
 ||lou.lt^
@@ -17424,13 +17424,11 @@
 ||lovento.com^
 ||lowtech.li^
 ||lp1.pstatp.com^
-||lr.4201337.xyz^
 ||lr.aeong.one^
 ||lr.artemislena.eu^
 ||lr.ggtyler.dev^
 ||lr.n8pjl.ca^
 ||lr.ptr.moe^
-||lr.quitaxd.online^
 ||lr.slipfox.xyz^
 ||lr.vern.cc^
 ||ls-freunde.d-empires.de^
@@ -17666,7 +17664,6 @@
 ||m.intern.facebook.com^
 ||m.internmc.facebook.com^
 ||m.isle.moe^
-||m.it.hs-worms.de^
 ||m.itsukey.jp^
 ||m.ixugua.com^
 ||m.ja-jp.af-za.lite.facebook.com^
@@ -17696,7 +17693,6 @@
 ||m.nl-nl.zero.lite.facebook.com^
 ||m.o.facebook.com^
 ||m.odeioikr.com^
-||m.okaprog.com^
 ||m.otter.homes^
 ||m.pandasemi.co^
 ||m.pcgt.link^
@@ -17709,6 +17705,7 @@
 ||m.pupu.moe^
 ||m.qqs.tw^
 ||m.rw-rw.es-la.fbjs.facebook.com^
+||m.ryugu.link^
 ||m.s.ar.ar.lite.facebook.com^
 ||m.shibshib.f5.si^
 ||m.sl-si.lite.facebook.com^
@@ -17718,7 +17715,6 @@
 ||m.sw-ke.fbjs.facebook.com^
 ||m.sw-ke.zh-tw.lite.facebook.com^
 ||m.ta-in.lite.facebook.com^
-||m.telecom.moe^
 ||m.tgl.eu^
 ||m.th-th.latest.facebook.com^
 ||m.tiktok.com^
@@ -17990,12 +17986,12 @@
 ||masto.colonelkrud.com^
 ||masto.comversive.com^
 ||masto.craftcms.com^
+||masto.cubicchaos.net^
 ||masto.deluma.biz^
 ||masto.deoan.org^
 ||masto.destructatron.net^
 ||masto.donte.com.br^
 ||masto.dopiaza.org^
-||masto.duxtec.de^
 ||masto.e-tuna.net^
 ||masto.es^
 ||masto.esophiamedias.fr^
@@ -18029,6 +18025,7 @@
 ||masto.twib.me^
 ||masto.uno^
 ||masto.yttrx.com^
+||masto1.testing.fediversal.dev^
 ||masto2.100flowers.tech^
 ||mastoart.social^
 ||mastobate.social^
@@ -18039,7 +18036,6 @@
 ||mastodoh.com^
 ||mastodom.social^
 ||mastodon-belgium.be^
-||mastodon-projekt.uni-muenster.de^
 ||mastodon-sex.com^
 ||mastodon-sheep-smile.com^
 ||mastodon-swiss.org^
@@ -18047,7 +18043,6 @@
 ||mastodon-test.thenexus.today^
 ||mastodon-tw.com^
 ||mastodon.0011.lt^
-||mastodon.1984.cz^
 ||mastodon.1in1.net^
 ||mastodon.24bit48khz.de^
 ||mastodon.3fx.ch^
@@ -18059,7 +18054,6 @@
 ||mastodon.adst.org^
 ||mastodon.africa^
 ||mastodon.ahf9.ddnss.de^
-||mastodon.allonsve.com^
 ||mastodon.allroads.social^
 ||mastodon.amaseto.com^
 ||mastodon.ameo.dev^
@@ -18088,14 +18082,15 @@
 ||mastodon.bestiver.se^
 ||mastodon.bgzashtita.es^
 ||mastodon.bida.im^
-||mastodon.binarygnome.com^
 ||mastodon.bit.nl^
 ||mastodon.bits-und-baeume.org^
 ||mastodon.blaede.family^
+||mastodon.blankdevaux.fr^
 ||mastodon.blaster.com.ar^
 ||mastodon.blindhedgehog.de^
 ||mastodon.bofhers.es^
 ||mastodon.boiler.social^
+||mastodon.bolha.dev^
 ||mastodon.boston^
 ||mastodon.bot^
 ||mastodon.breiteberg.de^
@@ -18162,6 +18157,7 @@
 ||mastodon.derveni.org^
 ||mastodon.design^
 ||mastodon.despise.computer^
+||mastodon.devinecreations.net^
 ||mastodon.devnet-local.it^
 ||mastodon.devontechnologies.com^
 ||mastodon.dias.ie^
@@ -18170,6 +18166,7 @@
 ||mastodon.douvk.co.uk^
 ||mastodon.dragonbox.de^
 ||mastodon.dragoncave.dev^
+||mastodon.drjpdns.com^
 ||mastodon.drkirkadams.com^
 ||mastodon.dtris.moe^
 ||mastodon.dystroy.org^
@@ -18194,6 +18191,7 @@
 ||mastodon.eus^
 ||mastodon.evilgeniuschronicles.org^
 ||mastodon.evolix.org^
+||mastodon.expect.ovh^
 ||mastodon.experienceadvisors.io^
 ||mastodon.exposed^
 ||mastodon.fabertech.nl^
@@ -18208,14 +18206,12 @@
 ||mastodon.fkpk.org^
 ||mastodon.flifloo.fr^
 ||mastodon.flooey.org^
-||mastodon.flyingmou.se^
 ||mastodon.fo^
 ||mastodon.fooddrinklife.com^
 ||mastodon.fr^
 ||mastodon.freie.app^
 ||mastodon.friendnet.eu^
 ||mastodon.frl^
-||mastodon.from-de.com^
 ||mastodon.fsinf.at^
 ||mastodon.fsu-snuipp.fr^
 ||mastodon.ftp.rip^
@@ -18273,10 +18269,10 @@
 ||mastodon.imagisphe.re^
 ||mastodon.in-two.com^
 ||mastodon.incognitus.net^
-||mastodon.indie.host^
 ||mastodon.indiegames.online^
 ||mastodon.indiegamesdevel.com^
 ||mastodon.inferiorlattice.com^
+||mastodon.infinitelibraries.com^
 ||mastodon.infodocs.eu^
 ||mastodon.informa.li^
 ||mastodon.iow.social^
@@ -18291,6 +18287,7 @@
 ||mastodon.jamidisi-edu.de^
 ||mastodon.jatlarge.com^
 ||mastodon.jeckyll.net^
+||mastodon.jisaba.life^
 ||mastodon.jj5fxl.net^
 ||mastodon.joaoleitao.org^
 ||mastodon.juggler.jp^
@@ -18310,7 +18307,6 @@
 ||mastodon.ktachibana.party^
 ||mastodon.kyrus.dev^
 ||mastodon.la^
-||mastodon.labhouse.fr^
 ||mastodon.land^
 ||mastodon.lanham.id.au^
 ||mastodon.lanhq.be^
@@ -18320,7 +18316,6 @@
 ||mastodon.li^
 ||mastodon.libre-entreprise.com^
 ||mastodon.libreon.fr^
-||mastodon.libresilicon.com^
 ||mastodon.liersch.it^
 ||mastodon.linuxmuster.net^
 ||mastodon.linuxserver.io^
@@ -18349,6 +18344,7 @@
 ||mastodon.makerforce.io^
 ||mastodon.malbela.net^
 ||mastodon.matrix.org^
+||mastodon.maurovanetti.info^
 ||mastodon.mauve.moe^
 ||mastodon.maxihan.com^
 ||mastodon.me.uk^
@@ -18370,6 +18366,7 @@
 ||mastodon.motcha.tech^
 ||mastodon.moule.world^
 ||mastodon.mozysswamp.com^
+||mastodon.mr6group.com^
 ||mastodon.muage.org^
 ||mastodon.murkworks.net^
 ||mastodon.mx^
@@ -18379,9 +18376,7 @@
 ||mastodon.n6.io^
 ||mastodon.naiveapps.com^
 ||mastodon.naomina121.com^
-||mastodon.nashitut.ru^
 ||mastodon.neat.computer^
-||mastodon.nekohell.eu^
 ||mastodon.neometropolis.net^
 ||mastodon.nether.net^
 ||mastodon.nicochristmann.net^
@@ -18407,6 +18402,7 @@
 ||mastodon.online^
 ||mastodon.opencloud.lu^
 ||mastodon.openedx.uliege.be^
+||mastodon.openriver.net^
 ||mastodon.opportunis.me^
 ||mastodon.opter.org^
 ||mastodon.otherworldsink.com^
@@ -18423,7 +18419,6 @@
 ||mastodon.pontalk.com^
 ||mastodon.progaccess.net^
 ||mastodon.projetretro.io^
-||mastodon.promisepending.com^
 ||mastodon.pub.solar^
 ||mastodon.puffer.fish^
 ||mastodon.pyramix.ca^
@@ -18472,6 +18467,7 @@
 ||mastodon.shbbl.dev^
 ||mastodon.simounet.net^
 ||mastodon.sk^
+||mastodon.sketchwave.club^
 ||mastodon.skyriser.com^
 ||mastodon.slg-aachen.de^
 ||mastodon.slightlycyberpunk.com^
@@ -18501,6 +18497,7 @@
 ||mastodon.thenewoil.org^
 ||mastodon.theqonline.net^
 ||mastodon.theshowshow.tv^
+||mastodon.thewarrens.name^
 ||mastodon.thirring.org^
 ||mastodon.tmm.cx^
 ||mastodon.tn^
@@ -18535,7 +18532,6 @@
 ||mastodon.woitschetzki.de^
 ||mastodon.wolfssocial.space^
 ||mastodon.wolkenheim.eu^
-||mastodon.woosting.nl^
 ||mastodon.wootton.dev^
 ||mastodon.work^
 ||mastodon.world^
@@ -18545,6 +18541,7 @@
 ||mastodon.xethos.net^
 ||mastodon.xn--9cs231j0ji.xn--p8s937b.net^
 ||mastodon.xolus.net^
+||mastodon.xorp.hu^
 ||mastodon.xsxx.ru^
 ||mastodon.xyz^
 ||mastodon.yahniukov.com^
@@ -18563,7 +18560,6 @@
 ||mastodont.cat^
 ||mastodontech.de^
 ||mastodontti.fi^
-||mastodooooooon.xyz^
 ||mastodos.com^
 ||mastohack.com^
 ||mastoot.fr^
@@ -18615,6 +18611,7 @@
 ||mcseekeri.com^
 ||md.ggtea.org^
 ||md.korako.me^
+||md.tappedin.fm^
 ||md.wikiwiki.li^
 ||md.xps2.net^
 ||mdn.hinaloe.net^
@@ -18753,7 +18750,6 @@
 ||mh.snssdk.com.w.kunluncan.com^
 ||mhkg.fbjs.facebook.com^
 ||mhz.social^
-||mi-k.cloud^
 ||mi-tempura.n8.lc^
 ||mi.1588.red^
 ||mi.7193.jp^
@@ -18852,7 +18848,6 @@
 ||midaskey.net^
 ||midc-test-hl.snssdk.com^
 ||midc-test.snssdk.com^
-||midcentury.now^
 ||middle-distance-classic.lite.facebook.com^
 ||middle-distance-classic.vi-vn.lite.facebook.com^
 ||midentsolutions.com^
@@ -18865,7 +18860,6 @@
 ||mikagram.com^
 ||mike.m.beta.facebook.com^
 ||mikecraffets.messenger.com^
-||miki.live4you.one^
 ||mikrotik.social^
 ||miku.social^
 ||milestone.facebook.com^
@@ -18874,6 +18868,7 @@
 ||milkmask.staging.scgraph.facebook.com^
 ||milliways.social^
 ||milpamerica.org^
+||milu.moe^
 ||mimiclem.me^
 ||minazukey.uk^
 ||mindly.social^
@@ -18934,7 +18929,6 @@
 ||misskey.anjara.eu^
 ||misskey.argentum-lacrima.live-on.net^
 ||misskey.art^
-||misskey.artificial-ryan.us^
 ||misskey.ashigayahomura.com^
 ||misskey.assaultli.ly^
 ||misskey.bakedbanana.net^
@@ -18980,6 +18974,7 @@
 ||misskey.grid-space.io^
 ||misskey.grtsinry43.com^
 ||misskey.hacusk.net^
+||misskey.haku-kazamaru.club^
 ||misskey.halby24.com^
 ||misskey.hamadder3.tokyo^
 ||misskey.haun.jp^
@@ -19000,10 +18995,10 @@
 ||misskey.kyoupro.com^
 ||misskey.kyu.sh^
 ||misskey.kzfk.win^
-||misskey.kzkr.xyz^
 ||misskey.lag129.net^
 ||misskey.lagrstudio.com^
 ||misskey.lalafell.org^
+||misskey.lazyhoge.foo^
 ||misskey.lazywildcat.net^
 ||misskey.lehhair.net^
 ||misskey.life^
@@ -19055,12 +19050,10 @@
 ||misskey.saku.cool^
 ||misskey.sakuzyo.net^
 ||misskey.seitendan.com^
-||misskey.semikoron.work^
 ||misskey.shinamonlifelog.uk^
 ||misskey.shinanoji.xyz^
 ||misskey.shinanomai.xyz^
 ||misskey.shunrin.com^
-||misskey.sigma-project.jp^
 ||misskey.simesaba80.net^
 ||misskey.snowdrop.cloud^
 ||misskey.soa3.net^
@@ -19082,7 +19075,6 @@
 ||misskey.tiff-38.net^
 ||misskey.tobitti.net^
 ||misskey.tosaken1116.com^
-||misskey.tr^
 ||misskey.truetone.cc^
 ||misskey.turretlabs.io^
 ||misskey.typeling1578.dev^
@@ -19093,6 +19085,7 @@
 ||misskey.walnuts.dev^
 ||misskey.waya0125.com^
 ||misskey.wotsulabo.net^
+||misskey.xstal.net^
 ||misskey.xuan25.com^
 ||misskey.y2e.org^
 ||misskey.yancya.club^
@@ -19229,7 +19222,6 @@
 ||mk.takejohn.jp^
 ||mk.tebukuro.xyz^
 ||mk.tenpest-moon.uk^
-||mk.therwi.net^
 ||mk.yopo.work^
 ||mk.yurax2.dev^
 ||mk.zvz.be^
@@ -19318,7 +19310,6 @@
 ||moe.cat^
 ||moe.mitchi.moe^
 ||moe.onl^
-||moecloud.us.kg^
 ||moelven.m.facebook.com^
 ||moemoe.dev^
 ||moessingen.social^
@@ -19328,7 +19319,6 @@
 ||mog.blue^
 ||mog.com^
 ||mogeko.monster^
-||moggies.ink^
 ||mograph.social^
 ||moist.catsweat.com^
 ||momentmaker.twitter.com^
@@ -19382,6 +19372,7 @@
 ||moonbow.garden^
 ||moonwater.space^
 ||moplemmy.fyi^
+||moppels.bar^
 ||morbier.foo^
 ||more.fb.me^
 ||moresci.sale^
@@ -19589,6 +19580,7 @@
 ||msk.amase.cc^
 ||msk.canor.kr^
 ||msk.i-red.info^
+||msk.ilnk.info^
 ||msk.kitamiss.com^
 ||msk.owu.one^
 ||msk.roppongimfg.xyz^
@@ -19629,6 +19621,7 @@
 ||mstdn.animexx.de^
 ||mstdn.anqou.net^
 ||mstdn.at^
+||mstdn.authapex.net^
 ||mstdn.azrak.io^
 ||mstdn.b-shock.org^
 ||mstdn.beer^
@@ -19649,8 +19642,6 @@
 ||mstdn.gsi.li^
 ||mstdn.gunma.jp^
 ||mstdn.hiyuki2578.net^
-||mstdn.hokkaido.jp^
-||mstdn.hokkaidosm.net^
 ||mstdn.home.neso.tech^
 ||mstdn.hostdon.jp^
 ||mstdn.hyogo.jp^
@@ -19660,7 +19651,6 @@
 ||mstdn.isometry.group^
 ||mstdn.jp^
 ||mstdn.justpost.fyi^
-||mstdn.kemono-friends.info^
 ||mstdn.klamath.jp^
 ||mstdn.kodein.be^
 ||mstdn.kurame.net^
@@ -19706,6 +19696,7 @@
 ||mstdn.superspeed-fall.com^
 ||mstdn.syoshida.org^
 ||mstdn.takuya-a.net^
+||mstdn.team-rescue.com^
 ||mstdn.thndl.com^
 ||mstdn.tokyocameraclub.com^
 ||mstdn.tomokiwakimoto.com^
@@ -19803,7 +19794,6 @@
 ||multiverse.soulism.net^
 ||mundipharma.facebook.com^
 ||munochi.moe^
-||muppetsin.space^
 ||muri.network^
 ||mus-lib-oss.muscdn.com^
 ||mus-oss.muscdn.com^
@@ -19842,7 +19832,6 @@
 ||mustard.blog^
 ||mustardon.tokyo^
 ||mutirao.social^
-||mutual.tls.zone^
 ||mux.twitter.com^
 ||mva.byteoversea.com^
 ||mva.isnssdk.com^
@@ -19900,6 +19889,7 @@
 ||myfamily.com^
 ||myfbfans.com^
 ||myheritage.com^
+||myhm.space^
 ||myhq.com^
 ||mykidsfashion.com^
 ||mylife.com^
@@ -19935,6 +19925,7 @@
 ||n.fb.com^
 ||n.l.bytedns.net^
 ||n00b.fr^
+||n0m.de^
 ||n7.social^
 ||naapurinpoika.com^
 ||nabc.twitter.com^
@@ -19970,6 +19961,7 @@
 ||natuyasumisskey.jp^
 ||nautilus.place^
 ||navi.beer^
+||navi.social^
 ||naymz.com^
 ||nayukana.info^
 ||nb-no.ad-dk.lite.facebook.com^
@@ -20130,6 +20122,7 @@
 ||neptune.twitter.com^
 ||nerd.net^
 ||nerdculture.de^
+||nerdica.net^
 ||nerdjoy.social^
 ||nerdycrew.org^
 ||nervesocket.com^
@@ -20728,7 +20721,6 @@
 ||occult.club^
 ||occult.institute^
 ||occult.town^
-||oceanplayground.social^
 ||oculus-verts-shv-01-ssn1.facebook.com^
 ||oculus.c10r.facebook.com^
 ||oculus.com^
@@ -20761,6 +20753,7 @@
 ||ohcool.cool^
 ||ohtrmi.cbrx.io^
 ||ohyeahcss.com^
+||oideion.ca^
 ||oildex.facebook.com^
 ||ointern-managed-client-shv-02-frt3.lite.facebook.com^
 ||oisaur.com^
@@ -20948,7 +20941,6 @@
 ||ors.novababilonia.me^
 ||ortensia-moe-moe.club^
 ||orthis.social^
-||orvella.vir.group^
 ||orwell.fun^
 ||orz.uno^
 ||oscars.twitter.com^
@@ -20985,8 +20977,10 @@
 ||our.hr.facebook.com^
 ||our.intern.facebook.com^
 ||our.internmc.facebook.com^
+||our.unknowing.dance^
 ||oursky.social^
 ||oursocial.club^
+||ourtribeonline.com^
 ||ourtube.africa^
 ||ousaemichan1.oculusvr.com^
 ||outcast.am^
@@ -20994,6 +20988,7 @@
 ||outergod.art^
 ||outeverywhere.com^
 ||outlande.rs^
+||outmo.de^
 ||outre.social^
 ||outside.in^
 ||outside.ofa.dog^
@@ -21556,8 +21551,10 @@
 ||peertube.boger.dev^
 ||peertube.casually.cat^
 ||peertube.ch^
+||peertube.cif.su^
 ||peertube.cipherbliss.com^
 ||peertube.cirkau.art^
+||peertube.cocamserverguild.com^
 ||peertube.communecter.org^
 ||peertube.cpy.re^
 ||peertube.dair-institute.org^
@@ -21580,7 +21577,6 @@
 ||peertube.heise.de^
 ||peertube.helvetet.eu^
 ||peertube.hlpnet.dk^
-||peertube.in.ua^
 ||peertube.interhop.org^
 ||peertube.intrapology.com^
 ||peertube.iridescent.nz^
@@ -21613,7 +21609,6 @@
 ||peertube.party^
 ||peertube.pix-n-chill.fr^
 ||peertube.plataformess.org^
-||peertube.platta.at^
 ||peertube.pnpde.social^
 ||peertube.protagio.org^
 ||peertube.public.cat^
@@ -21644,10 +21639,11 @@
 ||peertube.un-ihe.org^
 ||peertube.uno^
 ||peertube.vapronva.pw^
+||peertube.videoformes.com^
 ||peertube.watch^
 ||peertube.we-keys.fr^
+||peertube.weidensees.net^
 ||peertube.wesensstern.net^
-||peertube.wtf^
 ||peertube.wtfayla.net^
 ||peertube.xwiki.com^
 ||peertube.zveronline.ru^
@@ -21662,7 +21658,6 @@
 ||penfount.social^
 ||pennyfeatherbooks.com^
 ||pensieve.club^
-||penstagram.bubblec.at^
 ||people.kernel.org^
 ||people.twitter.com^
 ||peoplegroup.social^
@@ -21683,6 +21678,7 @@
 ||pf.elesoc.org^
 ||pf.korako.me^
 ||pf.messenger.com^
+||pf.nicolastissot.fr^
 ||pfadi.social^
 ||pfalz.social^
 ||pff.o.hina.dev^
@@ -21708,6 +21704,7 @@
 ||philadelphia.m.beta.facebook.com^
 ||philately.social^
 ||philippines.fb.com^
+||philly.vs-the.world^
 ||phonemark.toutiao.com^
 ||phonemasking-int.m.intern.facebook.com^
 ||phonemasking-obfuscated-int.staging.scgraph.facebook.com^
@@ -21847,6 +21844,7 @@
 ||piraten-partei.social^
 ||piraten.space^
 ||piratentube.de^
+||pire.artisanlogiciel.net^
 ||pisskey.io^
 ||piupiupiu.com.br^
 ||pix.amassaro.eu^
@@ -21860,6 +21858,7 @@
 ||pix.lalafell.org^
 ||pix.lgbt^
 ||pix.mygaia.org^
+||pix.netfreaks.fr^
 ||pix.qonzo.de^
 ||pix.suqu.be^
 ||pix.trom.tf^
@@ -21907,6 +21906,7 @@
 ||pixelfed.art^
 ||pixelfed.ashevillains.org^
 ||pixelfed.au^
+||pixelfed.automat.click^
 ||pixelfed.babb.no^
 ||pixelfed.bachgau.social^
 ||pixelfed.brainstormes.org^
@@ -21932,6 +21932,7 @@
 ||pixelfed.eu^
 ||pixelfed.eus^
 ||pixelfed.familiar.media^
+||pixelfed.familie-berner.de^
 ||pixelfed.fftlt.net^
 ||pixelfed.fr^
 ||pixelfed.franjo.fr^
@@ -21976,6 +21977,7 @@
 ||pixelfed.scot^
 ||pixelfed.sdmtube.fr^
 ||pixelfed.seboto.de^
+||pixelfed.si^
 ||pixelfed.social^
 ||pixelfed.spukweg.net^
 ||pixelfed.stage.anoxinon.de^
@@ -21993,7 +21995,6 @@
 ||pixelfedbrasil.org^
 ||pixelfedsweden.se^
 ||pixelfedup.social^
-||pixelfeed.chaos-gp.social^
 ||pixelfur.maw.best^
 ||pixelfyn.social^
 ||pixelgit.fbjs.facebook.com^
@@ -22003,6 +22004,7 @@
 ||pixelix.social^
 ||pixellas.fbjs.facebook.com^
 ||pixelmarch.fbjs.facebook.com^
+||pixels.brunner.ninja^
 ||pixels.enmarge.art^
 ||pixels.gsi.li^
 ||pixels.moe^
@@ -22161,7 +22163,6 @@
 ||pl-pwc.fb.me^
 ||pl.catboyindustries.co^
 ||pl.chipmunk.land^
-||pl.eragon.re^
 ||pl.facebookbrand-2018-dev.fb.com^
 ||pl.facebookbrand-2018-preprod.fb.com^
 ||pl.facebookbrand-2018-release.fb.com^
@@ -22173,7 +22174,6 @@
 ||pl.m0e.space^
 ||pl.messenger.com^
 ||pl.slash.cl^
-||pl.starnix.network^
 ||pl.ugh.im^
 ||pl.wire.garden^
 ||place-of-refuge.com^
@@ -22203,7 +22203,6 @@
 ||play.dotlan.net^
 ||play.mittdata.se^
 ||playahead.se^
-||player.ojamajo.moe^
 ||playerschamp.twitter.com^
 ||playfire.com^
 ||playlist.com^
@@ -23230,7 +23229,6 @@
 ||pynews.com.br^
 ||pyq.difeimao.ca^
 ||pyrobot.org^
-||pysio.blog^
 ||q019f5r1itdmz.fbjs.facebook.com^
 ||q6w7dp9vehg3fit12xumcr85bk4noa0jylzs.fbsbx.com^
 ||qa.social^
@@ -23303,7 +23301,6 @@
 ||quill.fb.com^
 ||quip.club^
 ||quite.exposed^
-||quixote.p4g.club^
 ||qun.ee^
 ||qunagi.qunagi.net^
 ||quokk.au^
@@ -23323,13 +23320,11 @@
 ||r.darklab.sh^
 ||r.darrennathanael.com^
 ||r.genit.al^
-||r.ggtyler.dev^
 ||r.iii.st^
 ||r.naa.gg^
 ||r.nf^
 ||r.snssdk.com^
 ||r.town^
-||r.walkx.fyi^
 ||r01.m.beta.facebook.com^
 ||r1b.it^
 ||r3dnvmbr.xyz^
@@ -23360,6 +23355,7 @@
 ||rankett.net^
 ||ranselbertopeng.scgraph.facebook.com^
 ||rants.au^
+||rapeskey.slavery.trade^
 ||raph.beta.facebook.com^
 ||raph.fb.me^
 ||raphus.social^
@@ -23419,8 +23415,6 @@
 ||red-note.co^
 ||red.arancia.click^
 ||red.artemislena.eu^
-||red.ngn.tf^
-||red.randindustries.tech^
 ||redbull.twitter.com^
 ||redcarpet.twitter.com^
 ||redd.it^
@@ -23432,7 +23426,6 @@
 ||reddit.jeremyh.xyz^
 ||reddit.kokomo.cloud^
 ||reddit.leptons.xyz^
-||reddit.lol^
 ||reddit.nerdvpn.de^
 ||reddit.owo.si^
 ||reddit.rtrace.io^
@@ -23448,10 +23441,8 @@
 ||redirectvirusgoogle.cinyour.facebook.com^
 ||redkix.com^
 ||redlib.4o1x5.dev^
-||redlib.baczek.me^
 ||redlib.bdamokos.org^
 ||redlib.blueberry.reallyaweso.me^
-||redlib.bunk.lol^
 ||redlib.cakez.net^
 ||redlib.catsarch.com^
 ||redlib.com^
@@ -23461,43 +23452,29 @@
 ||redlib.ducks.party^
 ||redlib.einfachzocken.eu^
 ||redlib.freedit.eu^
-||redlib.frontendfriendly.xyz^
 ||redlib.hbubli.cc^
-||redlib.incogniweb.net^
 ||redlib.jaydenha.uk^
 ||redlib.kareem.one^
-||redlib.kittywi.re^
 ||redlib.kuuro.net^
 ||redlib.libregalaxy.org^
-||redlib.linuxenby.is^
-||redlib.mask.sh^
 ||redlib.matthew.science^
 ||redlib.mie.foundation^
-||redlib.minihoot.site^
 ||redlib.miningtcup.me^
 ||redlib.mint.lgbt^
 ||redlib.nadeko.net^
-||redlib.nezumi.party^
-||redlib.nirn.quest^
 ||redlib.nohost.network^
-||redlib.nornic.de^
 ||redlib.orangenet.cc^
 ||redlib.perennialte.ch^
-||redlib.privacy.com.de^
 ||redlib.privacy.deals^
 ||redlib.privacyredirect.com^
 ||redlib.privadency.com^
 ||redlib.private.coffee^
 ||redlib.r4fo.com^
 ||redlib.reallyaweso.me^
-||redlib.scanash.xyz^
-||redlib.seasi.dev^
 ||redlib.thebunny.zone^
 ||redlib.tiekoetter.com^
 ||redlib.tux.pizza^
 ||redlib.utilibre.org^
-||redlib.vimmer.dev^
-||redlib.xn--hackerhhle-kcb.org^
 ||redlib.zanity.net^
 ||rednote.bio^
 ||rednote.club^
@@ -23588,7 +23565,6 @@
 ||review.fb.com^
 ||review.intern.facebook.com^
 ||review.internmc.facebook.com^
-||revolu.forum^
 ||revolutionize.social^
 ||rfj.social^
 ||rfmaska.alpha.facebook.com^
@@ -23619,9 +23595,7 @@
 ||rknyman.net^
 ||rl.blitzw.in^
 ||rl.bloat.cat^
-||rl.citw.lgbt^
 ||rl.rootdo.com^
-||rl.zorby.top^
 ||rls.social^
 ||ro-mastodon.puyo.jp^
 ||ro-ro.ad-dk.lite.facebook.com^
@@ -23761,7 +23735,6 @@
 ||ro-ro.zh.tw.lite.facebook.com^
 ||ro.fbjs.facebook.com^
 ||ro.messenger.com^
-||roanoke.social^
 ||robisz.pl^
 ||rocha.social^
 ||rochka.club^
@@ -23978,7 +23951,6 @@
 ||rupload.z.facebook.com^
 ||rustedneuron.com^
 ||ruxa.rumi-room.net^
-||ruz.social^
 ||rw-rw.af-za.ro-ro.fbjs.facebook.com^
 ||rw-rw.ar-ar.developers.prod.facebook.com^
 ||rw-rw.ar-ar.dns.facebook.com^
@@ -24124,6 +24096,7 @@
 ||samstodon.net^
 ||sandiegourbanists.com^
 ||sanewire.com^
+||sang.design^
 ||sangeunahna.com^
 ||sangha.social^
 ||santiagobalancovocos.cinyour.facebook.com^
@@ -25438,7 +25411,6 @@
 ||scribe.disroot.org^
 ||scribe.twitter.com^
 ||scrim.social^
-||scrum.ring2.de^
 ||scrunkly.cat^
 ||sctr001.org^
 ||sculpin.social^
@@ -25545,6 +25517,7 @@
 ||selfhosted.cafe^
 ||selfhosted.forum^
 ||selfy.army^
+||selm.social^
 ||semaphor.social^
 ||semisskey.com^
 ||semtex.net^
@@ -25729,6 +25702,7 @@
 ||sha256.xy.fbcdn.net^
 ||sha256.xz.fbcdn.net^
 ||shadow.facebook.com^
+||shadowrealm.me^
 ||shadows.com^
 ||shadows.rest^
 ||shadowverdon.info^
@@ -25749,7 +25723,6 @@
 ||sharethemusic.com^
 ||shark.community^
 ||shark.protogen.nexus^
-||sharkey.daddelwerk.net^
 ||sharkey.fancy.org.uk^
 ||sharkey.hopium.club^
 ||sharkey.peaceful.social^
@@ -25780,6 +25753,7 @@
 ||shitposter.world^
 ||shiyi.lu.eu.org^
 ||shizuku.hawawa.io^
+||shkey.cakestwix.com^
 ||shoddy.site^
 ||shogi.pkkis.com^
 ||shop.drumpftweets.com^
@@ -26149,14 +26123,12 @@
 ||snipesearch.video^
 ||snipit.org^
 ||snoo.habedieeh.re^
-||snoo.ioens.is^
 ||snooker.uk.to^
 ||snowdon.jp^
 ||snowfan.it^
 ||snowmans.land^
 ||sns.copi.pe^
 ||sns.kianting.info^
-||sns.lemondouble.com^
 ||sns.lightnovel.jp^
 ||sns.mochimochi-planet.com^
 ||sns.ourt-ai.work^
@@ -26200,8 +26172,8 @@
 ||sociabl.be^
 ||social-coop-media.ams3.cdn.digitaloceanspaces.com^
 ||social-md.wunderground.com^
-||social-staging.thea.pet^
 ||social-t.uibk.ac.at^
+||social-test.nordlate.com^
 ||social-test.sunet.se^
 ||social.0x705h.com^
 ||social.1000grad.com^
@@ -26230,10 +26202,10 @@
 ||social.anoxinon.de^
 ||social.anthro.fun^
 ||social.antifa.gmbh^
+||social.apes.org.uk^
 ||social.apfelfunk.com^
 ||social.applied-langua.ge^
 ||social.apreslanu.it^
-||social.arisnet.top^
 ||social.arnaus.net^
 ||social.arroutaflix.com^
 ||social.asraelvudogel.de^
@@ -26257,9 +26229,9 @@
 ||social.bitsnbytes.dev^
 ||social.bitwig.community^
 ||social.bkd.lol^
+||social.blind.software^
 ||social.blogpreston.co.uk^
 ||social.bloom.casa^
-||social.bnk.sh^
 ||social.boc47.org^
 ||social.boger.dev^
 ||social.bopinions.de^
@@ -26269,7 +26241,6 @@
 ||social.bund.de^
 ||social.butnot.today^
 ||social.c-moser.at^
-||social.c0d3.observer^
 ||social.c3l.lu^
 ||social.caa-ins.org^
 ||social.caparazondigital.net^
@@ -26303,7 +26274,6 @@
 ||social.coop^
 ||social.crabs.life^
 ||social.cringecollective.io^
-||social.cs.swarthmore.edu^
 ||social.cu2d.com^
 ||social.cute.engineering^
 ||social.cwts.nl^
@@ -26323,7 +26293,6 @@
 ||social.desbasques.com^
 ||social.detektor.fm^
 ||social.devanooga.com^
-||social.devilplan.com^
 ||social.devnamic.com^
 ||social.devteams.at^
 ||social.dezinezync.com^
@@ -26331,6 +26300,7 @@
 ||social.diachron.net^
 ||social.diehumanisten.de^
 ||social.diva.exchange^
+||social.dn42.us^
 ||social.dog-s.global^
 ||social.doma.dev^
 ||social.doomtrain.org^
@@ -26359,6 +26329,7 @@
 ||social.epicuro.net^
 ||social.eqver.se^
 ||social.erg.be^
+||social.eucloud.it^
 ||social.europlus.zone^
 ||social.evl.im^
 ||social.external.vdbservices.dev^
@@ -26413,6 +26384,7 @@
 ||social.glisco.de^
 ||social.glitched.systems^
 ||social.globalpirates.net^
+||social.gnuweeb.org^
 ||social.goonj.xyz^
 ||social.governmentbrainwaves.info^
 ||social.grat.gay^
@@ -26451,6 +26423,7 @@
 ||social.iphodase.fr^
 ||social.iris.upc.edu^
 ||social.itu.dk^
+||social.jakob.space^
 ||social.jamesfinnerty.ca^
 ||social.jazzbutcher.com^
 ||social.jears.at^
@@ -26555,10 +26528,8 @@
 ||social.netdynamics.eu^
 ||social.netlandish.com^
 ||social.ngi.eu^
-||social.nifeeden.com^
 ||social.nihil.gay^
 ||social.ninefives.technology^
-||social.niyawe.de^
 ||social.nobrainer.zone^
 ||social.noleron.com^
 ||social.noparking.net^
@@ -26641,7 +26612,6 @@
 ||social.sargasso.nl^
 ||social.satyrn.ai^
 ||social.sceneworld.org^
-||social.schleswig-holstein.de^
 ||social.sciences.re^
 ||social.screamingatmyscreen.com^
 ||social.scribblers.club^
@@ -26674,6 +26644,7 @@
 ||social.streetcollective-leipzig.de^
 ||social.student.uibk.ac.at^
 ||social.subpolygon.com^
+||social.sucb.de^
 ||social.suchtbasis.de^
 ||social.sunet.se^
 ||social.swagg.net^
@@ -26685,6 +26656,7 @@
 ||social.tchncs.de^
 ||social.tdld.org^
 ||social.team-prism.rocks^
+||social.teb.sex.pl^
 ||social.technology^
 ||social.techreclaimers.club^
 ||social.teci.world^
@@ -26698,6 +26670,7 @@
 ||social.thelab.uno^
 ||social.themoto.network^
 ||social.thetaits.net^
+||social.thirdculture.diy^
 ||social.timespiral.co.jp^
 ||social.tinygo.org^
 ||social.tpapak.com^
@@ -26709,17 +26682,16 @@
 ||social.tulsa.ok.us^
 ||social.tupo.space^
 ||social.typica.us^
-||social.ugoday.co^
 ||social.uibk.ac.at^
 ||social.uitsmijter.io^
 ||social.uji.es^
 ||social.umoja.it^
 ||social.undrground.org^
-||social.uni-muenster.de^
 ||social.unturf.com^
 ||social.uprootnutrition.com^
 ||social.ursa.nz^
 ||social.v.st^
+||social.vacik.at^
 ||social.vaguelydamp.com^
 ||social.vasilis.nl^
 ||social.vates.tech^
@@ -26744,10 +26716,8 @@
 ||social.wildeboer.net^
 ||social.winter.pe^
 ||social.wiredancer.hu^
-||social.wisepoint.org^
 ||social.woefdram.nl^
 ||social.wohlfarth.name^
-||social.wopr.systems^
 ||social.wps.de^
 ||social.x4s.it^
 ||social.xboxdev.com^
@@ -26800,7 +26770,6 @@
 ||solareclipse.twitter.com^
 ||solarpunk.moe^
 ||solarsystem.social^
-||solarsystem.video^
 ||solderma.sk^
 ||solent.social^
 ||solidcharity.net^
@@ -27032,7 +27001,6 @@
 ||soph.zip^
 ||sopuli.xyz^
 ||sorgatronmedia.social^
-||sosyal.mavzer.org^
 ||sota.sotamedia.org^
 ||soukun.io^
 ||soundcafe.nl^
@@ -27652,6 +27620,7 @@
 ||sugarloving.com^
 ||sugarplanet.hotoast.cc^
 ||sukebe.hostdon.ne.jp^
+||sulejmani.net^
 ||suma-ev.social^
 ||sumeragi.work^
 ||sun.beta.facebook.com^
@@ -27902,7 +27871,6 @@
 ||synthpals.social^
 ||synthpub.com^
 ||syringa.social^
-||syrteplay.obspm.fr^
 ||syslog01.tfbnw.net^
 ||systemli.social^
 ||systems.social^
@@ -27999,7 +27967,6 @@
 ||takingitglobal.org^
 ||takkle.com^
 ||takusuki.com^
-||takusuki.net^
 ||talamanca.social^
 ||tale.violaine.xyz^
 ||tales.twitter.com^
@@ -28008,11 +27975,11 @@
 ||talk.cocoahippo.net^
 ||talk.digerty.com^
 ||talk.mls20.de^
+||talk.stayas.one^
 ||talka.social^
 ||talkbiznow.com^
 ||talkedabout.social^
 ||talkerhub.com^
-||talking.dev^
 ||talon.pub^
 ||talos.link^
 ||taltopia.com^
@@ -28028,6 +27995,7 @@
 ||tapbots.social^
 ||tapir.tkf.me^
 ||tappedin.org^
+||tarchivist.drjpdns.com^
 ||tardigram.com^
 ||tardis.team^
 ||taringa.net^
@@ -28084,31 +28052,27 @@
 ||techhangout.social^
 ||techhub.social^
 ||techlover.eu^
+||techniclip.com^
 ||technomusicology.club^
 ||techopolis.social^
 ||techpolicy.social^
 ||techprep.fb.com^
 ||techstart.fb.com^
+||techtett.de^
 ||techtoots.com^
 ||teddit.adminforge.de^
-||teddit.bus-hit.me^
 ||teddit.domain.glass^
 ||teddit.garudalinux.org^
-||teddit.ggc-project.de^
-||teddit.hostux.net^
 ||teddit.httpjames.space^
 ||teddit.kavin.rocks^
 ||teddit.laserdisc.tokyo^
 ||teddit.namazso.eu^
-||teddit.nautolan.racing^
 ||teddit.net^
 ||teddit.no-logs.com^
 ||teddit.privacytools.io^
 ||teddit.projectsegfau.lt^
 ||teddit.pussthecat.org^
 ||teddit.rawbit.ninja^
-||teddit.sethforprivacy.com^
-||teddit.tinfoil-hat.net^
 ||teddit.tokhmi.xyz^
 ||teddit.xbdm.fun^
 ||teddit.zaggy.nl^
@@ -28127,6 +28091,7 @@
 ||telecom.ttgw.tuchong-normal-lb-lf.l.bytedns.net^
 ||telecom.x.l.bytedns.net^
 ||telecom.y.l.bytedns.net^
+||telefant.net^
 ||telefonica.facebook.com^
 ||telefonica.m.facebook.com^
 ||telegram.messenger.com^
@@ -28174,7 +28139,6 @@
 ||test.fb.me^
 ||test.freelens.social^
 ||test.markus-blog.de^
-||test.vspo.me^
 ||test1-up.byteoversea.com^
 ||test1.byteoversea.com^
 ||test1.lemmy.ddenis.info^
@@ -28323,7 +28287,6 @@
 ||theatrez.day^
 ||thebean.ruds.io^
 ||theblower.au^
-||theborg.social^
 ||thebrainbin.org^
 ||thebristolcable.social^
 ||thecanadian.social^
@@ -28350,6 +28313,7 @@
 ||thejuddkramer.com^
 ||thekafkapandemic.alpha.facebook.com^
 ||thekafkapandemic.fb.me^
+||thelemmy.club^
 ||themaskedmoron.messenger.com^
 ||themaskheraidecure.latest.instagram.com^
 ||themaskofafox.facebook.messenger.com^
@@ -28460,7 +28424,6 @@
 ||timeloop.cafe^
 ||timesink.p3nguin.org^
 ||timetheft.rip^
-||timeyak.com^
 ||tincanphone.club^
 ||tinnies.club^
 ||tinteractive-dev.twitter.com^
@@ -28668,6 +28631,7 @@
 ||toot9.de^
 ||tootbot.org^
 ||tooter.sftn.eu^
+||tooter.social^
 ||tooting.ch^
 ||tootr.co^
 ||toots.ch^
@@ -29100,7 +29064,6 @@
 ||tsearch.snssdk.com^
 ||tsearchold-hl.snssdk.com^
 ||tsel.messenger.com^
-||tsukihi.me^
 ||tt-video.hrlb.ks-cdn.com^
 ||tt-video.hrlb.ks-cdn1.com^
 ||tt.dy1.com.xi.zwtianshangm.com^
@@ -29134,6 +29097,7 @@
 ||tube.arthack.nz^
 ||tube.bit-friends.de^
 ||tube.bitwaves.de^
+||tube.blackneon.net^
 ||tube.blueben.net^
 ||tube.bstly.de^
 ||tube.calculate.social^
@@ -29141,12 +29105,9 @@
 ||tube.chaoszone.tv^
 ||tube.communia.org^
 ||tube.contactsplus.live^
-||tube.cosmicflow.space^
 ||tube.crapaud-fou.org^
 ||tube.cyano.at^
-||tube.dcs0.hu^
 ||tube.distrilab.fr^
-||tube.ebin.club^
 ||tube.eggmoe.de^
 ||tube.elemac.fr^
 ||tube.engagetv.com^
@@ -29172,7 +29133,6 @@
 ||tube.inlinestyle.it^
 ||tube.interhacker.space^
 ||tube.interior.edu.uy^
-||tube.jeena.net^
 ||tube.kansanvalta.org^
 ||tube.kh-berlin.de^
 ||tube.kher.nl^
@@ -29222,14 +29182,11 @@
 ||tube.ullihome.de^
 ||tube.undernet.uy^
 ||tube.unif.app^
-||tube.villejuif.fr^
 ||tube.waag.org^
 ||tube.webcontact.de^
 ||tube.xrtv.nl^
-||tube.ynm.hu^
 ||tube4.apolut.net^
 ||tubearoo.com^
-||tubedu.org^
 ||tubefree.org^
 ||tubocatodico.bida.im^
 ||tubulus.openlatin.org^
@@ -29241,6 +29198,7 @@
 ||tuffidon.de^
 ||tuit.fr^
 ||tuiter.rocks^
+||tukika.com^
 ||tum.social^
 ||tumblr.com^
 ||tuohy.org^
@@ -29258,6 +29216,7 @@
 ||tutut.delire.party^
 ||tux.social^
 ||tv-api.twitter.com^
+||tv.404again.com^
 ||tv.atmx.ca^
 ||tv.cuates.net^
 ||tv.dyne.org^
@@ -29454,6 +29413,7 @@
 ||ukadon.shillest.net^
 ||ukelection.twitter.com^
 ||ukelections.twitter.com^
+||ukrainian.network^
 ||uksocial.net^
 ||uky.facebook.com^
 ||uldegrova.com^
@@ -29469,6 +29429,7 @@
 ||undefined.social^
 ||under-bank.blue^
 ||underwear.social^
+||underzsea.com^
 ||uneedu.new.facebook.com^
 ||uneune.one^
 ||unfug.social^
@@ -29606,11 +29567,13 @@
 ||ustglobal.facebook.com^
 ||ustglobal.m.facebook.com^
 ||ustrendy.com^
+||usuarix.net^
 ||usuzakuraya.us^
 ||utasansh.in^
 ||utaskey.net^
 ||utopia.cool^
 ||utopia.pm^
+||utopist.com^
 ||uts.facebook.com^
 ||utsukta.org^
 ||uttaeruyo.com^
@@ -30051,10 +30014,9 @@
 ||vcs16-platform-useast5.us.tiktokv.com^
 ||vedimak.ru^
 ||vee.seedy.cc^
-||veedeo.org^
-||veenus.art^
 ||vegancirclejerk.com^
 ||veganism.social^
+||vellap.social^
 ||velospace.org^
 ||venner.network^
 ||venteprivee.m.facebook.com^
@@ -30219,7 +30181,6 @@
 ||viadeo.com^
 ||vice.twitter.com^
 ||vid.hspoz.pl^
-||vid.kinuseka.us^
 ||vid.northbound.online^
 ||vid.pathsecho.quest^
 ||vid.pretok.tv^
@@ -30388,7 +30349,6 @@
 ||video.antopie.org^
 ||video.asonix.dog^
 ||video.audiovisuel-participatif.org^
-||video.barcelo.ynh.fr^
 ||video.beta.facebook.com^
 ||video.bilecik.edu.tr^
 ||video.blender.org^
@@ -30746,21 +30706,17 @@
 ||video.fyvr4-1.fna.fbcdn.net^
 ||video.fyyc2-1.fna.fbcdn.net^
 ||video.fzrh1-1.fna.fbcdn.net^
-||video.genky.duckdns.org^
 ||video.ggalenko.ru^
 ||video.greenmycity.eu^
 ||video.gresille.org^
 ||video.h1.bytedance.map.fastly.net^
 ||video.hacklab.fi^
-||video.hardlimit.com^
 ||video.hikamers.net^
 ||video.hoou.de^
 ||video.igem.org^
-||video.imtexed.fr^
 ||video.infiniteloop.tv^
 ||video.infinito.nexus^
 ||video.infojournal.fr^
-||video.ipng.ch^
 ||video.k2pk.com^
 ||video.lern.link^
 ||video.liberta.vip^
@@ -30769,13 +30725,13 @@
 ||video.livecchi.cloud^
 ||video.lowtechlab.org^
 ||video.lqdn.fr^
+||video.macver.org^
 ||video.manu.quebec^
 ||video.marcorennmaus.de^
 ||video.medienzentrum-harburg.de^
 ||video.megaphone.news^
 ||video.messenger.com^
 ||video.mobile-adenum.fr^
-||video.mshparisnord.fr^
 ||video.mttv.it^
 ||video.mundodesconocido.com^
 ||video.na-prostem.si^
@@ -30786,7 +30742,6 @@
 ||video.omniatv.com^
 ||video.openriver.net^
 ||video.osgeo.org^
-||video.otiswhitaker.com^
 ||video.passageenseine.fr^
 ||video.patiosocial.es^
 ||video.pavel-english.ru^
@@ -30799,7 +30754,9 @@
 ||video.r3s.nrw^
 ||video.resolutions.it^
 ||video.retroedge.tech^
+||video.revlibertaire.com^
 ||video.rhizome.org^
+||video.rijnijssel.nl^
 ||video.rlp-media.de^
 ||video.root66.net^
 ||video.rs-einrich.de^
@@ -30807,7 +30764,6 @@
 ||video.sebastien-dupire.info^
 ||video.software-fuer-engagierte.de^
 ||video.staging.blender.org^
-||video.stuve-bamberg.de^
 ||video.telemillevaches.net^
 ||video.thepolarbear.co.uk^
 ||video.tkz.es^
@@ -30839,7 +30795,6 @@
 ||videos.alamaisondulibre.org^
 ||videos.apprendre-delphi.fr^
 ||videos.cemea.org^
-||videos.cloudron.io^
 ||videos.coletivos.org^
 ||videos.domainepublic.net^
 ||videos.engs.am^
@@ -30857,6 +30812,7 @@
 ||videos.laguixeta.cat^
 ||videos.lasuite.coop^
 ||videos.lescommuns.org^
+||videos.leslionsfloorball.fr^
 ||videos.librescrum.org^
 ||videos.maitregeek.eu^
 ||videos.mgnosv.org^
@@ -31018,7 +30974,9 @@
 ||vrforgood.oculus.com^
 ||vrforinclusion.fb.com^
 ||vrienden.social^
+||vrnd.online^
 ||vs.snssdk.com^
+||vsc.im^
 ||vsp.fb.com^
 ||vsptest.fb.com^
 ||vss365mast.org^
@@ -31073,7 +31031,6 @@
 ||waskuisland.com^
 ||watch.2mr.social^
 ||watch.linuxrenaissance.com^
-||watch.makearmy.io^
 ||watch.nuked.social^
 ||watch.ocaml.org^
 ||watch.otherwise.one^
@@ -31414,6 +31371,7 @@
 ||whitespashe.uk^
 ||whoissick.org^
 ||wholesome.computer^
+||wholeworldcoding.com^
 ||whyfacebook.com^
 ||wi2-fediverse.win.kit.edu^
 ||wibes.ru^
@@ -31435,6 +31393,7 @@
 ||winelifetoday.com^
 ||winsa.engineering.twitter.com^
 ||wired.bluemarch.art^
+||wired.social^
 ||wirefan.com^
 ||wireless-iot.social^
 ||wirksamen.social^
@@ -31474,6 +31433,7 @@
 ||woke.city^
 ||wokka.be^
 ||wolfdo.gg^
+||wolfpaw.kr^
 ||wolnislowianie.pl^
 ||woman.ru^
 ||wondering.land^
@@ -31491,7 +31451,6 @@
 ||word.undeadnetwork.de^
 ||wordnik.social^
 ||wordpress.messenger.com^
-||words.tinyhost.de^
 ||work-12275080.fbjs.facebook.com^
 ||work-21212799.facebook.com^
 ||work-29215626.facebook.com^
@@ -31538,7 +31497,6 @@
 ||wpscoop.com^
 ||wptoots.social^
 ||wrily.foad.me.uk^
-||write.as^
 ||write.bauxite.tech^
 ||write.croustifed.net^
 ||write.dadadock.com^
@@ -31558,7 +31516,6 @@
 ||write.trees.st^
 ||write.underworld.fr^
 ||writeaprisoner.com^
-||writeas.com^
 ||writeas.madjo.xyz^
 ||writefreely.ch^
 ||writefreely.lokean.org^
@@ -31577,6 +31534,7 @@
 ||wspanialy.eu^
 ||wtf.lt^
 ||wtf.zip^
+||wtfayla.com^
 ||wubba.boo^
 ||wue.social^
 ||wuffi.es^
@@ -33781,6 +33739,7 @@
 ||xd.snssdk.com.w.kunluncan.com^
 ||xelebre.com^
 ||xemele.social^
+||xenia.gay^
 ||xeno.chat^
 ||xeno.glyphpress.com^
 ||xgapi-hl.snssdk.com^
@@ -33825,10 +33784,8 @@
 ||xmaskaradax.fb.me^
 ||xn--69a.xn--99axc.xn--y9a3aq^
 ||xn--69aa8bzb.xn--y9a3aq^
-||xn--80aaid7au.su^
 ||xn--baw-joa.social^
 ||xn--ior.tw^
-||xn--j5r817a.com^
 ||xn--les-pluchures-de-claude-ecc.bernigaud.eu^
 ||xn--n-0ga.fb.me^
 ||xn--n-jxm.fb.me^
@@ -33984,6 +33941,7 @@
 ||yahhoo.messenger.com^
 ||yahoo.beta.messenger.com^
 ||yahoor.messenger.com^
+||yaktube.yakhub.com.tr^
 ||yakumo.foundation^
 ||yakyudon.net^
 ||yamabi.co^
@@ -34514,6 +34472,8 @@
 ||zedd.twitter.com^
 ||zegheteens.nl^
 ||zelk.space^
+||zen.yandex.com^
+||zen.yandex.ru^
 ||zensky-pj.com^
 ||zenyasai.g-fukurowl.club^
 ||zeppelin.flights^
@@ -35319,6 +35279,7 @@
 ||zirk.us^
 ||zjmvi.v.bsgslb.com^
 ||zkgmkskz.net^
+||zknt.org^
 ||zkout.com^
 ||zlink.toutiao.com^
 ||zlink.toutiao.com.w.cdngslb.com^

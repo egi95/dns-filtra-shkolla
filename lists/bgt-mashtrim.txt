@@ -1,8 +1,8 @@
 ! Title: Mashtrime / scam / fake shops (HaGeZi fake + Block List Project scam)
-! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9665)
+! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9662)
 ! Source: https://blocklistproject.github.io/Lists/adguard/scam-ags.txt (8527)
 ! Licenses: UT1 CC BY-SA 4.0; HaGeZi GPL-3.0; Block List Project see upstream; CasCas2 see repo
-! Domains: 18181
+! Domains: 18178
 ||0-google.com^
 ||007-dvd.com^
 ||01crypto.com^
@@ -11,7 +11,6 @@
 ||0hyzxx-rc.myshopify.com^
 ||0xf.org^
 ||1-123hp.com^
-||1-rx-shop.com^
 ||1001-amulette.de^
 ||1001tafelkleden.com^
 ||100dayloans.com^
@@ -141,7 +140,6 @@
 ||3gscard.com^
 ||3mgiftcard.com^
 ||3mmcmethylmethcathinone.com^
-||3racingparts.com^
 ||3sixteenonline.org^
 ||3stepdivorce.com^
 ||4-sex.ru^
@@ -309,7 +307,6 @@
 ||adbusbdriver.com^
 ||addedtechnology.com^
 ||addicted2.at^
-||addinno-kauf.de^
 ||additioy.com^
 ||adequateample.com^
 ||adequateh.com^
@@ -393,7 +390,6 @@
 ||aetiducri.com^
 ||aetos-deutschland.de^
 ||aevinmedical.com^
-||aewr4rshrrn490l.shop^
 ||aeydeschuhe.de^
 ||affair-finders.com^
 ||affair-flirt.com^
@@ -963,6 +959,7 @@
 ||aplamzelte.com^
 ||aplicablpe.com^
 ||apo-order-online.com^
+||apollus24.com^
 ||apollus24.com.com^
 ||apotekb213.com^
 ||apotekrx.com^
@@ -1604,7 +1601,6 @@
 ||beachitem.com^
 ||beaglepuppies.simdif.com^
 ||beaglepupps.homesteadcloud.com^
-||beambright.de^
 ||beamg.de^
 ||beamingwise.com^
 ||beamingwise.net^
@@ -1748,7 +1744,6 @@
 ||best-elekt.com^
 ||best-good-winery.com^
 ||best-lightingfixtures.com^
-||best-onlinedeal.club^
 ||best-pdf.com^
 ||best-pharmacy.to^
 ||best-sauna.org^
@@ -2050,7 +2045,6 @@
 ||bitclub.network^
 ||bitcoin-pharmacy.com^
 ||bitcoin-xact.fr^
-||bitcoineer.ai^
 ||bitcoinera.app^
 ||bitcoinera.com^
 ||bitcoingoldexpert.com^
@@ -2196,6 +2190,7 @@
 ||boldsports.de^
 ||boltenelion.com^
 ||bomiafx.com^
+||bonashelonza.com^
 ||bondage-introductions.com^
 ||bonficegermany.myshopify.com^
 ||bongochat.de^
@@ -2281,6 +2276,7 @@
 ||braintester.net^
 ||braioncalit.com^
 ||bralettesstore.com^
+||branchenfuehrer.online^
 ||brandclothesshop.site^
 ||brandschutzfachbuero-engler.de^
 ||brandsoutlet.at^
@@ -2334,7 +2330,6 @@
 ||brennholz-market.com^
 ||brennholz-pellets.com^
 ||brennholz-quelle.de^
-||brennholz-sale.com^
 ||brennholz-wieslohn.de^
 ||brennholz-world.at^
 ||brennholzanhanger.de^
@@ -2351,7 +2346,6 @@
 ||brennholzhochwald-de.com^
 ||brennholzhof-marktzeuln.de^
 ||brennholzkamin.de^
-||brennholzkontorscharf.de^
 ||brennholzmeister.de^
 ||brennholzmuscheid.com^
 ||brennholzrupp.de^
@@ -2448,6 +2442,7 @@
 ||bubaloo.de^
 ||bubenlatschen.com^
 ||buchlaterne.de^
+||buchnergmbh.com^
 ||buchverlag-scholz.de^
 ||buckeyereporter.com^
 ||buddhakind.com^
@@ -3119,6 +3114,7 @@
 ||citmarkets.com^
 ||citrades.com^
 ||cityclima.myshopify.com^
+||cityguidegewerberadar.com^
 ||citymooncargo.com^
 ||cityofdream.co.uk^
 ||citypetexpress.com^
@@ -4144,6 +4140,7 @@
 ||dgkktero.shop^
 ||diaetoxil.de^
 ||diag-wagen.de^
+||dialloatelierllc.com^
 ||dialoguer.com^
 ||diamant-eventcenter.de^
 ||diamants-invest.com^
@@ -5244,7 +5241,6 @@
 ||evolveyourdog.com^
 ||evoqueebikeshop.shop^
 ||evoragaming.com^
-||ewigerbund.org^
 ||ewjt.podologie-kubiak.de^
 ||ewzmvasz.shop^
 ||exactous.com^
@@ -6276,6 +6272,7 @@
 ||gartenzon.de^
 ||gartmotor.com^
 ||gasflaschensale.com^
+||gasparmarkets.com^
 ||gastigarenergie.com^
 ||gastoniatimes.com^
 ||gastro-max-profi.com^
@@ -6325,6 +6322,7 @@
 ||gearstastic.net^
 ||gearstastics.com^
 ||gearver.com^
+||gebietsradar.de^
 ||gebraucht-sixt-car-sales.de^
 ||gebraucht-sixt-carsales.de^
 ||gebrauchte-haushaltsgeraete-hamburg.de^
@@ -6360,7 +6358,6 @@
 ||generositn.com^
 ||geneseenews.com^
 ||genesis-containers.com^
-||geneticrypto.com^
 ||genialbau.com^
 ||geniusfunds.com^
 ||geniusoun.com^
@@ -6553,6 +6550,7 @@
 ||glamaxshop.com^
 ||glamkit.shop^
 ||glanceclock.com^
+||glanzlampen.com^
 ||glanzschuh.com^
 ||glaprestige.com^
 ||glaserei.valyz.at^
@@ -6835,6 +6833,7 @@
 ||greenfieldpuppies.com^
 ||greenhealstore.com^
 ||greenhousesshop.com^
+||greeninpieces.shop^
 ||greenland420market.com^
 ||greenlandcannabisdispensary.com^
 ||greenleafdispensarystore.com^
@@ -8233,7 +8232,6 @@
 ||japansmartmarketing.com^
 ||jaraguar.com^
 ||jaraorder.com^
-||jardinovano.com^
 ||jardipest.com^
 ||jasonammo.com^
 ||jasonarms.com^
@@ -8387,7 +8385,6 @@
 ||juicyflirts.com^
 ||juicyinto.com^
 ||juliapostunternehmensberatung.de^
-||julielektronik.de^
 ||juma-finanzen.de^
 ||jumaartshop.de^
 ||jumpmanual.com^
@@ -8747,7 +8744,6 @@
 ||kiwidrug.com^
 ||kiwifunk.com^
 ||kizaro.de^
-||kizndderstadttrend.com^
 ||kjbeautysalon.com^
 ||kkz-insolvenz.de^
 ||kkz-insolvenzrecht.de^
@@ -9350,7 +9346,6 @@
 ||livestockanimalexchange.com^
 ||livesupportonlinechat.com^
 ||livewithoutwars.org^
-||liviele.com^
 ||living-smarter24.com^
 ||livinghome-shop.de^
 ||livingpartsstore.com^
@@ -9742,6 +9737,7 @@
 ||mandon.top^
 ||mandspyschedelics.com^
 ||mandsweightloss.com^
+||maneatelierllc.com^
 ||mangalek.com^
 ||mangroupfx.com^
 ||manigliealzavetri.com^
@@ -10146,7 +10142,6 @@
 ||metaproinvest.com^
 ||metas.talentnexuspro-at.com^
 ||metat.talentnexuspro-at.com^
-||metatrada.com^
 ||metaxpay.io^
 ||meteew.com^
 ||metoliussale.com^
@@ -10192,7 +10187,6 @@
 ||microsoftpartnersupport.com^
 ||microsotfsstore.com^
 ||microwavetom.com^
-||midasmarkt.com^
 ||midcitytimes.com^
 ||midcoasttimes.com^
 ||midea-deutschland.de^
@@ -10352,6 +10346,7 @@
 ||mobefind.com^
 ||mobel-lenk.shop^
 ||mobel-lenk.store^
+||mobelborse.com^
 ||mobelimfreien.com^
 ||mobelmagie.com^
 ||mobelmomente.com^
@@ -10883,7 +10878,6 @@
 ||navessaa.com^
 ||navirexep.de^
 ||navoria.de^
-||naxinv.com^
 ||ncarkansasnews.com^
 ||ncfloridanews.com^
 ||ncgeorgianews.com^
@@ -11097,6 +11091,7 @@
 ||nkbiobxn.shop^
 ||nkd-store.com^
 ||nl-fashion.de^
+||nllifestivesale.com^
 ||nloia.shop^
 ||nlynelly.com^
 ||nmorethan.com^
@@ -11304,6 +11299,7 @@
 ||nusalemqjxy.click^
 ||nutakuhackgold.com^
 ||nutzholz.com^
+||nuubu.com^
 ||nuvessafit.com^
 ||nuxxu.de^
 ||nvcxa.com^
@@ -11750,6 +11746,7 @@
 ||oschuetz.de^
 ||oscycling.com^
 ||osgear.ws^
+||osiris.com.de^
 ||osiriscards.store^
 ||osirisfi.com^
 ||osirisshoes.de^
@@ -11839,7 +11836,6 @@
 ||owalaofficialstore.com^
 ||owalasale.de^
 ||owensonlineventures.com^
-||owjswdks.shop^
 ||owlala.com^
 ||ownyourregion.eu^
 ||oxelvian.com^
@@ -12374,6 +12370,7 @@
 ||poolcleaningfortmyersfl.com^
 ||pooldayshop.shop^
 ||pooldealsus.com^
+||poolfreunde.com^
 ||poolheaterpump.com^
 ||poollogin.com^
 ||poolsaunasupply.com^
@@ -12608,6 +12605,7 @@
 ||produceshop.de^
 ||productiven.com^
 ||produit-structure.com^
+||prof-vet.com^
 ||professionm.com^
 ||professionw.com^
 ||profi-entruempelung.at^
@@ -13074,6 +13072,8 @@
 ||regimcheck.com^
 ||regina-hotel-vienna.h-rez.com^
 ||regio-treuhand.de^
+||regional-events.de^
+||regional.events^
 ||regionalni-zmenki.si^
 ||regionflirts.com^
 ||registeredakcpuppies.com^
@@ -13595,6 +13595,7 @@
 ||safetradeoption.com^
 ||safewayus.com^
 ||sageintlusa.shop^
+||sagemaster.io^
 ||sagewerkdumler.com^
 ||sahibimnden.com^
 ||saia-maschinen.com^
@@ -13642,7 +13643,6 @@
 ||salmingslovenija.com^
 ||salmingsuomi.com^
 ||salomon-deutschland.de^
-||salomondeutschlandsale.de^
 ||salomonoutletgermany.de^
 ||salomonoutletireland.com^
 ||salomonoutletstoresusa.com^
@@ -13695,6 +13695,7 @@
 ||santafestandard.com^
 ||santastee.com^
 ||sante360plus.com^
+||santorinicasa.com^
 ||sanuk-philippines.com^
 ||sanukdublin.com^
 ||sanuknz.com^
@@ -14287,7 +14288,6 @@
 ||simplykito.com^
 ||simsino-online.de^
 ||sinaloachem.com^
-||sinarbrand.com^
 ||sinbadgift.com^
 ||sincepassion.com^
 ||sincerefame.com^
@@ -14950,6 +14950,7 @@
 ||stoeki.com^
 ||stoertebekkerbeauty.shop^
 ||stoff-heim.com^
+||stoicdraussen.com^
 ||stoneislandjapan.com^
 ||stoneislandlietuva.com^
 ||stoneislandsuomi.org^
@@ -15178,6 +15179,7 @@
 ||sultanuhren.de^
 ||sumast.com^
 ||summer-island.de^
+||summerhill.co^
 ||summermorning.shop^
 ||summersandalsdeals.shop^
 ||summit.io^
@@ -15314,7 +15316,6 @@
 ||swipe-messenger.com^
 ||swiss123.com^
 ||swissalpha.io^
-||swissborg.com-prime.app^
 ||swisscorummanagement.com^
 ||swisslosonline.com^
 ||swissmain.com^
@@ -15649,7 +15650,6 @@
 ||thcfrydextracts.com^
 ||thcvapecartshop.com^
 ||thcvapepenshop.com^
-||the-bitcoin-bank.com^
 ||the-ethereumcode-pro.com^
 ||the-garden-pavilions-of-sobranie-russian.eshop.t-online.de^
 ||the-guaranteeing.net^
@@ -15790,6 +15790,7 @@
 ||thongish.store^
 ||thpaperfactory.com^
 ||threesome-nextdoor.com^
+||thriftypartysuppliess.com^
 ||thriveoptions.com^
 ||thrustmarkets.com^
 ||thtruth.com^
@@ -15875,7 +15876,6 @@
 ||tmeamg.com^
 ||tmeamh.com^
 ||tmkunstinberkersheim.de^
-||tnlinvesting.co^
 ||tntroyal.com^
 ||to-summer.com^
 ||toadsforsaleonline.com^
@@ -16265,6 +16265,7 @@
 ||tularetimes.com^
 ||tulsastandard.com^
 ||tulumwellnessacademy.com^
+||tunamexbootss.com^
 ||tunechitect.com^
 ||tunepart.com^
 ||tunereel.com^
@@ -16518,7 +16519,6 @@
 ||usuallyy.com^
 ||uswestnews.com^
 ||utahvalleytimes.com^
-||utilitech-anhaenger.com^
 ||utmosted.com^
 ||uttpforum.st^
 ||utubechannelsforsale.com^
@@ -16690,7 +16690,6 @@
 ||via-bestdeal24.com^
 ||viagra-cialis-kamagra.sk^
 ||viagra-en-pharmacie.com^
-||viagra-shop.cz^
 ||viagraeshop.sk^
 ||viagraobchod.cz^
 ||vianiverse.com^
@@ -17418,7 +17417,6 @@
 ||wv-langen.de^
 ||wvheartlandnews.com^
 ||ww-woffice.com^
-||wwmode.de^
 ||www-mywifiext-net.net^
 ||www.1stireland.com^
 ||www.1sttheglobal.com^
@@ -17919,7 +17917,6 @@
 ||xn--snabbdejting-kta-7nb.com^
 ||xn--unfi-6pa.ch^
 ||xn--vejazrich-u9a.com^
-||xnjxhhys.shop^
 ||xnvest.com^
 ||xo-trier.de^
 ||xoom.com^
