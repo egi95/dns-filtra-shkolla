@@ -84,7 +84,9 @@ LISTS_DEF = {
         "remote": ["https://raw.githubusercontent.com/nullgen-inc/ai-blocklist/main/lists/ai.domains.txt"],
         "allow": ["google.com", "microsoft.com", "github.com", "amazon.com", "adobe.com",
                   "apple.com", "office.com", "m365.cloud.microsoft", "factory.com", "playground.com",
-                  "sourcegraph.com", "assistant.googleapis.com", "aiplatform.googleapis.com"],
+                  "sourcegraph.com", "assistant.googleapis.com", "aiplatform.googleapis.com",
+                  # shared Google endpoints that the YouTube player also calls, not AI services
+                  "jnn-pa.googleapis.com", "waa-pa.clients6.google.com"],
         "min": 30,
         "license": "UT1 CC BY-SA 4.0; Nullgen CC0-1.0; additional domains from Firewalla and F5 DevCentral, see source URLs; ShadowWhisperer Unlicense",
     },

@@ -337,7 +337,6 @@
 ||jasper.ai^$client=10.10.0.0/16|10.12.50.0/24,important
 ||jedigpt.ai^$client=10.10.0.0/16|10.12.50.0/24,important
 ||jenni.ai^$client=10.10.0.0/16|10.12.50.0/24,important
-||jnn-pa.googleapis.com^$client=10.10.0.0/16|10.12.50.0/24,important
 ||jogg.ai^$client=10.10.0.0/16|10.12.50.0/24,important
 ||kafkai.com^$client=10.10.0.0/16|10.12.50.0/24,important
 ||kaiber.ai^$client=10.10.0.0/16|10.12.50.0/24,important
@@ -609,7 +608,6 @@
 ||voice.ai^$client=10.10.0.0/16|10.12.50.0/24,important
 ||voiceflow.com^$client=10.10.0.0/16|10.12.50.0/24,important
 ||voicemod.net^$client=10.10.0.0/16|10.12.50.0/24,important
-||waa-pa.clients6.google.com^$client=10.10.0.0/16|10.12.50.0/24,important
 ||wan.video^$client=10.10.0.0/16|10.12.50.0/24,important
 ||warmer.ai^$client=10.10.0.0/16|10.12.50.0/24,important
 ||webwhiz.lemonsqueezy.com^$client=10.10.0.0/16|10.12.50.0/24,important

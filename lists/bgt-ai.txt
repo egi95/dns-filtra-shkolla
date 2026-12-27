@@ -4,7 +4,7 @@
 ! Source: https://raw.githubusercontent.com/firewalla/fw-public-lists/main/ai-provider.txt, https://raw.githubusercontent.com/f5devcentral/sslo-script-tools/main/sslo-generative-ai-categories/ai-tools-urls, https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/AI (at least two sources: 326)
 ! Source: https://raw.githubusercontent.com/f5devcentral/sslo-script-tools/main/sslo-generative-ai-categories/ai-category-chat (182)
 ! Licenses: UT1 CC BY-SA 4.0; Nullgen CC0-1.0; additional domains from Firewalla and F5 DevCentral, see source URLs; ShadowWhisperer Unlicense
-! Domains: 677
+! Domains: 675
 ||10web.io^
 ||ab.bot^
 ||ab.chatgpt.com^
@@ -342,7 +342,6 @@
 ||jasper.ai^
 ||jedigpt.ai^
 ||jenni.ai^
-||jnn-pa.googleapis.com^
 ||jogg.ai^
 ||kafkai.com^
 ||kaiber.ai^
@@ -614,7 +613,6 @@
 ||voice.ai^
 ||voiceflow.com^
 ||voicemod.net^
-||waa-pa.clients6.google.com^
 ||wan.video^
 ||warmer.ai^
 ||webwhiz.lemonsqueezy.com^
