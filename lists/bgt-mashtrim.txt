@@ -1,8 +1,8 @@
 ! Title: Mashtrime / scam / fake shops (HaGeZi fake + Block List Project scam)
-! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9663)
+! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9659)
 ! Source: https://blocklistproject.github.io/Lists/adguard/scam-ags.txt (8527)
 ! Licenses: UT1 CC BY-SA 4.0; HaGeZi GPL-3.0; Block List Project see upstream; CasCas2 see repo
-! Domains: 18179
+! Domains: 18175
 ||0-google.com^
 ||007-dvd.com^
 ||01crypto.com^
@@ -2393,7 +2393,6 @@
 ||broilkingde.com^
 ||brokereins.com^
 ||brokergunshop.com^
-||brokers500.com^
 ||brokersinternaational.com^
 ||brokerswoodinsurance.co.uk^
 ||brontivex.com^
@@ -2581,7 +2580,6 @@
 ||bybitbaltic.info^
 ||bycicle.net^
 ||bydeia.com^
-||bylola-store.de^
 ||byredowien.com^
 ||byrix.com^
 ||bysusannekling.de^
@@ -3871,6 +3869,7 @@
 ||de-bike.com^
 ||de-brennholz.com^
 ||de-cnovapaymoney.org^
+||de-fahrradshop.com^
 ||de-flex-job.pro^
 ||de-lumelia.com^
 ||de-sachwerk.com^
@@ -5902,6 +5901,7 @@
 ||frankiesbikinishop.com^
 ||frankpompups.net^
 ||franzoesischebulldogge.at^
+||fravio.net^
 ||frcisforce.com^
 ||fredericksburgleader.com^
 ||fredperryonlineshop.de^
@@ -6304,6 +6304,7 @@
 ||gblkaufen.net^
 ||gbr-office.de^
 ||gbu.education^
+||gbuynix.com^
 ||gcash-casino-ph.com^
 ||gccbee.com^
 ||gcitrading.com^
@@ -9371,7 +9372,6 @@
 ||loanverifiers.com^
 ||loasp.com^
 ||lobrecht.net^
-||locajardin.com^
 ||local-dates.com^
 ||local-independent-girls.com^
 ||local-milfs-nextdoor.com^
@@ -10536,7 +10536,6 @@
 ||morfncu.com^
 ||morgansinvestment.com^
 ||morgenquelle.info^
-||moriaccessoires.com^
 ||morii.nl^
 ||moro-fahrraeder.de^
 ||morpilotsales.shop^
@@ -11305,7 +11304,6 @@
 ||nutzholz.com^
 ||nuubu.com^
 ||nuvessafit.com^
-||nuxxu.de^
 ||nvcxa.com^
 ||nvnukwlz.shop^
 ||nwalabamanews.com^
@@ -12538,6 +12536,7 @@
 ||primersshopcanada.com^
 ||primerstore-usa.com^
 ||primetechmarket.co^
+||primevermoegen1.com^
 ||primevolve.com^
 ||primitivet.com^
 ||primmaryarmshop.com^
@@ -13634,7 +13633,6 @@
 ||salesnaifest.net^
 ||salesnolenslandscaping.com^
 ||salesportshoe.com^
-||salestore-vip.shop^
 ||salestores.shop^
 ||salewa-cz-2026.myshoplaza.com^
 ||salewawanderschuhe.de^
@@ -13784,7 +13782,6 @@
 ||schleifenpolieren.com^
 ||schloss-pichler.at^
 ||schloss-rheingau.com^
-||schlossgartenviertel.de^
 ||schluchsee-ferienwohnung.de^
 ||schluesseldienst-hilft.at^
 ||schluesseldienst.platz-1.at^
@@ -14288,6 +14285,7 @@
 ||simplykito.com^
 ||simsino-online.de^
 ||sinaloachem.com^
+||sinarbrand.com^
 ||sinbadgift.com^
 ||sincepassion.com^
 ||sincerefame.com^
@@ -14426,7 +14424,6 @@
 ||snazzyfabric.online^
 ||sneakerfee.com^
 ||sneakermart.us^
-||sneakers-metzingen.de^
 ||sneakers4you.eu^
 ||sneakersgermanyonline.com^
 ||sneakwelt.com^
@@ -15410,7 +15407,6 @@
 ||tagdecal.com^
 ||tagesgeld-onlinecheck.de^
 ||tagesgeldvergleich24.de.com^
-||tagespflegedorfflitzer.de^
 ||tagespflegesoftware.de^
 ||tagesrhythmus.com^
 ||taggartstrustedtrailerscom.com^
@@ -16739,6 +16735,7 @@
 ||vincheckup.com^
 ||vincispinonline.com^
 ||vincustom.com^
+||vindon.de^
 ||vinero.at^
 ||vingeneral.com^
 ||vinggear.mystrikingly.com^
@@ -17335,7 +17332,6 @@
 ||wohlwaren.de^
 ||wohndekode.com^
 ||wohnelora.shop^
-||wohngartenshop.de^
 ||wohnish.de^
 ||wohnlichtshop.com^
 ||wohnliebe-berlin.de^

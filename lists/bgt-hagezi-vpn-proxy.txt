@@ -1,7 +1,7 @@
 ! Title: HaGeZi encrypted DNS, VPN, Tor and proxies
-! Source: https://raw.githubusercontent.com/firewalla/fw-public-lists/main/Hagezi-DoH-VPN-Proxy-Bypass.txt -> https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/doh-vpn-proxy-bypass.txt (15392)
+! Source: https://raw.githubusercontent.com/firewalla/fw-public-lists/main/Hagezi-DoH-VPN-Proxy-Bypass.txt -> https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/doh-vpn-proxy-bypass.txt (15387)
 ! Licenses: UT1 CC BY-SA 4.0; HaGeZi GPL-3.0; Block List Project see upstream; CasCas2 see repo
-! Domains: 15392
+! Domains: 15387
 ||000000555.xyz^
 ||0025974bf482fe84ac6a59293ae0bc0432a7b9fc.com^
 ||003153.xyz^
@@ -11016,8 +11016,6 @@
 ||planetfree-vpn.com^
 ||planetvpn-cdn.xyz^
 ||planetvpn-free.net^
-||planetvpn-rus.com^
-||planetvpn-rus.net^
 ||planetvpn.app^
 ||planetvpn.cloud^
 ||planetvpn.club^
@@ -11472,7 +11470,6 @@
 ||prvd.world^
 ||prxtg.top^
 ||ps1.modr.club^
-||psecurly-by-void.bostoncareercounselor.com^
 ||psifa.com^
 ||psiphon.ca^
 ||psiphon3.com^
@@ -12127,7 +12124,6 @@
 ||schoolwork.broomleigh.org^
 ||schooxy.com^
 ||schulhelfer-mathe-deutsch.de^
-||scien.ceislife.bostoncareercounselor.com^
 ||scienc.eislife.bostoncareercounselor.com^
 ||science.islife.bostoncareercounselor.com^
 ||science.mathforkids.buzz.cdn.cloudflare.net^
@@ -12757,6 +12753,7 @@
 ||studioexpresstt.com^
 ||study.englishpapers.online^
 ||study.wiki-edu.xyz.cdn.cloudflare.net^
+||studystuff.bostoncareercounselor.com^
 ||studysurf.com^
 ||stufy.englishpapers.online^
 ||stun.su^
@@ -13936,6 +13933,7 @@
 ||viuapi.com^
 ||vivaspeer.org^
 ||vivid-bison.com^
+||vividbloomco.com^
 ||vkrysk.space^
 ||vladpro.ru^
 ||vles.space^
@@ -14379,7 +14377,6 @@
 ||vps-1a.rokian.net^
 ||vps-1b.rokian.net^
 ||vps-1f675aa1.vps.ovh.us^
-||vps-3183c6bd.vps.ovh.ca^
 ||vps-33e5a7f3.vps.ovh.us^
 ||vps-d38e82a1.vps.ovh.us^
 ||vps-ovh.pb2004.pl^
@@ -14742,7 +14739,6 @@
 ||wwwportal.app.dontdrinkthekoolaid.duckdns.org^
 ||wwwportal.dontdrinkthekoolaid.duckdns.org^
 ||wwww-mmmm-1424.easterndns.com^
-||wwww.o.bostoncareercounselor.com^
 ||wxxs290.com^
 ||wycloudjs.com^
 ||wyrhub.xyz^
@@ -15274,7 +15270,6 @@
 ||zenithgravity.com^
 ||zenkk0cd.info^
 ||zenmate.com^
-||zenmatevpn.help^
 ||zenovus.space^
 ||zenrows.com^
 ||zenshield.com^
