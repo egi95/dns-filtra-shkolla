@@ -1,8 +1,8 @@
 ! Title: Mashtrime / scam / fake shops (HaGeZi fake + Block List Project scam)
-! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9665)
+! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9663)
 ! Source: https://blocklistproject.github.io/Lists/adguard/scam-ags.txt (8527)
 ! Licenses: UT1 CC BY-SA 4.0; HaGeZi GPL-3.0; Block List Project see upstream; CasCas2 see repo
-! Domains: 18181
+! Domains: 18179
 ||0-google.com^
 ||007-dvd.com^
 ||01crypto.com^
@@ -538,6 +538,7 @@
 ||alexisggpools.com^
 ||alfa-aesar.fr^
 ||alfacoons.com^
+||alfakherstore.de^
 ||alfcasino1.com^
 ||alfiag.cfd^
 ||alfinags.work^
@@ -2338,6 +2339,7 @@
 ||brennholzdirekt.com^
 ||brennholzedegmbh.de^
 ||brennholzescher.de^
+||brennholzfriedrich.com^
 ||brennholzgarten.de^
 ||brennholzhartig.de^
 ||brennholzhaus.com^
@@ -2398,7 +2400,6 @@
 ||brooks-partners.com^
 ||brooksidepomskies.com^
 ||brookslaufschuhesale.de^
-||brooksoutletsale.de^
 ||brooksschuhe.de^
 ||brooksschuheberlin.de^
 ||brooksshoes.net^
@@ -2477,7 +2478,6 @@
 ||bundestagssauna.de^
 ||bundleonerect.net^
 ||bunniesrabatt.de^
-||buntnaturfamilie.com^
 ||buonastelle.com^
 ||burgershirt.com^
 ||burgmoebel.de^
@@ -2775,7 +2775,6 @@
 ||carlhaven.com^
 ||carnaconlineworld.com^
 ||carni-shop.com^
-||carpartlabflow.com^
 ||carsdetective.com^
 ||carshades.at^
 ||carson.ca^
@@ -2824,6 +2823,7 @@
 ||casualtry.de^
 ||casualxmail.com^
 ||cat2fip.co^
+||catalia.de^
 ||catastic.pet^
 ||catbreedersensei.com^
 ||catchemboxe.com^
@@ -3049,6 +3049,7 @@
 ||chloes.com.de^
 ||chopeunecougar.com^
 ||choppersden.com^
+||chourok.net^
 ||christ-holzundnatur.de^
 ||christinefamiliewelpen.com^
 ||chromecoin.us^
@@ -3608,6 +3609,7 @@
 ||csaurorat.com^
 ||csbclo.de^
 ||csbsts.site^
+||cschwindt24.de^
 ||csfirearms.com^
 ||csgoproleague.com^
 ||cstrikingide.com^
@@ -5495,7 +5497,6 @@
 ||fayettevillestandard.com^
 ||fayettevilletoday.com^
 ||fbookisrael.com^
-||fc-moto-vip.com^
 ||fc-pflaumloch.de^
 ||fcfrykbu.shop^
 ||fdahealthnews.com^
@@ -5795,7 +5796,6 @@
 ||focusetenergie.com^
 ||fodemos.com^
 ||foerdertechniks.com^
-||fokusfinanz.com^
 ||foldingboxesstore.com^
 ||followintg.com^
 ||followslow.com^
@@ -5960,7 +5960,6 @@
 ||freiluftdeck.de^
 ||freitag-taschen.com^
 ||freiwing.de^
-||freizeitjackensalesshop.com^
 ||freizeitweltde.com^
 ||fremdgehen69.com^
 ||french-bulldog-for-sale.business.site^
@@ -7094,7 +7093,6 @@
 ||harderex.com^
 ||hardwagalery.com^
 ||hardwaretoolzone.de^
-||hardwarewelt.com^
 ||hardwarewerkzeugshop.com^
 ||harfordnews.com^
 ||harithasolar.com^
@@ -7122,7 +7120,6 @@
 ||hausgerat.com^
 ||haushalt-jansen.net^
 ||haushalt-plan.com^
-||haushalt-store.com^
 ||haushaltland.de^
 ||haushaltmarkt.de^
 ||haushalts-fuchs.de^
@@ -7267,6 +7264,7 @@
 ||heizoel24-preise.com^
 ||heizoel24.shop^
 ||heizoel24h.de^
+||heizoelblitz.de^
 ||heizoelbp.de^
 ||heizoeldeal.de^
 ||heizoelhanse.com^
@@ -8438,7 +8436,6 @@
 ||kaffeehaus-boheme.de^
 ||kaffeeladen-bistro-erda.de^
 ||kaffeelo.de^
-||kaffeemaschinebillig.com^
 ||kaffeerose.de^
 ||kaffeesieb.com^
 ||kaffeesnackbar.com^
@@ -8515,7 +8512,6 @@
 ||kamagralove.trade^
 ||kamagraman.cz^
 ||kamagraobchod.com^
-||kamagraobchod.cz^
 ||kamagraonline.sk^
 ||kamagrapreis.de^
 ||kamagraprodej.com^
@@ -8742,7 +8738,6 @@
 ||kittykaiser.de^
 ||kittynook.com^
 ||kiveken.com^
-||kiwidrug.com^
 ||kiwifunk.com^
 ||kizaro.de^
 ||kjbeautysalon.com^
@@ -8853,6 +8848,7 @@
 ||korkorttillsalu.com^
 ||korvenox.com^
 ||kotsas.shop^
+||koupit-pilulky.com^
 ||koupit-pilulky.cz^
 ||koupitedpilulky.com^
 ||kowela.com^
@@ -9015,6 +9011,7 @@
 ||lankis-welt.com^
 ||lanno.co^
 ||lansingsun.com^
+||lanvin.at^
 ||lanzonia.com^
 ||lapecora.nl^
 ||lapella.nl^
@@ -9483,6 +9480,7 @@
 ||lovedateme.com^
 ||lovefoison.com^
 ||lovegu.ru^
+||loveideaet.click^
 ||loveinbox.co.uk^
 ||loveinet.ru^
 ||loveinheart.co.uk^
@@ -10007,6 +10005,7 @@
 ||mega-sat.com^
 ||megaammunitionstore.com^
 ||megaboys.de^
+||megacix.com^
 ||megadatingline.de^
 ||megadealernews.com^
 ||megadealsss.shop^
@@ -10322,7 +10321,6 @@
 ||mizuno-hungary.com^
 ||mizunode.com^
 ||mizunonorway.com^
-||mk-kueche.de^
 ||mkc-invest.com^
 ||mkdfx.fr^
 ||mkecitywire.com^
@@ -11494,6 +11492,7 @@
 ||olivias-horoskope.de^
 ||olladeals.com^
 ||olruvfej.shop^
+||olukai-france.fr^
 ||olympictimes.com^
 ||olympis.de^
 ||olympoption.com^
@@ -12084,6 +12083,7 @@
 ||perfectrades.com^
 ||perfectrolex.io^
 ||perfumscen.com^
+||pergolarabatt.com^
 ||pergus-data.de^
 ||perimtharty.com^
 ||peripherie-plus.shop^
@@ -12230,6 +12230,7 @@
 ||pinebelttimes.com^
 ||pinehursttoday.com^
 ||pinellastimes.com^
+||pinggona.de^
 ||pinkkola.com^
 ||pinklaura.com^
 ||pinkyair.com^
@@ -12255,7 +12256,6 @@
 ||pl.vivami.co^
 ||placement-action.com^
 ||placementstrategique.com^
-||plainmarkco.com^
 ||plan-drague.com^
 ||plan-echangiste.com^
 ||plan-q-cougar.com^
@@ -13101,7 +13101,6 @@
 ||reineblume.de^
 ||reinforcaware.com^
 ||reinholdrasenmaher.com^
-||reinholzexpress.com^
 ||reinigungcampbad.com^
 ||reinigungszubehor.com^
 ||reiseklarheit.de^
@@ -13368,7 +13367,6 @@
 ||riosfutureshop.com^
 ||riotbay.com^
 ||riotintoportside.com^
-||rip-curl.co.at^
 ||ripob.com^
 ||ripperfling.com^
 ||rishopbd.com^
@@ -13830,6 +13828,7 @@
 ||schutzhand.com^
 ||schwabenholz-brenholzhandeldienstleistungen.de^
 ||schwanhaus.de^
+||schwarzmarktwaffenhandler.de^
 ||schwedler-apotheken.de^
 ||schweibenprofi.com^
 ||schwesterherz-maedchenflohmarkt.de^
@@ -14439,6 +14438,7 @@
 ||snugelora.com^
 ||snugglymorkies.com^
 ||so-hub.com^
+||socallanddeals.com^
 ||soccerssp.com^
 ||socialberita.com^
 ||socialfans.net^
@@ -14853,6 +14853,7 @@
 ||starinmyeye.com^
 ||stark-ebike.de^
 ||starkeu.de^
+||starkwerkzeug.de^
 ||starlightkittens.com^
 ||starprout.com^
 ||starsbesting.com^
@@ -15020,7 +15021,6 @@
 ||store.promomesh.com^
 ||store.rensby.com^
 ||store.ringtoperfection.com^
-||store.roafy.com^
 ||store.royaldecorcollection.com^
 ||store.saveeeee.myshopify.com^
 ||store.sneakermart.us^
@@ -15746,6 +15746,7 @@
 ||therecordinc.com^
 ||theredfirst.com^
 ||theregionnews.com^
+||theresa-klein.de^
 ||therescuepaws.com^
 ||thermalprintersupport.com^
 ||thermentausch-gwhs.at^
@@ -15773,7 +15774,6 @@
 ||thetortoisenturtlesource.com^
 ||thetoyslane.com^
 ||thetrustpills.com^
-||theuniquebargains.com^
 ||theurbansportsculture.com^
 ||theurbenieus.com^
 ||thevapedispensary.com^
@@ -15965,7 +15965,6 @@
 ||topfastorder.com^
 ||topgartenservice.de^
 ||topgastronomie.com^
-||topglas.shop^
 ||topgradessdchemical.com^
 ||topgunsonlines.com^
 ||tophealthpharmacy.com^
@@ -16008,7 +16007,6 @@
 ||torondo.de^
 ||torontobusinessdaily.com^
 ||torontonewsnet.com^
-||torqueebikes.shop^
 ||torrefaction-dusud.com^
 ||torrenssolarx.com^
 ||tortoiseforsaleonline.com^
@@ -16022,7 +16020,6 @@
 ||toturnspin.com^
 ||tourismshop.de^
 ||tourwaysl.com^
-||toutetplus.com^
 ||toyfunrealm.com^
 ||toyshobbiesworld.com^
 ||toywhirl.site^
@@ -16230,7 +16227,6 @@
 ||trustcial.com^
 ||trustedcompanyonly.com^
 ||trustedcroatian.com^
-||trustedmedstore24.com^
 ||trustedoption.net^
 ||trustedrxsolutions.com^
 ||trusteryai.com^
@@ -16523,7 +16519,6 @@
 ||uswestnews.com^
 ||utahvalleytimes.com^
 ||utmosted.com^
-||uttpforum.st^
 ||utubechannelsforsale.com^
 ||uuc.joyofprogress.com^
 ||uvives.de^
@@ -16587,6 +16582,7 @@
 ||vchhkcmm.shop^
 ||vcnzrjum.shop^
 ||vdel-electromenager.com^
+||vdiliz.de^
 ||vdk-printsupport.com^
 ||vectorpk.com^
 ||vediy.fun^
@@ -16627,7 +16623,6 @@
 ||vendit24.de^
 ||venditt24.de^
 ||vendome-logistique.com^
-||vendorhub.store^
 ||venorital.com^
 ||ventalaurashop.com^
 ||ventearmes.com^
@@ -16677,7 +16672,6 @@
 ||verycherish.com^
 ||veryhappiness.com^
 ||veryromantica.com^
-||vessijapan.net^
 ||vessinederland.com^
 ||vessisdeutschland.com^
 ||vessishoesireland.com^
@@ -16701,6 +16695,7 @@
 ||viberman.com^
 ||vibevapeshop.com^
 ||vibramshoes-my.com^
+||viceregale.com^
 ||vicntgriove.com^
 ||victoriamilan.com^
 ||victoriousgamingentertainment.net^
@@ -16708,6 +16703,7 @@
 ||victorvalleytimes.com^
 ||victoryyachts.com^
 ||vidaq.de^
+||vidcq.de^
 ||videfailerro.com^
 ||videforex.com^
 ||video-markt.com^
@@ -16964,6 +16960,7 @@
 ||wasserflorashop.com^
 ||wasserruderangebote.com^
 ||wasserspender-deutschland.de^
+||wassersportwert.com^
 ||wasserwelpen.de^
 ||wassono.myshopify.com^
 ||wastachnews.com^
@@ -17044,7 +17041,6 @@
 ||webtrader.finaurex.org^
 ||webtrader.nuxeros.app^
 ||webtrader.quantiumax.net^
-||webtrader.twelvewhales.com^
 ||wecarryadhds.com^
 ||weconti.com^
 ||weddingsales.cn^
@@ -17348,6 +17344,7 @@
 ||wolant.com^
 ||wolf-juergen.de^
 ||wolffashion.de^
+||wolffcommerce.de^
 ||wolfgangcontainers.de^
 ||wolfganggmbh.de^
 ||wolkenfreund.de^
@@ -17420,6 +17417,7 @@
 ||wv-langen.de^
 ||wvheartlandnews.com^
 ||ww-woffice.com^
+||wwmode.de^
 ||www-mywifiext-net.net^
 ||www.1stireland.com^
 ||www.1sttheglobal.com^
