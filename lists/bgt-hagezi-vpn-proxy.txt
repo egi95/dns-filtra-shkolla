@@ -1,7 +1,7 @@
 ! Title: HaGeZi encrypted DNS, VPN, Tor and proxies
-! Source: https://raw.githubusercontent.com/firewalla/fw-public-lists/main/Hagezi-DoH-VPN-Proxy-Bypass.txt -> https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/doh-vpn-proxy-bypass.txt (15387)
+! Source: https://raw.githubusercontent.com/firewalla/fw-public-lists/main/Hagezi-DoH-VPN-Proxy-Bypass.txt -> https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/doh-vpn-proxy-bypass.txt (15380)
 ! Licenses: UT1 CC BY-SA 4.0; HaGeZi GPL-3.0; Block List Project see upstream; CasCas2 see repo
-! Domains: 15387
+! Domains: 15380
 ||000000555.xyz^
 ||0025974bf482fe84ac6a59293ae0bc0432a7b9fc.com^
 ||003153.xyz^
@@ -151,7 +151,6 @@
 ||1238643100.rsc.cdn77.org^
 ||123adsas.store^
 ||123anonymous.com^
-||123app.info^
 ||123book.info^
 ||123book.org^
 ||123goproxy.com^
@@ -528,7 +527,6 @@
 ||260cf113f4b2df5946b13fe5d74a4ae3.top^
 ||268222219.xyz^
 ||27ssr.com^
-||2805hammandrive.shop^
 ||281.info^
 ||283e2b0c6e2ee43a1c6db7121b08468fd9af6432.com^
 ||2a87.com^
@@ -1832,6 +1830,7 @@
 ||apinodes.net^
 ||apiserv.org^
 ||apivpn.io^
+||apk-kuailian.com^
 ||aplusvpn.com^
 ||apne1.dns.terumi.club^
 ||apolloskeep.com^
@@ -2876,7 +2875,6 @@
 ||capybaravpn.app^
 ||car.registration.abrdns.com^
 ||carebuzz.io^
-||careersandjobs.org^
 ||careproxy.com^
 ||carnegle.com^
 ||carolinareaper.heeremans.net^
@@ -3286,6 +3284,7 @@
 ||corsproxy.io^
 ||cosmo.info.north-kazakhstan.su.cdn.cloudflare.net^
 ||cosmohacker.space^
+||counttimes.online^
 ||couplesow.com^
 ||coverproxy.com^
 ||covertproxy.com^
@@ -4011,7 +4010,6 @@
 ||dedvpn.blog^
 ||dedvpn.net^
 ||dedvpn.xyz^
-||deep-henchman-excuse.cfd^
 ||deeper.network^
 ||deepstateplatypus.com^
 ||deepwebvpn.net^
@@ -5560,7 +5558,6 @@
 ||doh.xfinity.com^
 ||doh.xorlet.ru^
 ||doh.xyz^
-||doh.yspv.ru^
 ||doh.ywhost.com^
 ||doh.zhongbr.uk^
 ||doh.zknt.org^
@@ -6795,6 +6792,7 @@
 ||fotiaoqiang.vip^
 ||fotiaoqiang.xyz^
 ||fouwer.ru^
+||foxyvpnshop.com^
 ||fpn.firefox.com^
 ||fproxy.net^
 ||fqmfwhpx.com^
@@ -7489,7 +7487,6 @@
 ||happproxya.com^
 ||happy-bean-roastery.com^
 ||happy-vpn.com^
-||happydata.info^
 ||happykuailian.com^
 ||happykuailian.net^
 ||harbor-lane-bistro.com^
@@ -8049,6 +8046,8 @@
 ||httpdns.music.163.com^
 ||httpdns.n.netease.com^
 ||httpdns.n.shifen.com^
+||httpdns.nie.easebar.com^
+||httpdns.nie.netease.com^
 ||httpdns.ocloud.heytapmobi.com^
 ||httpdns.ocloud.oppomobile.com^
 ||httpdns.platform.dbankcloud.cn^
@@ -9342,6 +9341,7 @@
 ||linbei.net^
 ||lindsay.run^
 ||lindung.pp.ua^
+||linewize.broomleigh.org^
 ||linewizenet.easterndns.com^
 ||linewizesucks.myclarevision.com^
 ||linghun999.com^
@@ -9519,7 +9519,6 @@
 ||m2bw3p7s.com^
 ||m7x2hdre.com^
 ||m9ynqi6d.com^
-||ma.thislife.bostoncareercounselor.com^
 ||mabuktogel.builders^
 ||mabuktogel.business^
 ||mabuktogel.cards^
@@ -9621,7 +9620,6 @@
 ||mathhomeworkplus.chickenkiller.com^
 ||mathisawesome.lol^
 ||mathisl.ife.bostoncareercounselor.com^
-||mathisli.fe.bostoncareercounselor.com^
 ||mathislif.e.bostoncareercounselor.com^
 ||mathislife.bostoncareercounselor.com^
 ||mathisveryfun.theworkpc.com^
@@ -11079,6 +11077,7 @@
 ||point.scheduleholiday.christmas^
 ||pointed.cc^
 ||pointtoserver.com^
+||pojkldfsdn.sdjkfnm.saahee.cn^
 ||pokc.top^
 ||polargrizzly.com^
 ||policlone.pro^
@@ -11445,6 +11444,7 @@
 ||proxystride.com^
 ||proxysupply.com^
 ||proxysurfing.org^
+||proxytea.com^
 ||proxytime.net^
 ||proxytitan.com^
 ||proxytrue.xyz^
@@ -12047,7 +12047,6 @@
 ||safesurfer.io^
 ||safetysurf.net^
 ||safeunblock.com^
-||safevpn.help^
 ||safevpnphone.xyz^
 ||safeweb.name^
 ||safing.io^
@@ -12124,8 +12123,6 @@
 ||schoolwork.broomleigh.org^
 ||schooxy.com^
 ||schulhelfer-mathe-deutsch.de^
-||scienc.eislife.bostoncareercounselor.com^
-||science.islife.bostoncareercounselor.com^
 ||science.mathforkids.buzz.cdn.cloudflare.net^
 ||science.sillygoose12.org^
 ||science.vincenzodimaro.it^
@@ -13033,7 +13030,6 @@
 ||thankvpn.com^
 ||thanos.pleumkungz.com^
 ||thanostheoldgrapeguy.lbry.ru^
-||thatswhattheywantyoutothink.bostoncareercounselor.com^
 ||the-cloak.com^
 ||the-social-proxy.com^
 ||the.simplecharity.com^
@@ -13199,7 +13195,6 @@
 ||tomasvpn.pro^
 ||tommattinglyda.site^
 ||tonvpn.com^
-||toocoolforschool.donhoo.com^
 ||toolara.net^
 ||toolcio.com^
 ||tools.development.sanluix.org^
@@ -13695,7 +13690,6 @@
 ||usxui.13142233.xyz^
 ||utopianpal.com^
 ||utopiaunblocker.crabdance.com^
-||utube.cc^
 ||utyrqg.com^
 ||uubb.website^
 ||uuuu.loan^
@@ -14276,7 +14270,6 @@
 ||vpnool.com^
 ||vpnooo.com^
 ||vpnoverview.com^
-||vpnpc.help^
 ||vpnpie.org^
 ||vpnplanet-free.ru^
 ||vpnplus.help^
@@ -14611,6 +14604,7 @@
 ||william.tienda.cdn.cloudflare.net^
 ||willow.sorrelbay.xyz^
 ||wilway.christmas^
+||wilway.today^
 ||wilway.today.cdn.cloudflare.net^
 ||wimorala.ru^
 ||windler.co.uk^
@@ -15327,7 +15321,6 @@
 ||ziyun.cyou^
 ||zjavr.cn^
 ||zjog12.site^
-||zkcfi3szz.online^
 ||zkit.above.gay^
 ||zlhp6jksk5.execute-api.eu-west-3.amazonaws.com^
 ||zlpa.loan^
