@@ -1,10 +1,10 @@
 ! Title: Torrent / pirateri (UT1 warez + HaGeZi anti-piracy + Block List Project piracy, torrent)
 ! Source: UT1 warez (1524)
-! Source: https://raw.githubusercontent.com/firewalla/fw-public-lists/main/Hagezi-Anti-Piracy.txt -> https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/anti.piracy.txt (65209)
+! Source: https://raw.githubusercontent.com/firewalla/fw-public-lists/main/Hagezi-Anti-Piracy.txt -> https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/anti.piracy.txt (65215)
 ! Source: https://blocklistproject.github.io/Lists/adguard/piracy-ags.txt (2154)
 ! Source: https://blocklistproject.github.io/Lists/adguard/torrent-ags.txt (2620)
 ! Licenses: UT1 CC BY-SA 4.0; HaGeZi GPL-3.0; Block List Project see upstream; CasCas2 see repo
-! Domains: 69119
+! Domains: 69125
 ||0-123movies.com^
 ||0-123movies.site^
 ||0.arenabg.com^
@@ -1489,6 +1489,7 @@
 ||123moviesusa.com^
 ||123moviesusa.online^
 ||123moviesvc.com^
+||123moviesvideo.one^
 ||123moviesvip.net^
 ||123moviesw.com^
 ||123moviesw.net^
@@ -1860,6 +1861,7 @@
 ||1tamilblasters.gripe^
 ||1tamilmv.army^
 ||1tamilmv.durban^
+||1tamilmv.pet^
 ||1techno.org^
 ||1trance.org^
 ||1tube.org^
@@ -2324,6 +2326,7 @@
 ||5movierulz.plumbing^
 ||5movierulz.plus^
 ||5movierulz.quest^
+||5movierulz.rentals^
 ||5movierulz.repair^
 ||5movierulz.rsvp^
 ||5movierulz.run^
@@ -3066,6 +3069,7 @@
 ||akoam.net^
 ||akt-pritvorstvo-lordfilm.cfd^
 ||aktifiptv.com^
+||aktivator-windows.net^
 ||akuliy-tornado-lordfilm.ru^
 ||akuly-lordfilm.cyou^
 ||akusher-lordfilm.buzz^
@@ -4106,6 +4110,7 @@
 ||animeout.xyz^
 ||animeow.me^
 ||animeowl.me^
+||animepahe.club^
 ||animepahe.com^
 ||animepahe.org^
 ||animepahe.pw^
@@ -9381,6 +9386,7 @@
 ||cuevana3s.live^
 ||cuevana3t.pro^
 ||cuevana3tv.org^
+||cuevana3v.lat^
 ||cuevana3v.pro^
 ||cuevana3vip.com^
 ||cuevana3w.pro^
@@ -10605,6 +10611,7 @@
 ||dizipal1837.com^
 ||dizipal1838.com^
 ||dizipal1839.com^
+||dizipal1840.com^
 ||dizipal1936.com^
 ||dizipal195.icu^
 ||dizipal1p.vip^
@@ -11778,6 +11785,7 @@
 ||doramadramma-lordfilm.ru^
 ||doramadrramma-lordfilm.ru^
 ||doramaland.tv^
+||doramasflix.tv^
 ||doramu-lordfilme.ru^
 ||doramy-lordfilm-online.ru^
 ||doramy-lordfilm.cfd^
@@ -14973,6 +14981,7 @@
 ||fmovies4k.org^
 ||fmovies4k.pro^
 ||fmovies4k.xyz^
+||fmovies4u.biz^
 ||fmovies4u.ink^
 ||fmovies4u.live^
 ||fmovies4u.online^
@@ -15653,7 +15662,6 @@
 ||freemovies123.live^
 ||freemovies123.mobi^
 ||freemovies123.online^
-||freemovies123.org^
 ||freemovies123.site^
 ||freemovies360.com^
 ||freemovies4k.net^
@@ -36559,7 +36567,6 @@
 ||lordfilmtrt.life^
 ||lordfilmtru.lat^
 ||lordfilmtruj.lat^
-||lordfilmtruly.lol^
 ||lordfilmtrx.lol^
 ||lordfilmtryr.icu^
 ||lordfilmtsbx.lat^
@@ -36631,7 +36638,6 @@
 ||lordfilmtvg.lol^
 ||lordfilmtvisit19.lat^
 ||lordfilmtvj.biz^
-||lordfilmtvjc.lol^
 ||lordfilmtvk.lat^
 ||lordfilmtvk.shop^
 ||lordfilmtvm.lol^
@@ -42508,6 +42514,7 @@
 ||movie2k.fun^
 ||movie2k.lat^
 ||movie2k.lol^
+||movie2k.mom^
 ||movie2k.network^
 ||movie2k.pro^
 ||movie2k.pw^
@@ -43453,7 +43460,6 @@
 ||mstiteli-doktor-dum-serial-lordfilm.ru^
 ||mstiteli-doom-lordfilm.sbs^
 ||mstiteli-films-lordfilm.ru^
-||mstiteli-lordfilm-2026.online^
 ||mstiteli-lordfilm.cfd^
 ||mstiteli-lordfilm.club^
 ||mstiteli-lordfilm.lat^
@@ -44249,6 +44255,7 @@
 ||mycimatv.online^
 ||mycimavip.com^
 ||mycimaz.social^
+||mycricketlive.live^
 ||mycujoo.tv^
 ||mycybernest.com^
 ||mydownloads444.gq^
@@ -56261,6 +56268,7 @@
 ||streamingcommunityz.team^
 ||streamingcommunityz.tech^
 ||streamingcommunityz.tel^
+||streamingcommunityz.tips^
 ||streamingcommunityz.today^
 ||streamingcommunityz.tools^
 ||streamingcommunityz.top^
@@ -58423,7 +58431,6 @@
 ||thepiratebay.website^
 ||thepiratebay.wiki^
 ||thepiratebay.xyz^
-||thepiratebay.zone^
 ||thepiratebay0.org^
 ||thepiratebay1.com^
 ||thepiratebay1.info^
@@ -62100,7 +62107,6 @@
 ||uhdmovies.buzz^
 ||uhdmovies.cat^
 ||uhdmovies.cc^
-||uhdmovies.ceo^
 ||uhdmovies.cs.in^
 ||uhdmovies.digital^
 ||uhdmovies.earth^
@@ -63238,6 +63244,7 @@
 ||vegamovies.tr^
 ||vegamovies.tv^
 ||vegamovies.tw^
+||vegamovies.vacations^
 ||vegamovies.ventures^
 ||vegamovies.vet^
 ||vegamovies.video^
@@ -63606,7 +63613,6 @@
 ||velikuy-uravnitell-lordfilm.ru^
 ||velitchaischii-lordfilm.cfd^
 ||vellikaya-lordfilm.ru^
-||velocinator.tv^
 ||velocity.net.bd^
 ||velukuy-uravnitel-lordfilms.ru^
 ||velukuy-uravnitell-lordfilm.ru^
@@ -67040,7 +67046,6 @@
 ||wycked-lordfilm.top^
 ||wydayushchiesya-zweri-lordfilme.ru^
 ||wyshka-lordfilme.ru^
-||wyzhit-dubaye-lordfilme.ru^
 ||wyzhit-posle-lordfilme.ru^
 ||wyzhit-samarkande-lordfilme.ru^
 ||wyzhit-tsenoy-lordfilme.ru^
@@ -67515,6 +67520,7 @@
 ||yashuo.top^
 ||yasir252.com^
 ||yassflix.live^
+||yassflix.net^
 ||yastreb-lonni-lordfilme.ru^
 ||yazyk-lyubvi-lordfilm.ru^
 ||yazyk-lyubvi-serial-lordfilm.ru^

@@ -1,8 +1,8 @@
 ! Title: Mashtrime / scam / fake shops (HaGeZi fake + Block List Project scam)
-! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9675)
+! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9676)
 ! Source: https://blocklistproject.github.io/Lists/adguard/scam-ags.txt (8527)
 ! Licenses: UT1 CC BY-SA 4.0; HaGeZi GPL-3.0; Block List Project see upstream; CasCas2 see repo
-! Domains: 18191
+! Domains: 18192
 ||0-google.com^
 ||007-dvd.com^
 ||01crypto.com^
@@ -2641,7 +2641,6 @@
 ||campenwelt.com^
 ||camping-bewegung.com^
 ||campingdebarf.com^
-||campingkuche.de^
 ||campinglagea.com^
 ||campinglagern.com^
 ||campingpas.de^
@@ -9601,7 +9600,6 @@
 ||luxevibehub.com^
 ||luxosmart.de^
 ||luxsgear.com^
-||luxtious.com^
 ||luxurioserstil.com^
 ||luxury-shop.at^
 ||luxurydupes.co.uk^
@@ -9785,7 +9783,6 @@
 ||mariemero-salestore.shop^
 ||mariemurphyteacup.store^
 ||marien-apotheke-elstra.de^
-||marievonmallwitzverlag.de^
 ||marijuana-us.com^
 ||marinbikesshop.com^
 ||marinepartdepots.com^
@@ -10611,6 +10608,7 @@
 ||msw-handel.de^
 ||mt4invest.com^
 ||mtbandroad.com^
+||mtbcapitals.com^
 ||mtkusballdriver.com^
 ||mtkusbdriver.com^
 ||mtmfreight.com^
@@ -13098,6 +13096,7 @@
 ||regulatev.com^
 ||regulationi.com^
 ||rehaubrandstore.com^
+||reichwahl.de^
 ||reiclub.com^
 ||reife-treffen.ch^
 ||reifen-dreyer.com^
@@ -15209,6 +15208,7 @@
 ||sunny-kids.de^
 ||sunnyluckday.com^
 ||sunpaym1.world^
+||sunplux.com^
 ||sunpowerprofi.de^
 ||sunrisefundlimited.com^
 ||sunshinedecorllc.com^
@@ -17083,6 +17083,7 @@
 ||weinekaufen.com^
 ||weinemotionen.de^
 ||weinesprituosen.com^
+||weinfreunoutlet.com^
 ||weinfrisch.com^
 ||weingartenamrotweinwanderweg.de^
 ||weinlandhub.com^
