@@ -1,7 +1,7 @@
 ! Title: HaGeZi encrypted DNS, VPN, Tor and proxies
-! Source: https://raw.githubusercontent.com/firewalla/fw-public-lists/main/Hagezi-DoH-VPN-Proxy-Bypass.txt -> https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/doh-vpn-proxy-bypass.txt (15375)
+! Source: https://raw.githubusercontent.com/firewalla/fw-public-lists/main/Hagezi-DoH-VPN-Proxy-Bypass.txt -> https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/doh-vpn-proxy-bypass.txt (15377)
 ! Licenses: UT1 CC BY-SA 4.0; HaGeZi GPL-3.0; Block List Project see upstream; CasCas2 see repo
-! Domains: 15375
+! Domains: 15377
 ||000000555.xyz^
 ||0025974bf482fe84ac6a59293ae0bc0432a7b9fc.com^
 ||003153.xyz^
@@ -6832,7 +6832,6 @@
 ||freeconnect.link^
 ||freeconnect.lol^
 ||freediddy.buzz.cdn.cloudflare.net^
-||freedih.bostoncareercounselor.com^
 ||freednet.org^
 ||freedns.controld.com^
 ||freedom.mydns.network^
@@ -9224,6 +9223,7 @@
 ||learn.vcsa.superportret.ru^
 ||learnaboutbillclinton.barellagirl.com^
 ||learnaboutbillclinton.scrapitsoftware.com^
+||learnatschool.study^
 ||learnbiologyquiz.win^
 ||learnbla.org^
 ||learnbridge.institute^
@@ -9423,7 +9423,6 @@
 ||login-lawviewfile-krudyslaws.net^
 ||login-shareafile-ofelegant-additions.net^
 ||login.911s5.net^
-||login.bostoncareercounselor.com^
 ||login.cmnjl.com^
 ||login.quiz-me.org^
 ||login.vincenzodimaro.it^
@@ -10880,6 +10879,7 @@
 ||peer2profit.global^
 ||peer2profit.in^
 ||peets.pro^
+||peiqiangw.com^
 ||peiqianjc.com^
 ||pendrawer.com^
 ||penetrator.shurakenas.ru^
@@ -11406,6 +11406,7 @@
 ||proxyrepublic.com^
 ||proxyrise.com^
 ||proxyrola.learntechnologyapp.com^
+||proxyrooms.com^
 ||proxyroxy.net^
 ||proxys.io^
 ||proxysan.info^
@@ -14191,6 +14192,7 @@
 ||vpnid.lol^
 ||vpnifyapp.com^
 ||vpnifyultra.xyz^
+||vpnimus.com^
 ||vpnincloud.com^
 ||vpnindex.net^
 ||vpnindia.help^

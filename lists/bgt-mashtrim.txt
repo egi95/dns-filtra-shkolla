@@ -1,8 +1,8 @@
 ! Title: Mashtrime / scam / fake shops (HaGeZi fake + Block List Project scam)
-! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9672)
+! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9691)
 ! Source: https://blocklistproject.github.io/Lists/adguard/scam-ags.txt (8527)
 ! Licenses: UT1 CC BY-SA 4.0; HaGeZi GPL-3.0; Block List Project see upstream; CasCas2 see repo
-! Domains: 18188
+! Domains: 18207
 ||0-google.com^
 ||007-dvd.com^
 ||01crypto.com^
@@ -428,6 +428,7 @@
 ||agbois.com^
 ||agegapdating.us^
 ||agencypartnershop.com^
+||agenturdienste-de.com^
 ||agf-placement.com^
 ||agfmarkets.com^
 ||agiletechbusiness.com^
@@ -450,7 +451,6 @@
 ||ahestates.com^
 ||ahlwo.com^
 ||ahp-management.com^
-||ai-energy.net^
 ||aiaaustb.com^
 ||aiakku.de^
 ||aichaintrader.com^
@@ -2045,7 +2045,6 @@
 ||bitclub.network^
 ||bitcoin-pharmacy.com^
 ||bitcoin-xact.fr^
-||bitcoinera.app^
 ||bitcoinera.com^
 ||bitcoingoldexpert.com^
 ||bitcoinminingplan.com^
@@ -2143,6 +2142,7 @@
 ||bluestonesolar.de^
 ||bluetackconsulting.com^
 ||blum2000.com^
+||blumchemie.com^
 ||blumen-fusshoeller.de^
 ||blumenbanmai.de^
 ||blumenelbracht.de^
@@ -2185,12 +2185,13 @@
 ||bois-energie-plus.com^
 ||boischauffage.shop^
 ||boiscolomb.fr^
+||boisdirect24.fr^
 ||boisecitywire.com^
+||boisenergiecentre.com^
 ||bokermessershop.com^
 ||boldacquire.com^
 ||boldsports.de^
 ||boltenelion.com^
-||bomiafx.com^
 ||bonashelonza.com^
 ||bondage-introductions.com^
 ||bonficegermany.myshopify.com^
@@ -3549,7 +3550,6 @@
 ||criteriont.com^
 ||crivasa.com^
 ||crochetroses.com^
-||crocsoutlet.co.at^
 ||crokdalien.com^
 ||cromelollakennel.co.za^
 ||cronetrium-system-fr.com^
@@ -4829,6 +4829,7 @@
 ||elektro-titan.de^
 ||elektro-willi.de^
 ||elektro.aktiv24.at^
+||elektrocenters.de^
 ||elektrodomus.de^
 ||elektroexpress24.com^
 ||elektrofahrrad24deshop.com^
@@ -4919,6 +4920,7 @@
 ||eminage.com^
 ||emiratistorebd.com^
 ||emissarylogistics.com^
+||emma-keller.de^
 ||emmakeller.de^
 ||emmalove.de^
 ||emmamartrituals.shop^
@@ -4992,6 +4994,7 @@
 ||eniam.com^
 ||enindefinite.com^
 ||enlightenp.com^
+||ennsbrunn.at^
 ||enocher.com^
 ||enostavna-zmenek.com^
 ||enoughstuff.at^
@@ -5900,7 +5903,6 @@
 ||francemusicstore.com^
 ||francesca-offers.com^
 ||franchisingcity.com^
-||franke-kaufhaus.de^
 ||frankefahrrad.de^
 ||frankencamping.de^
 ||frankfurteintrachtshop.com^
@@ -7527,6 +7529,7 @@
 ||holzglut24.de^
 ||holzgutexpress.de^
 ||holzhack-schnitzel.de^
+||holzhandelpolen.de^
 ||holzhausenug.de^
 ||holzheiz.com^
 ||holzjosh.de^
@@ -7625,6 +7628,7 @@
 ||horsemedicare.com^
 ||horsesaddlesforsale.com^
 ||horst-becker.shop^
+||hortapalo.com^
 ||hospitableending.com^
 ||hospitalitl.com^
 ||hostagetapedeutschland.de^
@@ -8192,6 +8196,7 @@
 ||ivcytsii.shop^
 ||ivdmlqrb.shop^
 ||iveldrano.com^
+||ivermectin-apotheke.com^
 ||ivermectinkoupit.com^
 ||ivigadget.com^
 ||ivymonta.com^
@@ -8826,6 +8831,7 @@
 ||komogear.mystrikingly.com^
 ||kompetenzworkshops.de^
 ||komponentende.com^
+||koncepta-shop.live^
 ||konditorei-mohrholz.de^
 ||konfettiwolkes.shop^
 ||konigmode.de^
@@ -9357,6 +9363,7 @@
 ||livingstontoday.com^
 ||livingwallstapeten.com^
 ||livohaus.com^
+||livorelle.shop^
 ||livoro-deutschland.com^
 ||livpm.com^
 ||livsy.de^
@@ -9541,6 +9548,7 @@
 ||lubbocktimes.com^
 ||lucamarkt.com^
 ||lucatee.com^
+||lucki-elektro.com^
 ||luckmise.com^
 ||luckwishzone.com^
 ||lucky-pharaoh-spiel.de^
@@ -9737,6 +9745,7 @@
 ||managementinvest.com^
 ||manateereview.com^
 ||manda-marketing.de^
+||manda24.com^
 ||mandashop.de^
 ||mandon.top^
 ||mandspyschedelics.com^
@@ -9770,6 +9779,7 @@
 ||marcoungle.com^
 ||mardano.com^
 ||mardigrasapparel.us^
+||marduenal.net^
 ||marginalk.com^
 ||marginaly.com^
 ||marginelite.com^
@@ -9815,6 +9825,7 @@
 ||markt.agency^
 ||markt.life^
 ||marktexpress.com^
+||marktfundus.com^
 ||marktkarree-langenfeld.de^
 ||marktpay.com^
 ||marktplatzzoner.de^
@@ -9971,6 +9982,7 @@
 ||medievaldiffusion.com^
 ||medikamente-rezeptfrei.com^
 ||medikamenteonlinebestellen.com^
+||medimax-kiel.de^
 ||medimaxstore.de^
 ||medinatoday.com^
 ||mediplus-berlin.de^
@@ -10399,6 +10411,7 @@
 ||modellbauguenstig.com^
 ||modellbauwerke.de^
 ||modelleisenbahnrabatt.com^
+||modelllok.com^
 ||modellsupplystore.com^
 ||modellzubehor.com^
 ||modemist.de^
@@ -11615,6 +11628,7 @@
 ||onlinesupport24.top^
 ||onlineteddy.com^
 ||onlinetoolsale.com^
+||onlinetopgarden.com^
 ||onlinetrippyshop.com^
 ||onlineviaqer.com^
 ||onlinevrach-24.online^
@@ -12963,6 +12977,7 @@
 ||rasenmotor.com^
 ||rasenpro.com^
 ||rasenrobo.com^
+||rasenrobot.com^
 ||rasenshop24.com^
 ||rasenstolz.com^
 ||rastrillo.de^
@@ -13103,6 +13118,7 @@
 ||reindesigner-handel.de^
 ||reineblume.de^
 ||reinforcaware.com^
+||reinhard-hofegger.at^
 ||reinholdrasenmaher.com^
 ||reinigungcampbad.com^
 ||reinigungszubehor.com^
@@ -13378,7 +13394,6 @@
 ||ritteroutlet.de^
 ||ritualsecretododesligue.shop^
 ||ritualshopper.com^
-||ritualsnectar.shop^
 ||ritualsofself.shop^
 ||rivano.de^
 ||river-silver.com^
@@ -14258,6 +14273,7 @@
 ||sikaripod.com^
 ||siko-handel.de^
 ||sikocontainerhandelgmbh.de^
+||silbarkrift.com^
 ||silberschmuckpro.com^
 ||silenceed.com^
 ||silimex24.de^
@@ -14835,6 +14851,7 @@
 ||stambolian.com^
 ||stammeskleidung.de^
 ||stammholz.com^
+||stammholzhandel.pl^
 ||stampset.com^
 ||standardschuhe.com^
 ||standarid.com^
@@ -15487,6 +15504,7 @@
 ||taurusjudgefirearmsforsale.com^
 ||tavaresautopecas.com^
 ||tavorello.net^
+||tavreskol.cloud^
 ||tax.crypto.com^
 ||taxmimic.com^
 ||taxoflex.de^
@@ -16627,6 +16645,7 @@
 ||veloxstoreofficial.com^
 ||velqirastore.com^
 ||veltriscapital.com^
+||veltronprime24.com^
 ||veluflex.com^
 ||vendit24.de^
 ||venditt24.de^
@@ -18098,7 +18117,6 @@
 ||zenatch.com^
 ||zenglowz.com^
 ||zenhotels.com^
-||zeniya.pro^
 ||zenniagoods.com^
 ||zenoclimat.de^
 ||zenovaa.store^
@@ -18177,6 +18195,7 @@
 ||zukunftshelden.shop^
 ||zukunftswerkstatt360.de^
 ||zularo.de^
+||zuljacek.pl^
 ||zulveninvestatm.com^
 ||zumaro.de^
 ||zumil.de^
