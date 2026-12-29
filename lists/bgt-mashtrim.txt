@@ -1,8 +1,8 @@
 ! Title: Mashtrime / scam / fake shops (HaGeZi fake + Block List Project scam)
-! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9676)
+! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9672)
 ! Source: https://blocklistproject.github.io/Lists/adguard/scam-ags.txt (8527)
 ! Licenses: UT1 CC BY-SA 4.0; HaGeZi GPL-3.0; Block List Project see upstream; CasCas2 see repo
-! Domains: 18192
+! Domains: 18188
 ||0-google.com^
 ||007-dvd.com^
 ||01crypto.com^
@@ -1039,7 +1039,6 @@
 ||aquarisonlineshop.de^
 ||aquaristikteichstore.com^
 ||aquariumzubehor24.com^
-||aquascapers-galerie.com^
 ||aquaschuheshop.com^
 ||aqyvajag.shop^
 ||arabicgirl-nextdoor.co.uk^
@@ -1249,7 +1248,6 @@
 ||aupills.net^
 ||aura-epargne.com^
 ||auraboutique-shop.com^
-||auradeals.shop^
 ||aurenbridge.com^
 ||aurendal.com^
 ||aureoncorevix-fr.com^
@@ -1528,7 +1526,6 @@
 ||barrysautobodyshop.com^
 ||barzubehoerhaus.com^
 ||basas-online.de^
-||baseballcapshop.de^
 ||baseballoutlet.pl^
 ||basicffun.com^
 ||basicion.com^
@@ -1597,7 +1594,6 @@
 ||bdsmsexdates.com^
 ||bdsmtreffen.at^
 ||bdsmzentrale.com^
-||bdxkepem.shop^
 ||be-aetlcnshop.com^
 ||be-sexy.com^
 ||beaccustomed.com^
@@ -2161,6 +2157,7 @@
 ||bluttestzuhause.com^
 ||bmgebaeudereinigung.de^
 ||bmjmarineroute.com^
+||bmkprofisolar-de.com^
 ||bmn-online.de^
 ||bmwadvent.com^
 ||bmwmt2026online.com^
@@ -3424,7 +3421,6 @@
 ||coopavelltd.com^
 ||cooperatem.com^
 ||cooperativte.com^
-||cooponline.de^
 ||coordinateh.com^
 ||copaibacare.com^
 ||copenhagen-schuhe.com^
@@ -3762,7 +3758,6 @@
 ||dancewithdream.com^
 ||dando.xyz^
 ||dangotech.de^
-||danielius-rogovas.com^
 ||dank420cartridges.com^
 ||dankvapesuppliers.com^
 ||dankwoodhouse.com^
@@ -4043,7 +4038,6 @@
 ||depictoanw.com^
 ||depierone.com^
 ||depot-official-store.com^
-||depot-sale.top^
 ||depoz.company^
 ||der-einblick.de^
 ||der-reiseexperte.de^
@@ -4405,7 +4399,6 @@
 ||drelkuvizen.co.at^
 ||drelkuvizen.com^
 ||drelkuvizen.net^
-||dreodeutschland-de.com^
 ||dreodeutschland.com^
 ||dresdem.com^
 ||dresslily.com^
@@ -4729,6 +4722,7 @@
 ||edelsteina.de^
 ||edelstil.shop^
 ||eden-galabau.de^
+||edentech-handel.com^
 ||edexpert.de^
 ||edexpress24.com^
 ||edgebalanc.com^
@@ -5619,6 +5613,7 @@
 ||financieres.com^
 ||financietx.com^
 ||finanzplanungwittenberg.com^
+||finasport.de^
 ||finaurex.com^
 ||fincacheck.com^
 ||finchmarkets.com^
@@ -6121,7 +6116,6 @@
 ||ga2fcapital.com^
 ||gaballo-handel.de^
 ||gaborberlin.com^
-||gaborshoesoutlet.shop^
 ||gadgetinfinityz.com^
 ||gadgets-4-free.co.uk^
 ||gadgetshopexpress.com^
@@ -6351,6 +6345,7 @@
 ||gej-zmenkih.com^
 ||gejow-randki.com^
 ||geldermans.com^
+||geldpro.ai^
 ||gelschuhe.de^
 ||gelvibe.de^
 ||gemeinderosengarten.de^
@@ -6597,6 +6592,7 @@
 ||globalminesltd.com^
 ||globalnotesonline.com^
 ||globalpartners-ltd.com^
+||globalpharmacystore.com^
 ||globalrapidlogistics.com^
 ||globalsafedeposit.com^
 ||globalsgunshop.com^
@@ -6735,7 +6731,6 @@
 ||gooddealm.com^
 ||gooddog.com^
 ||goodensolarenergylimited.com^
-||goodersatzteileshop.com^
 ||goodfirms.co^
 ||goodfondfor.com^
 ||goodguanvs.click^
@@ -8748,6 +8743,7 @@
 ||kittykaiser.de^
 ||kittynook.com^
 ||kiveken.com^
+||kiwidrug.com^
 ||kiwifunk.com^
 ||kizaro.de^
 ||kjbeautysalon.com^
@@ -11543,7 +11539,6 @@
 ||onetteches.de^
 ||onetwotrade.com^
 ||onewaydocuments.com^
-||onex-trade.com^
 ||onfidenceve.com^
 ||onfinery.com^
 ||ongitecoude.com^
@@ -11715,7 +11710,6 @@
 ||ordercarecenter.shop^
 ||ordercocaineforsale.com^
 ||orderquilt.com^
-||orderrxstore.com^
 ||orderstee.com^
 ||orderumbrella.com^
 ||orderxmed.com^
@@ -12193,7 +12187,6 @@
 ||pharmuno.com^
 ||phenomenalfrenchies.com^
 ||phgliders.com^
-||philippsthomas.com^
 ||philosophym.com^
 ||philosophyw.com^
 ||phobicchew.com^
@@ -12682,7 +12675,6 @@
 ||proximite-rencontres.com^
 ||proximityk.com^
 ||proxtrend.com^
-||prozess-profi.de^
 ||prudentk.com^
 ||pruefautomation.de^
 ||ps-tools-deals.shop^
@@ -13545,8 +13537,11 @@
 ||rugergunshopusa.com^
 ||ruhrgenuss.de^
 ||ruidosomalinois.com^
+||rundfunkbeitrag-24.de^
 ||rundfunkbeitrag-portal-online.de^
+||rundfunkbeitrag-service.de^
 ||rundfunkbeitragsserviceonline.de^
+||rundfunkonline.de^
 ||rundfunkportal.de^
 ||rundumstrikot.de^
 ||runtzandcookies420shop.com^
@@ -14123,6 +14118,7 @@
 ||shop-kaminholz.de^
 ||shop-pecuni.at^
 ||shop-pharmacie-france.com^
+||shop-pharmacie-france.net^
 ||shop-pierce.com^
 ||shop-support-24x7.com^
 ||shop-vergleicher.de^
@@ -15547,6 +15543,7 @@
 ||technopers.com^
 ||technpay.net^
 ||techserviceus.com^
+||techsupportchat.de^
 ||techswap.de^
 ||techteesusa.com^
 ||techtraum.com^
@@ -16123,7 +16120,6 @@
 ||transexuelle-rencontre.com^
 ||transfertrain.de^
 ||transformeri.com^
-||transfsermarkt.de^
 ||transgender-nextdoor.com^
 ||transientm.com^
 ||transmitg.com^
@@ -16234,6 +16230,7 @@
 ||trupharmacbd.com^
 ||trusledtablets.com^
 ||trustcial.com^
+||trusted-online-generic.com^
 ||trustedcompanyonly.com^
 ||trustedcroatian.com^
 ||trustedmedstore24.com^
@@ -16529,6 +16526,7 @@
 ||uswestnews.com^
 ||utahvalleytimes.com^
 ||utmosted.com^
+||uttpforum.st^
 ||utubechannelsforsale.com^
 ||uuc.joyofprogress.com^
 ||uvives.de^
@@ -17258,7 +17256,6 @@
 ||wiipointsgenerator.com^
 ||wika-shop.de^
 ||wikebygb.shop^
-||wikfinal.shop^
 ||wilax.de^
 ||wildanimalpets.com^
 ||wildemilf.com^
@@ -17947,7 +17944,6 @@
 ||xtrefinance.com^
 ||xupe.at^
 ||xxxdirect.com^
-||xxxlutz-eu.shop^
 ||xxxsales.com^
 ||xyblsful.com^
 ||xycmdlau.shop^

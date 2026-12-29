@@ -1,7 +1,7 @@
 ! Title: HaGeZi encrypted DNS, VPN, Tor and proxies
-! Source: https://raw.githubusercontent.com/firewalla/fw-public-lists/main/Hagezi-DoH-VPN-Proxy-Bypass.txt -> https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/doh-vpn-proxy-bypass.txt (15381)
+! Source: https://raw.githubusercontent.com/firewalla/fw-public-lists/main/Hagezi-DoH-VPN-Proxy-Bypass.txt -> https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/doh-vpn-proxy-bypass.txt (15375)
 ! Licenses: UT1 CC BY-SA 4.0; HaGeZi GPL-3.0; Block List Project see upstream; CasCas2 see repo
-! Domains: 15381
+! Domains: 15375
 ||000000555.xyz^
 ||0025974bf482fe84ac6a59293ae0bc0432a7b9fc.com^
 ||003153.xyz^
@@ -31,7 +31,6 @@
 ||1.baumgardner.us^
 ||1.dns.noridev.moe^
 ||1.hotelne.com^
-||1.petros-m.ir^
 ||1.rdnls.ru^
 ||1.rock-review.ru^
 ||1.thetravelingtourguide.com^
@@ -162,6 +161,7 @@
 ||123proxy.biz^
 ||123proxy.me^
 ||123sumo.net^
+||123torr.com^
 ||123xhj.com^
 ||1243523605.rsc.cdn77.org^
 ||1257389168.rsc.cdn77.org^
@@ -2636,6 +2636,7 @@
 ||boowuu.com^
 ||borbgbfx.cc^
 ||borderlessvpn.io^
+||bore.pub^
 ||boredomarcade.xyz^
 ||boredomss.a.ssl.fastly.net^
 ||boredonasndkf.global.ssl.fastly.net^
@@ -2907,7 +2908,6 @@
 ||cavecn.com^
 ||caxc.atamanco.eu^
 ||caytitf.com^
-||cb.gripe^
 ||cc.075555.xyz^
 ||cc2.v8er.net^
 ||ccadguard.dynu.net^
@@ -3373,6 +3373,7 @@
 ||cvpnm.org^
 ||cvt-ic-us-adns-001.clearviewtechnology.net^
 ||cxjxtnjdziinxq.xyz^
+||cxvklkjxcvlksfd.wkjlofdsfe.saahee.cn^
 ||cybear.website^
 ||cybearvpn.com^
 ||cyber-gateway.net^
@@ -5279,6 +5280,7 @@
 ||dns9.quad9.net^
 ||dns9999.duckdns.org^
 ||dnsadguard.destaafif.my.id^
+||dnsbaru.id^
 ||dnsbk.wns.watch^
 ||dnsblock.grisumedia.de^
 ||dnsbycomodo.com^
@@ -5555,6 +5557,7 @@
 ||doh.xfinity.com^
 ||doh.xorlet.ru^
 ||doh.xyz^
+||doh.yspv.ru^
 ||doh.ywhost.com^
 ||doh.zhongbr.uk^
 ||doh.zknt.org^
@@ -6110,6 +6113,7 @@
 ||efanapi.com^
 ||efanccyun.org^
 ||efcloudvpn.com^
+||effuz.cn^
 ||eglobaleducation.com^
 ||egorovna.su^
 ||egshe.myqnapcloud.com^
@@ -6595,7 +6599,6 @@
 ||fei.youtop.top^
 ||feiba.cyou^
 ||feihouyun.com^
-||feijicloud.info^
 ||feijijiasu.net^
 ||feijiyunvpn.org^
 ||feilunvpn.com^
@@ -6984,7 +6987,6 @@
 ||fyvp8joh.com^
 ||fzvip.cc^
 ||g-65j.pages.dev^
-||g.eometryislife.bostoncareercounselor.com^
 ||g01-cn.club^
 ||g01.info^
 ||g018fp82.com^
@@ -7737,6 +7739,7 @@
 ||hidethis.fun^
 ||hidethisip.net^
 ||hidevpn.help^
+||hidevpn.info^
 ||hideway.eu^
 ||hideweb.org^
 ||hidexc.org^
@@ -7984,7 +7987,6 @@
 ||hotspotshield.com^
 ||hotspotvpn.com^
 ||hotstarproxy.com^
-||hotvpn.help^
 ||houwangjiasu.com^
 ||hoverfc.com^
 ||howdy.id^
@@ -9065,7 +9067,6 @@
 ||kuailian-zo.com^
 ||kuailian.cc^
 ||kuailian.dev^
-||kuailian.im^
 ||kuailian.info^
 ||kuailian.io^
 ||kuailian.ooo^
@@ -9259,7 +9260,6 @@
 ||leonoir.online^
 ||lerbix.xyz^
 ||les-vpn.com^
-||lesuo.top^
 ||letlab.online^
 ||lets-connect-kuailian.com^
 ||lets-go-connect.com^
@@ -9617,9 +9617,6 @@
 ||mathhomeworkplus.arpangautam.com.np^
 ||mathhomeworkplus.chickenkiller.com^
 ||mathisawesome.lol^
-||mathisl.ife.bostoncareercounselor.com^
-||mathislif.e.bostoncareercounselor.com^
-||mathislife.bostoncareercounselor.com^
 ||mathisveryfun.theworkpc.com^
 ||mathlearning.tech^
 ||mathnodes.com^
@@ -9737,7 +9734,6 @@
 ||mikatos.de^
 ||mikewaddick.com^
 ||mikrobill.dns-cloud.net^
-||mikrotikvpn.help^
 ||miku.hair^
 ||miku.hair.cdn.cloudflare.net^
 ||miku.lat^
@@ -10178,6 +10174,7 @@
 ||net4ebur.fra1.digitaloceanspaces.com^
 ||netaltr.com^
 ||netapult.net^
+||netaver.my.id^
 ||netbird.io^
 ||netcup.mismat.ch^
 ||netdefenderpro.com^
@@ -10428,7 +10425,6 @@
 ||novayjr9g.info^
 ||novproxy.com^
 ||nowcache.com^
-||nowgg.cfd^
 ||nowhiteflags.xyz^
 ||nowvpn.pro^
 ||noxcrow.net^
@@ -12091,7 +12087,6 @@
 ||sbrce1ah.com^
 ||sc-aff.cc^
 ||sc-dessmann.com^
-||sc.ienceislife.bostoncareercounselor.com^
 ||sc2build.ru^
 ||scandiums.org^
 ||scanners.fun^
@@ -13045,7 +13040,6 @@
 ||thehoneyponger.org^
 ||thejungla.com^
 ||thelastempire.easterndns.com^
-||themathoffun.xyz^
 ||theme.basic.voomi.com^
 ||themebm.com^
 ||thenotionplus.top^
@@ -14349,6 +14343,7 @@
 ||vpnunlimitedapp.com^
 ||vpnuse.com^
 ||vpnv.cc^
+||vpnv2ray.com^
 ||vpnv6.com^
 ||vpnventure.xyz^
 ||vpnvip.com^
@@ -14792,7 +14787,6 @@
 ||xhj1314.com^
 ||xhj777.com^
 ||xhjpro.com^
-||xholgm.top^
 ||xianmfenglinktools.com^
 ||xianxinhn.xyz^
 ||xianyujsq.com^
