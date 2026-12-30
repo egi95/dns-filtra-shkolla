@@ -1,8 +1,8 @@
 ! Title: Mashtrime / scam / fake shops (HaGeZi fake + Block List Project scam)
-! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9691)
+! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9677)
 ! Source: https://blocklistproject.github.io/Lists/adguard/scam-ags.txt (8527)
 ! Licenses: UT1 CC BY-SA 4.0; HaGeZi GPL-3.0; Block List Project see upstream; CasCas2 see repo
-! Domains: 18207
+! Domains: 18193
 ||0-google.com^
 ||007-dvd.com^
 ||01crypto.com^
@@ -1329,7 +1329,6 @@
 ||autoteileanton.de^
 ||autoteilefachmarkt.de^
 ||autoteileonlineshop.com^
-||autoteilepilotpluss.de^
 ||autoteilepreisvergleich.org^
 ||autotoolmaster24.com^
 ||autoxpedia.com^
@@ -2333,7 +2332,6 @@
 ||brennholz-pellets.com^
 ||brennholz-quelle.de^
 ||brennholz-wieslohn.de^
-||brennholz-world.at^
 ||brennholzanhanger.de^
 ||brennholzauswahl.de^
 ||brennholzbestpreis.com^
@@ -4814,7 +4812,6 @@
 ||elektricworld24.de^
 ||elektriker-hilfe.at^
 ||elektriker-hoffmeyer.de^
-||elektriker-koc.at^
 ||elektriker.lindens.at^
 ||elektro-bau.com^
 ||elektro-bechtle.de^
@@ -5605,6 +5602,7 @@
 ||filmsuitve.com^
 ||filzkunstwerkstatt.de^
 ||fin-tradix.com^
+||finalatransports.com^
 ||finalize-onlineagora.org^
 ||finalonline.store^
 ||finance-futur.com^
@@ -6152,7 +6150,6 @@
 ||gamesmania.shop^
 ||gamespoolsgel.com^
 ||gamestopde.com^
-||gamestopland.com^
 ||gametame.com^
 ||gametrailers.get-cracked.com^
 ||gameverkauf.de^
@@ -6733,6 +6730,7 @@
 ||gooddealm.com^
 ||gooddog.com^
 ||goodensolarenergylimited.com^
+||goodersatzteileshop.com^
 ||goodfirms.co^
 ||goodfondfor.com^
 ||goodguanvs.click^
@@ -8699,7 +8697,6 @@
 ||kigurumi-usa.com^
 ||killercharm.com^
 ||killtee.com^
-||kilowen.com^
 ||kin-capital.com^
 ||kindapod.com^
 ||kindduckling.com^
@@ -9672,8 +9669,6 @@
 ||magiluxe-store.com^
 ||magischepfoten.de^
 ||magischesparfum.de^
-||magiskapk.net^
-||magiskzip.com^
 ||magneticmissus.com^
 ||magnetismi.com^
 ||magnificentes.com^
@@ -10335,6 +10330,7 @@
 ||mizuno-hungary.com^
 ||mizunode.com^
 ||mizunonorway.com^
+||mizunos.de^
 ||mkc-invest.com^
 ||mkdfx.fr^
 ||mkecitywire.com^
@@ -10446,7 +10442,6 @@
 ||moebelquelle.com^
 ||moebelstil.com^
 ||moebeluber.de^
-||moebelundgarten.com^
 ||moebelundzubehoer.com^
 ||moebelverlosung.de^
 ||moebelwunerland.de^
@@ -12496,7 +12491,6 @@
 ||premiumfrozenlivestockexperts.com^
 ||premiumgunsandfirearms.com^
 ||premiumgunshop.com^
-||premiumholzhandel.pl^
 ||premiumnoteshouse.com^
 ||premiumpitbull.com^
 ||premiumqualityblanket.com^
@@ -12907,7 +12901,6 @@
 ||rabattstoves.de^
 ||rabattswix.de^
 ||rabattwerkzeuge.com^
-||rabattzelte.com^
 ||rabbce.com^
 ||rabbeatsvapes.com^
 ||rabbit-fitness.de^
@@ -13639,7 +13632,6 @@
 ||saleelectrical.com^
 ||saleemrizwan.com^
 ||salehasafdarglobalconsulting.com^
-||salehokasports.com^
 ||salejcb.de^
 ||salelcov.click^
 ||salemeds24.com^
@@ -14073,7 +14065,6 @@
 ||sfvtoday.com^
 ||sg-giftcards-57.com^
 ||sgaonkd.com^
-||sgelectrics24.com^
 ||sgtruffe.com^
 ||sgvstandard.com^
 ||shaarks.com^
@@ -14251,7 +14242,6 @@
 ||siberianhuskydogsavailable.com^
 ||sicama.eu^
 ||sichherheitinvestmentfinance.com^
-||sideinstaller.com^
 ||sidewayse.com^
 ||sidiaustria.com^
 ||sieker-versand.de^
@@ -14542,7 +14532,6 @@
 ||solixal.com^
 ||sollivanshop.com^
 ||solofa.de^
-||solovair.at^
 ||solovairbelgium.net^
 ||solovairbrasil.com^
 ||solovaircanada.net^
@@ -15473,7 +15462,6 @@
 ||tanceapacin.com^
 ||tanfoglioarms.com^
 ||tangobonn.de^
-||tanner-shoes.com^
 ||tapetenweltde.com^
 ||tapex-tapes.de^
 ||tara-energy.de^
@@ -15726,7 +15714,6 @@
 ||thehappywood.com^
 ||thehealthyrituals.shop^
 ||theheraldnewstoday.com^
-||thehickorygolfer.com^
 ||theindependentnewstoday.com^
 ||theindependentpharmacy.co.uk^
 ||theinscentswaterfall.com^
@@ -16262,11 +16249,13 @@
 ||trustmedz.com^
 ||trustonlinepharmacy.com^
 ||trustpharm.to^
+||trustpharmsonline.com^
 ||trustss.com^
 ||trustydealmarket.com^
 ||truuly.de^
 ||trxdynis.com^
 ||try.homepromag.com^
+||trybal.net^
 ||tryglycogenplus.com^
 ||trypurisaki.com^
 ||trysolara.store^
@@ -16466,7 +16455,6 @@
 ||unusualpeculiar.com^
 ||unzerfinanzpro.de^
 ||up2sales.de^
-||upap-papu.post^
 ||upfirmness.com^
 ||upgazette.com^
 ||uponeanther.com^
@@ -16544,7 +16532,6 @@
 ||uswestnews.com^
 ||utahvalleytimes.com^
 ||utmosted.com^
-||uttpforum.st^
 ||utubechannelsforsale.com^
 ||uuc.joyofprogress.com^
 ||uvives.de^
@@ -18010,7 +17997,6 @@
 ||yguxodod.shop^
 ||yhdshop.com^
 ||yieldstrategy.net^
-||yinga-vital.de^
 ||yinzmkt-sales.com^
 ||yiqixiuba.com^
 ||yiyang-solar.com^
