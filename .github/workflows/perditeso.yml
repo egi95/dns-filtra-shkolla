@@ -194,13 +194,19 @@ jobs:
           bash scripts/publication-window.sh
           git push
 
+      # The archive is only a copy for reference: its failure must not stop the UniFi sync below.
+      # A lasting failure is still reported by the last step.
       - name: Arkivo katalogun e plote zyrtar UT1
         if: steps.refresh.outputs.needed == 'true'
+        continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          curl -fsSL --retry 3 --max-time 150 https://dsi.ut-capitole.fr/blacklists/download/all.tar.gz -o /tmp/ut1-all.tar.gz
+          # The source removed all.tar.gz on 26-27 Dec 2026; blacklists.tar.gz holds the same categories.
+          base=https://dsi.ut-capitole.fr/blacklists/download
+          curl -fsSL --retry 3 --max-time 150 "$base/blacklists.tar.gz" -o /tmp/ut1-all.tar.gz \
+            || curl -fsSL --retry 3 --max-time 150 "$base/all.tar.gz" -o /tmp/ut1-all.tar.gz
           tar -tzf /tmp/ut1-all.tar.gz > /tmp/ut1-entries.txt
           grep -Eq '(^|/)adult/domains$' /tmp/ut1-entries.txt
           grep -Eq '(^|/)vpn/domains$' /tmp/ut1-entries.txt
@@ -253,5 +259,18 @@ jobs:
         run: |
           if [[ -s "$RUNNER_TEMP/ut1-repeated" ]]; then
             echo "::error::UT1 pret kontroll per kategorite: $(paste -sd, "$RUNNER_TEMP/ut1-repeated")"
+            exit 1
+          fi
+
+      - name: Sinjalizo nese arkivi UT1 eshte me i vjeter se 7 dite
+        if: steps.refresh.outputs.needed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          updated=$(gh release view ut1-catalog --json assets --jq '.assets[] | select(.name == "ut1-all.tar.gz") | .updatedAt')
+          age=$(( ($(date +%s) - $(date -d "${updated:-1970-01-01}" +%s)) / 86400 ))
+          echo "Arkivi UT1: $age dite"
+          if (( age > 7 )); then
+            echo "::error::Arkivi UT1 nuk eshte perditesuar prej $age ditesh. Kontrollo adresen e burimit."
             exit 1
           fi
