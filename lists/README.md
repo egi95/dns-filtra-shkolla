@@ -1,11 +1,11 @@
 # Listat (formati AdGuard)
 
-Perditesuar: 2026-12-31 19:08 UTC. Burimi: UT1, Universite Toulouse Capitole, CC BY-SA 4.0.
+Perditesuar: 2026-12-31 19:32 UTC. Burimi: UT1, Universite Toulouse Capitole, CC BY-SA 4.0.
 
 | Lista | Domene | URL per AdGuard Home |
 |---|---|---|
 | bgt-ai | 675 | https://raw.githubusercontent.com/egi95/dns-filtra-shkolla/main/lists/bgt-ai.txt |
-| bgt-anashkalimi | 117323 | https://raw.githubusercontent.com/egi95/dns-filtra-shkolla/main/lists/bgt-anashkalimi.txt |
+| bgt-anashkalimi | 117364 | https://raw.githubusercontent.com/egi95/dns-filtra-shkolla/main/lists/bgt-anashkalimi.txt |
 | bgt-blp-redirect | 108682 | https://raw.githubusercontent.com/egi95/dns-filtra-shkolla/main/lists/bgt-blp-redirect.txt |
 | bgt-droga | 26337 | https://raw.githubusercontent.com/egi95/dns-filtra-shkolla/main/lists/bgt-droga.txt |
 | bgt-hagezi-vpn-proxy | 15419 | https://raw.githubusercontent.com/egi95/dns-filtra-shkolla/main/lists/bgt-hagezi-vpn-proxy.txt |
