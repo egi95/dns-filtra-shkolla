@@ -64,7 +64,9 @@ SHARED_PLATFORMS = [
     "google.com", "google.co.uk", "googleusercontent.com", "googleapis.com", "gstatic.com", "blogspot.com",
     "blogger.com", "appspot.com", "withgoogle.com", "firebaseapp.com", "web.app", "youtube.com",
     "microsoft.com", "msn.com", "bing.com", "live.com", "office.com", "windows.com", "windows.net", "xbox.com",
-    "azurewebsites.net", "azureedge.net", "skype.com", "apple.com", "icloud.com", "amazonaws.com",
+    "azurewebsites.net", "azureedge.net", "skype.com", "apple.com", "icloud.com",
+    "apple-dns.net", "icloud-content.com",   # iCloud itself; Private Relay is blocked by name in the Content Filter
+    "amazonaws.com",
     "cloudfront.net", "akamaized.net", "akamaihd.net", "fastly.net", "github.io", "githubusercontent.com",
     "gitlab.io", "netlify.app", "vercel.app", "herokuapp.com", "pages.dev", "workers.dev", "wordpress.com",
     "weebly.com", "wixsite.com", "tumblr.com", "yahoo.com", "yahoo.co.jp", "aol.com", "facebook.com"]

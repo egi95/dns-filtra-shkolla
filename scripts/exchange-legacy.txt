@@ -21,7 +21,6 @@ dns11.quad9.net
 download.veepn.com
 edge.surfeasy.com
 freloop.com
-gateway-asset.icloud-content.com
 hibchr.com
 hisball.com
 ip.oxylabs.io
