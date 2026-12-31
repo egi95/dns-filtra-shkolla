@@ -1,5 +1,5 @@
 ! Title: Mesuar - Rrjete sociale (BGT 2 DPI)
-! Updated: 2026-11-26 03:14
+! Updated: 2026-12-31 20:31
 ! Domains: 3
 ||cdninstagram.com^
 ||facebook.com^
