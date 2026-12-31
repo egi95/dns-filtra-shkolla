@@ -1,7 +1,7 @@
 ! Title: HaGeZi encrypted DNS, VPN, Tor and proxies
-! Source: https://raw.githubusercontent.com/firewalla/fw-public-lists/main/Hagezi-DoH-VPN-Proxy-Bypass.txt -> https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/doh-vpn-proxy-bypass.txt (15421)
+! Source: https://raw.githubusercontent.com/firewalla/fw-public-lists/main/Hagezi-DoH-VPN-Proxy-Bypass.txt -> https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/doh-vpn-proxy-bypass.txt (15419)
 ! Licenses: UT1 CC BY-SA 4.0; HaGeZi GPL-3.0; Block List Project see upstream; CasCas2 see repo
-! Domains: 15421
+! Domains: 15419
 ||000000555.xyz^
 ||0025974bf482fe84ac6a59293ae0bc0432a7b9fc.com^
 ||003153.xyz^
@@ -806,7 +806,6 @@
 ||7vpn.com^
 ||8.89-bar.ir^
 ||80.theartieschaffer.com^
-||800vpns.com^
 ||81.brudnowski.eu^
 ||81i5s2ct.com^
 ||81xyz.brudnowski.eu^
@@ -7137,6 +7136,7 @@
 ||getoutunblock.com^
 ||getproton.me^
 ||getproxylist.com^
+||getriseupvpn.com^
 ||getssid.com^
 ||getstash.org^
 ||getsurfboard.org^
@@ -7968,7 +7968,6 @@
 ||homevpn.info^
 ||homevpn.org^
 ||homeworkhelp.cc^
-||homeworkhelp.click^
 ||homeworkhelper.uk^
 ||homeworkvpn.xyz^
 ||homita.id.vn^
@@ -10581,7 +10580,6 @@
 ||oh.zjhmz.cn^
 ||ohapil.eu^
 ||ohgodplease.help^
-||ohttp-relay-android-dev-verification.google.fastly-edge.com^
 ||ohttp.prod.via.google^
 ||oie1nrlo.com^
 ||ointernet.ru^

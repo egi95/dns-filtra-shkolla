@@ -1,8 +1,8 @@
 ! Title: Mashtrime / scam / fake shops (HaGeZi fake + Block List Project scam)
-! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9677)
+! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9688)
 ! Source: https://blocklistproject.github.io/Lists/adguard/scam-ags.txt (8527)
 ! Licenses: UT1 CC BY-SA 4.0; HaGeZi GPL-3.0; Block List Project see upstream; CasCas2 see repo
-! Domains: 18193
+! Domains: 18204
 ||0-google.com^
 ||007-dvd.com^
 ||01crypto.com^
@@ -2347,6 +2347,7 @@
 ||brennholzhochwald-de.com^
 ||brennholzhof-marktzeuln.de^
 ||brennholzkamin.de^
+||brennholzlager.com^
 ||brennholzmeister.de^
 ||brennholzmuscheid.com^
 ||brennholzrupp.de^
@@ -2459,6 +2460,7 @@
 ||buerozauber.de^
 ||buestyle.com^
 ||buffaloskorsverige.com^
+||buildmaterialstore.com^
 ||buislearny.com^
 ||bularmoryguns.com^
 ||bulbcrook.com^
@@ -2925,6 +2927,7 @@
 ||cgystuby.shop^
 ||chacos.at^
 ||chaitox.com^
+||chaletwelt.com^
 ||chambanasun.com^
 ||chameleonsupportservices.com^
 ||champion-bulldoggen.com^
@@ -7101,6 +7104,7 @@
 ||harderex.com^
 ||hardwagalery.com^
 ||hardwaretoolzone.de^
+||hardwarewelt.com^
 ||hardwarewerkzeugshop.com^
 ||harfordnews.com^
 ||harithasolar.com^
@@ -9669,6 +9673,8 @@
 ||magiluxe-store.com^
 ||magischepfoten.de^
 ||magischesparfum.de^
+||magiskapk.net^
+||magiskzip.com^
 ||magneticmissus.com^
 ||magnetismi.com^
 ||magnificentes.com^
@@ -9827,6 +9833,7 @@
 ||marktpro.de^
 ||marktsmart.de^
 ||markvexo-ai.com^
+||markvexoki.at^
 ||marleytecnologica.com^
 ||marlinfirearms-shop.com^
 ||marlinguns.com^
@@ -10620,7 +10627,6 @@
 ||mtpkitmeds.com^
 ||mualuondi.com^
 ||muckbootdanmark.com^
-||muckbootsosterreich.at^
 ||muckbootsoutletstore.de^
 ||muckbootssverige.com^
 ||mudanzasideal.com^
@@ -13412,7 +13418,6 @@
 ||roblox.gghacks.com^
 ||robo-center.com^
 ||robo-center.de^
-||roborockosterreich.at^
 ||roborocks.de^
 ||robot-tonde-aspir.com^
 ||robotikstore.com^
@@ -13632,6 +13637,7 @@
 ||saleelectrical.com^
 ||saleemrizwan.com^
 ||salehasafdarglobalconsulting.com^
+||salehokasports.com^
 ||salejcb.de^
 ||salelcov.click^
 ||salemeds24.com^
@@ -14242,6 +14248,7 @@
 ||siberianhuskydogsavailable.com^
 ||sicama.eu^
 ||sichherheitinvestmentfinance.com^
+||sideinstaller.com^
 ||sidewayse.com^
 ||sidiaustria.com^
 ||sieker-versand.de^
@@ -15287,7 +15294,6 @@
 ||survivalcatsupply.com^
 ||suscap-ag.de^
 ||sussexreview.com^
-||suveneoutlet.com^
 ||suxxessfx.com^
 ||svgbomb.com^
 ||svgtrendingshop.com^
@@ -15462,6 +15468,7 @@
 ||tanceapacin.com^
 ||tanfoglioarms.com^
 ||tangobonn.de^
+||tanner-shoes.com^
 ||tapetenweltde.com^
 ||tapex-tapes.de^
 ||tara-energy.de^
@@ -15714,6 +15721,7 @@
 ||thehappywood.com^
 ||thehealthyrituals.shop^
 ||theheraldnewstoday.com^
+||thehickorygolfer.com^
 ||theindependentnewstoday.com^
 ||theindependentpharmacy.co.uk^
 ||theinscentswaterfall.com^
@@ -16455,6 +16463,7 @@
 ||unusualpeculiar.com^
 ||unzerfinanzpro.de^
 ||up2sales.de^
+||upap-papu.post^
 ||upfirmness.com^
 ||upgazette.com^
 ||uponeanther.com^
@@ -16532,6 +16541,7 @@
 ||uswestnews.com^
 ||utahvalleytimes.com^
 ||utmosted.com^
+||uttpforum.st^
 ||utubechannelsforsale.com^
 ||uuc.joyofprogress.com^
 ||uvives.de^
@@ -17997,6 +18007,7 @@
 ||yguxodod.shop^
 ||yhdshop.com^
 ||yieldstrategy.net^
+||yinga-vital.de^
 ||yinzmkt-sales.com^
 ||yiqixiuba.com^
 ||yiyang-solar.com^
