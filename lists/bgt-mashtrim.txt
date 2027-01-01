@@ -1,8 +1,8 @@
 ! Title: Mashtrime / scam / fake shops (HaGeZi fake + Block List Project scam)
-! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9677)
+! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9674)
 ! Source: https://blocklistproject.github.io/Lists/adguard/scam-ags.txt (8527)
 ! Licenses: UT1 CC BY-SA 4.0; HaGeZi GPL-3.0; Block List Project see upstream; CasCas2 see repo
-! Domains: 18193
+! Domains: 18190
 ||0-google.com^
 ||007-dvd.com^
 ||01crypto.com^
@@ -964,7 +964,6 @@
 ||aplamzelte.com^
 ||aplicablpe.com^
 ||apo-order-online.com^
-||apollus24.com^
 ||apollus24.com.com^
 ||apotekb213.com^
 ||apotekrx.com^
@@ -2194,7 +2193,6 @@
 ||bondage-introductions.com^
 ||bonficegermany.myshopify.com^
 ||bongochat.de^
-||bongochat.me^
 ||bonnavenegoce.com^
 ||bonnieandbloom.com^
 ||bonsaiexperte.com^
@@ -3036,6 +3034,7 @@
 ||chikepod.com^
 ||childeducationalshop.com^
 ||chilllady.com^
+||chimballsas.com^
 ||chinaworldnewstoday.com^
 ||chinclover.com^
 ||chinesecanadianvoice.ca^
@@ -5158,7 +5157,6 @@
 ||eu-segway.com^
 ||eu-venum.shop^
 ||eu.bagsvalley.cn^
-||eu.zooplusclub.com^
 ||eufm.eu^
 ||euglobalservices.com^
 ||eunits.de^
@@ -6358,7 +6356,6 @@
 ||generallye.com^
 ||generalmedicalsuppliers.com^
 ||generate.get-cracked.com^
-||genericeupills.com^
 ||generika-original.com^
 ||generika-profi.shop^
 ||generositn.com^
@@ -6555,7 +6552,6 @@
 ||glamaxshop.com^
 ||glamkit.shop^
 ||glanceclock.com^
-||glanzlampen.com^
 ||glanzschuh.com^
 ||glaprestige.com^
 ||glaserei.valyz.at^
@@ -6707,7 +6703,6 @@
 ||goldminesupport.com^
 ||goldmomentum.com^
 ||goldmtn.com^
-||goldofficemaster.com^
 ||goldpoem.com^
 ||goldpromocoes.com^
 ||goldshopsejahtera.com^
@@ -8124,6 +8119,7 @@
 ||investmaza.com^
 ||investmentswiss.com^
 ||investmenttradingoptions.com^
+||investproai.fr^
 ||investwithhenry.com^
 ||invexxia.com^
 ||invisiblez.com^
@@ -8411,7 +8407,6 @@
 ||justxxxdating.com^
 ||jutbhcv.shop^
 ||juwelierkunst.de^
-||juzjtvud.shop^
 ||jywym.com^
 ||jyxzuas.shop^
 ||k-apotheke.de^
@@ -8598,6 +8593,7 @@
 ||kat-aluna.fr^
 ||kathewohlfahrt-de.com^
 ||katzende.de^
+||katzenweltde.com^
 ||katzenweltde.de^
 ||katzenzeithavelland.de^
 ||kauaisun.com^
@@ -9500,6 +9496,7 @@
 ||loveisfreedomstore.com^
 ||lovek.ru^
 ||loveknitzab.click^
+||lovelyiqar.click^
 ||lovelyofcute.com^
 ||lovelywhale.com^
 ||loveo.ru^
@@ -9807,6 +9804,7 @@
 ||market.livaxxen.org^
 ||market2trade.com^
 ||marketbarogmbh.de^
+||marketct.com^
 ||marketing-research.net^
 ||marketingdirect.lu^
 ||marketoptions.com^
@@ -11065,6 +11063,7 @@
 ||next-dating.com^
 ||next-neu.de^
 ||nextbinary.com^
+||nextchain.at^
 ||nextdoor-lesbian.ca^
 ||nextdoor-lesbian.com^
 ||nextdoornooky.com^
@@ -11133,7 +11132,6 @@
 ||nomorefakenews.com^
 ||nomorthan.com^
 ||nonofy.com^
-||nookgobay.com^
 ||nookhavenz.com^
 ||nord-hand.com^
 ||nordartisan.com^
@@ -12390,7 +12388,6 @@
 ||poolcleaningfortmyersfl.com^
 ||pooldayshop.shop^
 ||pooldealsus.com^
-||poolfreunde.com^
 ||poolheaterpump.com^
 ||poollogin.com^
 ||poolsaunasupply.com^
@@ -12531,6 +12528,7 @@
 ||primarilyn.com^
 ||primatehaven.com^
 ||primatesoftheworld.com^
+||primavo24.de^
 ||prime-analytics.de^
 ||prime-beautyfillers.com^
 ||prime-deutschland.com^
@@ -12625,7 +12623,6 @@
 ||produceshop.de^
 ||productiven.com^
 ||produit-structure.com^
-||prof-vet.com^
 ||professionm.com^
 ||professionw.com^
 ||profi-entruempelung.at^
@@ -12943,7 +12940,6 @@
 ||rainer-baumarkt.de^
 ||rainer-wunderlich.shop^
 ||rainsammoandgunshop.com^
-||raisefx.com^
 ||raiuniversal.com^
 ||rakaa24.de^
 ||ramo-investezza.com^
@@ -14873,6 +14869,7 @@
 ||start-ledger.at^
 ||startmarkets.com^
 ||startoptions.com^
+||startrade.co^
 ||startuplatte.com^
 ||starwayspharma.com^
 ||statiction.com^

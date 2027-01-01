@@ -1,7 +1,7 @@
 ! Title: HaGeZi encrypted DNS, VPN, Tor and proxies
-! Source: https://raw.githubusercontent.com/firewalla/fw-public-lists/main/Hagezi-DoH-VPN-Proxy-Bypass.txt -> https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/doh-vpn-proxy-bypass.txt (15425)
+! Source: https://raw.githubusercontent.com/firewalla/fw-public-lists/main/Hagezi-DoH-VPN-Proxy-Bypass.txt -> https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/doh-vpn-proxy-bypass.txt (15426)
 ! Licenses: UT1 CC BY-SA 4.0; HaGeZi GPL-3.0; Block List Project see upstream; CasCas2 see repo
-! Domains: 15425
+! Domains: 15426
 ||000000555.xyz^
 ||0025974bf482fe84ac6a59293ae0bc0432a7b9fc.com^
 ||003153.xyz^
@@ -646,7 +646,6 @@
 ||5.188.124.13.nip.io^
 ||5.188.124.13.sslip.io^
 ||5.188.124.13.traefik.me^
-||5.thetravelingtourguide.com^
 ||502cloud.top^
 ||502jsq.cc^
 ||502jsq.com^
@@ -6161,7 +6160,6 @@
 ||emmmmm.me^
 ||emnzda.com^
 ||emuby.com^
-||en-proxy.com^
 ||enclosr.co^
 ||enclypt.com^
 ||encrypt-panicnitro.me^
@@ -9380,6 +9378,7 @@
 ||liquidvpn.com^
 ||lisproxy.com^
 ||list.proxyloom.com^
+||listening.chinapoem.org^
 ||listvpn.net^
 ||lite.xdp.es^
 ||litebrowser.net^
@@ -10505,7 +10504,6 @@
 ||nsown.com^
 ||nstabiology.org^
 ||nsv4w.com^
-||ntdll.xyz^
 ||nthelead.com^
 ||nthlink.com^
 ||nthu.cc^
@@ -11471,6 +11469,7 @@
 ||proxyvpnserver.com^
 ||proxyway.com^
 ||proxyweb.com.es^
+||proxywebsite.co.uk^
 ||proxywindow.com^
 ||proxywing.com^
 ||proxywizz.com^
@@ -13237,6 +13236,7 @@
 ||toptip.cc^
 ||topvpn-fr.com^
 ||topvpn.cc^
+||topvpn.cn^
 ||topvpnapp.me.uk^
 ||topvpnguides.com^
 ||tor.bravesoftware.com^
@@ -14833,6 +14833,7 @@
 ||xfxvpn.life^
 ||xg8tw7gfox.site^
 ||xgndgeyn.com^
+||xhcvjesjdfhdjs.iocijkwedsf.saahee.cn^
 ||xhj123.xyz^
 ||xhj1314.com^
 ||xhj777.com^
