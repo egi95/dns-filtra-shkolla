@@ -1,7 +1,7 @@
 ! Title: HaGeZi encrypted DNS, VPN, Tor and proxies
-! Source: https://raw.githubusercontent.com/firewalla/fw-public-lists/main/Hagezi-DoH-VPN-Proxy-Bypass.txt -> https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/doh-vpn-proxy-bypass.txt (15421)
+! Source: https://raw.githubusercontent.com/firewalla/fw-public-lists/main/Hagezi-DoH-VPN-Proxy-Bypass.txt -> https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/doh-vpn-proxy-bypass.txt (15425)
 ! Licenses: UT1 CC BY-SA 4.0; HaGeZi GPL-3.0; Block List Project see upstream; CasCas2 see repo
-! Domains: 15421
+! Domains: 15425
 ||000000555.xyz^
 ||0025974bf482fe84ac6a59293ae0bc0432a7b9fc.com^
 ||003153.xyz^
@@ -2598,6 +2598,7 @@
 ||blurpath.com^
 ||bmetrics.org^
 ||bmext1static.b-cdn.net^
+||bmjwk.cn^
 ||bmksmmb.cn^
 ||bmqan2static.b-cdn.net^
 ||bn0dghrx.com^
@@ -5563,7 +5564,6 @@
 ||doh.xfinity.com^
 ||doh.xorlet.ru^
 ||doh.xyz^
-||doh.yspv.ru^
 ||doh.ywhost.com^
 ||doh.zhongbr.uk^
 ||doh.zknt.org^
@@ -7166,6 +7166,7 @@
 ||ghostbrowser.com^
 ||ghostpath.com^
 ||ghostproxies.net^
+||ghproxy.io^
 ||ghyust.baodacn.cn^
 ||giantproxy.xyz^
 ||gifttrees.us^
@@ -10167,6 +10168,7 @@
 ||nebularubyrealm.online.cdn.cloudflare.net^
 ||nebulo.surge.sh^
 ||nectar39.quest^
+||neelproxy.com^
 ||neibu.911s5.net^
 ||neiroproxy.com^
 ||nekobox.tools^
@@ -11931,6 +11933,7 @@
 ||robovpn.com^
 ||rock1314.com^
 ||rocketjiasu.net^
+||rocketprox.com^
 ||rocketube.online^
 ||rocketvpn.net^
 ||rocketxvpn.online^
@@ -14667,6 +14670,7 @@
 ||witopia.net^
 ||witopiavpn.com^
 ||wivpn.help^
+||wizardgain.com^
 ||wjpiwixm.com^
 ||wkor3yiac4.com^
 ||wlvpn.com^

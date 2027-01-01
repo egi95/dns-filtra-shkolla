@@ -1,8 +1,8 @@
 ! Title: Mashtrime / scam / fake shops (HaGeZi fake + Block List Project scam)
-! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9679)
+! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9677)
 ! Source: https://blocklistproject.github.io/Lists/adguard/scam-ags.txt (8527)
 ! Licenses: UT1 CC BY-SA 4.0; HaGeZi GPL-3.0; Block List Project see upstream; CasCas2 see repo
-! Domains: 18195
+! Domains: 18193
 ||0-google.com^
 ||007-dvd.com^
 ||01crypto.com^
@@ -595,7 +595,6 @@
 ||allesfurzuhause.de^
 ||allesheizung.de^
 ||allesschneider.shop^
-||allforyourlife.org^
 ||allfree.me^
 ||allfurryhome.com^
 ||allgamesinone.com^
@@ -8863,6 +8862,7 @@
 ||koupit-pilulky.com^
 ||koupit-pilulky.cz^
 ||koupitedpilulky.com^
+||koupitpsychedelika.cz^
 ||kowela.com^
 ||kpnukknv.shop^
 ||kponiitaliangrehounds.com^
@@ -13104,7 +13104,6 @@
 ||reiclub.com^
 ||reife-treffen.ch^
 ||reifen-dreyer.com^
-||reifenaro.com^
 ||reifencheck.net^
 ||reifendienst-notdienst.jimdosite.com^
 ||reifenritter.com^
@@ -13646,6 +13645,7 @@
 ||salesappv51.de^
 ||salesdaddymasterclass.com^
 ||salesewrestlingmats.com^
+||saleshedet.click^
 ||saleshop24.shop^
 ||salesmaxxer.de^
 ||salesnaifest.net^
@@ -16235,7 +16235,6 @@
 ||trupharmacbd.com^
 ||trusledtablets.com^
 ||trustcial.com^
-||trusted-online-generic.com^
 ||trustedcompanyonly.com^
 ||trustedcroatian.com^
 ||trustedmedstore24.com^
@@ -16983,7 +16982,6 @@
 ||wastachnews.com^
 ||watch-zorlu.de^
 ||watchbyhand.com^
-||watchclock.de^
 ||watchcod-nz.shop^
 ||watchdealseu.shop^
 ||watchdigitalstore.com^
