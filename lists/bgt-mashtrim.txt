@@ -1,8 +1,8 @@
 ! Title: Mashtrime / scam / fake shops (HaGeZi fake + Block List Project scam)
-! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9688)
+! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt (9679)
 ! Source: https://blocklistproject.github.io/Lists/adguard/scam-ags.txt (8527)
 ! Licenses: UT1 CC BY-SA 4.0; HaGeZi GPL-3.0; Block List Project see upstream; CasCas2 see repo
-! Domains: 18204
+! Domains: 18195
 ||0-google.com^
 ||007-dvd.com^
 ||01crypto.com^
@@ -1138,6 +1138,7 @@
 ||asfig-strasse.com^
 ||asfinaq.de^
 ||asfinet.info^
+||ashbergh.com^
 ||ashbtop.com^
 ||ashevillereporter.com^
 ||ashibellebeauty.com^
@@ -1965,7 +1966,6 @@
 ||billardpros.com^
 ||billardsportshop.com^
 ||billig-werkzeug.com^
-||billigcampings.com^
 ||billigdesignerkleidung.de^
 ||billigelektrofahrrad.com^
 ||billiger-heizen.com^
@@ -3179,7 +3179,6 @@
 ||click-zigaretten.com^
 ||clickcarvey.com^
 ||clickeentregas.com.br^
-||clickgadgets.club^
 ||clicklamp.com^
 ||clickworker.de^
 ||client.vertorise.com^
@@ -5128,6 +5127,7 @@
 ||essenarctice.com^
 ||essentialhoodie.us^
 ||essor-invexaro.fr^
+||essorinvexaro.fr^
 ||establishm.com^
 ||estatesalescharlestonwestvirginia.com^
 ||estilobrasilofertas.com^
@@ -6261,6 +6261,7 @@
 ||gartenratgeberplus.de^
 ||gartensbillig.com^
 ||gartenschoner.com^
+||gartenschritte.de^
 ||gartenschwester.de^
 ||gartensim.de^
 ||gartenstores.com^
@@ -7765,7 +7766,6 @@
 ||hyperflirts.com^
 ||hyperx-pool.com^
 ||hypescrape.com^
-||hypma.com^
 ||hypo-4u.de^
 ||hysidgpothe.com^
 ||i-velus.com^
@@ -8227,7 +8227,6 @@
 ||jagdschwestern.de^
 ||jagute.de^
 ||jaimerico.net^
-||jairpecas.com^
 ||jakkesalgs.com^
 ||jakkesnorge.com^
 ||jamesboxerpuppies.com^
@@ -8347,7 +8346,6 @@
 ||joketland.com^
 ||jokettlannd.com^
 ||joko-musik.com^
-||jolamsneaker.com^
 ||jollyfamilygifts.company.site^
 ||jollyfamilygifts.net^
 ||jolyeshop.com^
@@ -8496,7 +8494,6 @@
 ||kamagra-shop-cesko.com^
 ||kamagra-shop.eu^
 ||kamagra-shop.sk^
-||kamagra-sk.eu^
 ||kamagra-slovakia.sk^
 ||kamagra-viagra-cialis.sk^
 ||kamagra-webshop.com^
@@ -8576,6 +8573,7 @@
 ||kanyecharms.store^
 ||kanzlei-neudeck.de^
 ||kapitaalkern.com^
+||kapital-direkt.de^
 ||kapitalcheck.de^
 ||kappafi.com^
 ||kappasuomi.com^
@@ -8859,6 +8857,7 @@
 ||korfys.shop^
 ||korkortforverklig.com^
 ||korkorttillsalu.com^
+||korumde.com^
 ||korvenox.com^
 ||kotsas.shop^
 ||koupit-pilulky.com^
@@ -9445,7 +9444,6 @@
 ||lookinmyheart.com^
 ||loomjet.com^
 ||loomzo.com^
-||loop-earplugsschweiz.com^
 ||loopaura.shop^
 ||looselyrear.com^
 ||looseskirt.com^
@@ -9804,7 +9802,6 @@
 ||markenboss.de^
 ||market.cedarbourne.com^
 ||market.darrowmere.com^
-||market.fieldcrofton.com^
 ||market.galeririva.com^
 ||market.glenleigha.com^
 ||market.livaxxen.org^
@@ -11267,6 +11264,7 @@
 ||novafin.org^
 ||novafinanz.de^
 ||novambients.de^
+||novando.de^
 ||novaoutletshopcheckout.site^
 ||novaoutletshopcheckoutpay.site^
 ||novaoutletshopcheckoutpay.store^
@@ -11628,7 +11626,6 @@
 ||onlineshopman.de^
 ||onlinesupport24.top^
 ||onlineteddy.com^
-||onlinetoolsale.com^
 ||onlinetopgarden.com^
 ||onlinetrippyshop.com^
 ||onlineviaqer.com^
@@ -12028,7 +12025,6 @@
 ||peapeatee.com^
 ||pearstee.com^
 ||peawholesaler.com^
-||pecasusadasantista.com^
 ||pecofeaher.com^
 ||pedalfreunde.de^
 ||pedalmossda.com^
@@ -12202,6 +12198,7 @@
 ||pharmuno.com^
 ||phenomenalfrenchies.com^
 ||phgliders.com^
+||philippsthomas.com^
 ||philosophym.com^
 ||philosophyw.com^
 ||phobicchew.com^
@@ -12422,6 +12419,7 @@
 ||posprinterdriver.com^
 ||possibilityn.com^
 ||post-nachsenden.de^
+||postcard.news^
 ||postfun.com^
 ||postgazettenewstoday.com^
 ||postlinker.com^
@@ -13715,7 +13713,6 @@
 ||santafestandard.com^
 ||santastee.com^
 ||sante360plus.com^
-||santorinicasa.com^
 ||sanuk-philippines.com^
 ||sanukdublin.com^
 ||sanuknz.com^
@@ -13982,7 +13979,6 @@
 ||seniormatch.com^
 ||senkkopfschraube.com^
 ||senorthcarolinanews.com^
-||sensecap.io^
 ||sensiblechoose.com^
 ||sensiblier.com^
 ||senstores.com^
@@ -14366,7 +14362,6 @@
 ||skysupp.com^
 ||skytee3d.com^
 ||skyvault.ltd^
-||sl-handel.de^
 ||sl-leasinggesmbh.at^
 ||slavianstore.com^
 ||slc.net.sa^
@@ -14479,7 +14474,6 @@
 ||sohigmbh.com^
 ||sohlenlos.com^
 ||sojakerzen.com^
-||solacebeauty.shop^
 ||solagoshop.de^
 ||solamira.de^
 ||solamiso.com^
@@ -14596,7 +14590,6 @@
 ||soundcore.co.at^
 ||soundtechnik-schmidt.de^
 ||sourcesubmit.com^
-||sousaltd.de^
 ||southabqnews.com^
 ||southalabamatimes.com^
 ||southalamedanews.com^
@@ -14994,7 +14987,6 @@
 ||store.blanketmart.us^
 ||store.bltskins.com^
 ||store.bradcroninnapo82.myshopify.com^
-||store.calverivani.com^
 ||store.celebtoysshop.com^
 ||store.crossfiterada.com^
 ||store.easyliving4you.com^
@@ -15660,6 +15652,7 @@
 ||tgcourier.com^
 ||tgrdgljt.shop^
 ||tgw.com.pk^
+||th0manns0und.shop^
 ||thaibizdaily.com^
 ||thailaendischekuecheberlin.de^
 ||thailandsteroids.biz^
@@ -15939,7 +15932,6 @@
 ||tondratex.com^
 ||tonedo.de^
 ||toni-greif.de^
-||toniesrabattde.com^
 ||toniesspielzeug.com^
 ||tonmann.net^
 ||tonplanlibertin.fr^
@@ -16959,7 +16951,6 @@
 ||warenmarkt24.com^
 ||warenweltpro.com^
 ||waris-solar.de^
-||warmeholz.com^
 ||warmeholze.de^
 ||warmeholzhaus.com^
 ||warmeluxe.com^
@@ -17402,7 +17393,6 @@
 ||workingpool-el.com^
 ||workshlutch.com^
 ||workshopdiac.com^
-||workshopgearonline.com^
 ||workshophafen.de^
 ||world-coin.eu^
 ||worldbinaryoption.com^
@@ -18197,6 +18187,7 @@
 ||zumaro.de^
 ||zumil.de^
 ||zusammenmitthule.de^
+||zusellmk.click^
 ||zweirad-handel.com^
 ||zwergspitzpomeranian.com^
 ||zxcdn.com^
