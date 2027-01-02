@@ -14,7 +14,7 @@
     "domain": "104prxy.com",
     "reason": "adguard-filter-2",
     "basis": "bgt-hagezi-vpn-proxy",
-    "first": "2026-12-02",
+    "first": "2026-12-08",
     "last": "2026-12-17"
   },
   {
@@ -23,7 +23,7 @@
     "domain": "1vpn.org",
     "reason": "adguard-filter-2",
     "basis": "bgt-hagezi-vpn-proxy",
-    "first": "2026-12-02",
+    "first": "2026-12-04",
     "last": "2026-12-04"
   },
   {
@@ -32,7 +32,7 @@
     "domain": "bitphox.com",
     "reason": "adguard-filter-2",
     "basis": "bgt-hagezi-vpn-proxy",
-    "first": "2026-12-02",
+    "first": "2026-12-03",
     "last": "2026-12-24"
   },
   {
@@ -59,17 +59,8 @@
     "domain": "cloudburstcdn.com",
     "reason": "adguard-filter-2",
     "basis": "bgt-hagezi-vpn-proxy",
-    "first": "2026-12-02",
+    "first": "2026-12-03",
     "last": "2026-12-04"
-  },
-  {
-    "origin": "BGT1",
-    "category": "vpn",
-    "domain": "cloudflaracdn.com",
-    "reason": "adguard-filter-2",
-    "basis": "bgt-hagezi-vpn-proxy",
-    "first": "2026-12-02",
-    "last": "2026-12-03"
   },
   {
     "origin": "BGT1",
@@ -77,7 +68,7 @@
     "domain": "cloudflare-dns.com",
     "reason": "adguard-filter-2",
     "basis": "bgt-hagezi-vpn-proxy",
-    "first": "2026-12-02",
+    "first": "2026-12-03",
     "last": "2026-12-24"
   },
   {
@@ -86,17 +77,8 @@
     "domain": "cloudflingcdn.com",
     "reason": "adguard-filter-2",
     "basis": "bgt-hagezi-vpn-proxy",
-    "first": "2026-12-02",
+    "first": "2026-12-03",
     "last": "2026-12-07"
-  },
-  {
-    "origin": "BGT1",
-    "category": "vpn",
-    "domain": "cloudtimecdn.com",
-    "reason": "adguard-filter-2",
-    "basis": "bgt-hagezi-vpn-proxy",
-    "first": "2026-12-02",
-    "last": "2026-12-03"
   },
   {
     "origin": "BGT1",
@@ -104,7 +86,7 @@
     "domain": "codarka.com",
     "reason": "adguard-filter-2",
     "basis": "bgt-hagezi-vpn-proxy",
-    "first": "2026-12-02",
+    "first": "2026-12-03",
     "last": "2026-12-24"
   },
   {
@@ -113,7 +95,7 @@
     "domain": "config-24.com",
     "reason": "adguard-filter-2",
     "basis": "bgt-hagezi-vpn-proxy",
-    "first": "2026-12-02",
+    "first": "2026-12-08",
     "last": "2026-12-17"
   },
   {
@@ -122,17 +104,8 @@
     "domain": "dns.google",
     "reason": "adguard-filter-2",
     "basis": "bgt-hagezi-vpn-proxy",
-    "first": "2026-12-02",
+    "first": "2026-12-03",
     "last": "2026-12-24"
-  },
-  {
-    "origin": "BGT1",
-    "category": "vpn",
-    "domain": "dns.weixin.qq.com.cn",
-    "reason": "adguard-filter-2",
-    "basis": "bgt-hagezi-vpn-proxy",
-    "first": "2026-12-02",
-    "last": "2026-12-04"
   },
   {
     "origin": "BGT1",
@@ -151,15 +124,6 @@
     "basis": "bgt-hagezi-vpn-proxy",
     "first": "2026-12-07",
     "last": "2026-12-24"
-  },
-  {
-    "origin": "BGT1",
-    "category": "vpn",
-    "domain": "freeplanetvpn.com",
-    "reason": "adguard-filter-2",
-    "basis": "bgt-hagezi-vpn-proxy",
-    "first": "2026-12-02",
-    "last": "2026-12-22"
   },
   {
     "origin": "BGT1",
@@ -311,7 +275,7 @@
     "domain": "pango-cloud.com",
     "reason": "adguard-filter-2",
     "basis": "bgt-hagezi-vpn-proxy",
-    "first": "2026-12-02",
+    "first": "2026-12-04",
     "last": "2026-12-22"
   },
   {
@@ -356,7 +320,7 @@
     "domain": "servefaststatic.work",
     "reason": "adguard-filter-2",
     "basis": "bgt-hagezi-vpn-proxy",
-    "first": "2026-12-02",
+    "first": "2026-12-03",
     "last": "2026-12-21"
   },
   {
@@ -383,8 +347,8 @@
     "domain": "staticvaultcdn.xyz",
     "reason": "adguard-filter-2",
     "basis": "bgt-hagezi-vpn-proxy",
-    "first": "2026-12-02",
-    "last": "2026-12-18"
+    "first": "2026-12-07",
+    "last": "2026-12-16"
   },
   {
     "origin": "BGT1",
@@ -410,7 +374,7 @@
     "domain": "techvaso.com",
     "reason": "adguard-filter-2",
     "basis": "bgt-hagezi-vpn-proxy",
-    "first": "2026-12-02",
+    "first": "2026-12-03",
     "last": "2026-12-24"
   },
   {
@@ -428,7 +392,7 @@
     "domain": "tronlit.com",
     "reason": "adguard-filter-2",
     "basis": "bgt-hagezi-vpn-proxy",
-    "first": "2026-12-02",
+    "first": "2026-12-03",
     "last": "2026-12-23"
   },
   {
@@ -455,7 +419,7 @@
     "domain": "vpn-api.proton.me",
     "reason": "adguard-filter-2",
     "basis": "bgt-hagezi-vpn-proxy",
-    "first": "2026-12-02",
+    "first": "2026-12-03",
     "last": "2026-12-24"
   },
   {
